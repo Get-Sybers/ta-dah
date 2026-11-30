@@ -790,3 +790,42 @@ func TestFieldDetectorsStayOnTheirLine(t *testing.T) {
 		t.Errorf("a rule matched across lines:\nusers:\n%s\npasswords:\n%s", users, pw)
 	}
 }
+
+// TestContextRulesNeedTheirToolOnTheLine: slopMop's rules name the tool, and a
+// command is read with its own tool only. A file that mentions schtasks or mysql
+// somewhere must not make `forfiles /p c:\` or `msbuild /p:Configuration=Release`
+// a password.
+func TestContextRulesNeedTheirToolOnTheLine(t *testing.T) {
+	ws := newTestWS(t, `{"terms":[],"keep":[]}`)
+	in := filepath.Join(t.TempDir(), "in")
+	writeTree(t, in, map[string][]byte{
+		"ci.cmd": []byte("rem we also use schtasks, mysql, curl, ldapsearch, smbclient and freerdp here\r\n" +
+			"msbuild app.sln /p:Configuration=Release /p:Platform=x64\r\n" +
+			"forfiles /p c:\\ /c \"cmd /c echo @file\"\r\n" +
+			"othertool -u alice:notapassword12 --flag\r\n" +
+			"othertool -u alice -pnotapassword12\r\n" +
+			"othertool -D cn=x -w notapassword12\r\n" +
+			"othertool -U alice%notapassword12\r\n"),
+		"real.sh": []byte("curl -u admin:Hunter2Hunter2 https://x.example/\n" +
+			"schtasks /create /tn x /ru jsmith /rp \"Sch3dP@ss\"\n" +
+			"xfreerdp /u:jsmith /p:Fr33Rdp! /v:host\n" +
+			"mysql -u reporter -pTr0ub4dor3x\n" +
+			"ldapsearch -x -D \"cn=svc,dc=x\" -w 'Ld4pBind#77'\n" +
+			"smbclient //h/s -U administrator%P@ssw0rd\n"),
+	})
+	run(t, 0, "scan", in, "--workspace", ws)
+	pw := string(read(t, filepath.Join(ws, "features", "password.txt")))
+	for _, bad := range []string{"Configuration=Release", "Platform=x64", "c:\\", "notapassword12"} {
+		if strings.Contains(pw, "\t"+bad+"\t") {
+			t.Errorf("%q was taken for a password:\n%s", bad, pw)
+		}
+	}
+	for _, want := range []string{"Hunter2Hunter2", "Sch3dP@ss", "Fr33Rdp!", "Tr0ub4dor3x", "Ld4pBind#77", "P@ssw0rd"} {
+		if !strings.Contains(pw, "\t"+want+"\t") {
+			t.Errorf("the password %q of a real command was missed:\n%s", want, pw)
+		}
+	}
+	if users := string(read(t, filepath.Join(ws, "features", "username.txt"))); strings.Contains(users, "alice") {
+		t.Errorf("the user of an unrelated tool was taken:\n%s", users)
+	}
+}

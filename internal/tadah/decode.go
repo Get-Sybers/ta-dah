@@ -314,7 +314,7 @@ func (core *Core) fieldCandidates(r *region, wkeep map[string]bool, base int) []
 					continue
 				}
 				v := r.text[s:e]
-				if !isSafeValue(v) || !validate(c.validator, v) || wkeep[string(lowerBytes(v))] || core.keep(c, v) {
+				if len(v) < c.minLen || !isSafeValue(v) || !validate(c.validator, v) || wkeep[string(lowerBytes(v))] || core.keep(c, v) {
 					continue
 				}
 				out = append(out, candidate{c.priority, s, e - s, base + len(out), c.name, r.dec.id, v})

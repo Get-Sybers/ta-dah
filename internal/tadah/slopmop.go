@@ -141,7 +141,7 @@ func importSlopmop(core *Core, ws *Workspace, dir string, wkeep map[string]bool)
 		}
 		c := core.categories[cat]
 		v := []byte(value)
-		if c == nil || !c.enabled || !validate(c.validator, v) || wkeep[string(lowerBytes(v))] || core.keep(c, v) {
+		if c == nil || !c.enabled || len(v) < c.minLen || !validate(c.validator, v) || wkeep[string(lowerBytes(v))] || core.keep(c, v) {
 			skipped++
 			continue
 		}

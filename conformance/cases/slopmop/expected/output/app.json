@@ -1,11 +1,11 @@
 {
   "db": {
-    "host": "saiph-76.corp.tadah.example",
-    "user": "ovarga",
+    "host": "akatsuki-fs5.corp.tadah.example",
+    "user": "nagato_watarai",
     "password": "Tj9!wR8#kH8i"
   },
   "smtp": {
-    "login": "uma.lomax@tadah.example",
+    "login": "hiashi.shimura@tadah.example",
     "secret": "Km1$Aq8@Mc2m"
   },
   "tenant": "6f825f7d-1c5b-4c24-8c78-5ac1c6860aa4",

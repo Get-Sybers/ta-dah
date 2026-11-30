@@ -355,6 +355,9 @@ type category struct {
 	keepSuffix []string
 	keepRegex  []*regexp.Regexp
 	generator  obj
+	format     *regexp.Regexp // SPEC §3.2: every fake must match (nil: no check)
+	maxLen     int            // SPEC §3.2: longest fake in bytes (0: no bound)
+	minLen     int            // SPEC §4.3.1: shortest value a field detector, a decoder or an import takes (0: no bound)
 }
 
 type detector struct {
@@ -458,6 +461,8 @@ func loadCore(src coreSource, ws *Workspace) *Core {
 	}
 	core.lists = lists
 
+	core.checkListFormats()
+
 	core.charsets = map[string]*charset{}
 	for name, v := range getObj(core.ruleset, "charsets") {
 		s, _ := v.(string)
@@ -493,6 +498,7 @@ func loadCore(src coreSource, ws *Workspace) *Core {
 	for name, c := range raw {
 		core.categories[name] = core.buildCategory(name, c)
 	}
+	core.checkMaxLengths()
 
 	scan := getObj(core.ruleset, "scan")
 	if scan == nil {
@@ -551,6 +557,11 @@ func (core *Core) buildCategory(name string, c obj) *category {
 		validator: getStr(c, "validator", ""),
 		generator: getObj(c, "generator"),
 	}
+	if f := getStr(c, "format", ""); f != "" {
+		cat.format = compileFormat("category "+name, f)
+	}
+	cat.maxLen = int(getNum(c, "max_length", 0))
+	cat.minLen = int(getNum(c, "min_length", 0))
 	bname := getStr(c, "boundary", "alnum")
 	b, ok := core.charsets[bname]
 	if !ok {

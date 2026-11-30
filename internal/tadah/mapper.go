@@ -204,9 +204,9 @@ func (m *mapper) generate(cat, key string, rec *mapRecord, gen obj) *genResult {
 		}, "ipv4")
 
 	case "shape":
-		kp := int(getNum(gen, "keep_prefix", 0))
+		kp := keepPrefixFor(gen, key)
 		hexmode := truthy(gen["hex"])
-		fixedAll := getStr(gen, "fixed_digits", "")
+		fixedAll := fixedDigitsFor(gen, key)
 		luhn := truthy(gen["luhn"])
 		kb := []byte(key)
 		if re := getStr(gen, "keep_re", ""); re != "" {
@@ -495,6 +495,11 @@ func (m *mapper) entity(cat, key string, rec *mapRecord) *entity {
 	if res == nil {
 		return nil
 	}
+	origin := "generated fake"
+	if res.canary != nil {
+		origin = "canary value"
+	}
+	m.checkFormat(c, key, res.fake, origin)
 	e := &entity{cat, key, res.fake, res.gen, res.attempt, res.canary}
 	m.store(e)
 	return e
@@ -510,24 +515,7 @@ func (m *mapper) render(cat string, ent *entity, s string) string {
 	fake := ent.fake
 	switch {
 	case g == "person":
-		first, last := fake, ""
-		if sp := strings.IndexByte(fake, ' '); sp >= 0 {
-			first, last = fake[:sp], fake[sp+1:]
-		}
-		var out string
-		switch {
-		case strings.Contains(s, ","):
-			out = last + ", " + first
-		case strings.Contains(s, " "):
-			out = first + " " + last
-		case strings.Contains(s, "."):
-			out = lowerStr(first + "." + last)
-		case (hasUpper(s) || hasLower(s)) && !hasUpper(s):
-			out = lowerStr(first[:min(1, len(first))] + last)
-		default:
-			out = first
-		}
-		return upperRule(s, out)
+		return personForm(fake, s)
 	case g == "canary":
 		return fake
 	case g == "shape" && c.normalize == "digits":
@@ -546,12 +534,12 @@ func (m *mapper) render(cat string, ent *entity, s string) string {
 		}
 		return string(out)
 	}
+	if c.normalize == "digits" {
+		return reseparate(fake, s)
+	}
 	if !strings.Contains(s, " ") && strings.Contains(fake, " ") &&
 		(!hasUpper(s) || !hasLower(s) || (len(s) > 1 && hasUpper(s[1:]))) {
-		fake = strings.ReplaceAll(fake, " ", "-")
-		if !hasUpper(s) {
-			fake = lowerStr(fake)
-		}
+		fake = identifierForm(fake, s)
 	}
 	if c.normalize == "lower" {
 		return upperRule(s, fake)
@@ -649,6 +637,7 @@ func (m *mapper) run() {
 	for _, p := range m.pins {
 		ent := m.entities[[2]string{p.cat, p.key}]
 		if ent == nil {
+			m.checkFormat(m.cat(p.cat), p.key, p.fake, "pinned fake")
 			m.store(&entity{p.cat, p.key, p.fake, "pinned", 0, nil})
 		} else if ent.fake != p.fake {
 			panic(errorf("pin for %s '%s' conflicts with the existing mapping '%s'; edit vault.json to change it",

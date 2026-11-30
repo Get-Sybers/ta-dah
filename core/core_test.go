@@ -144,3 +144,62 @@ func keepRegexes(c map[string]any) []string {
 }
 
 func stripEscapes(p string) string { return regexp.MustCompile(`\\.`).ReplaceAllString(p, "") }
+
+// TestFormatsAreConsistent: every enabled category declares an anchored format
+// (SPEC §3.2), every list_formats entry compiles and is anchored, and every
+// item of the shipped context matches the format of its list.
+func TestFormatsAreConsistent(t *testing.T) {
+	var rs struct {
+		ListFormats map[string]string         `json:"list_formats"`
+		Categories  map[string]map[string]any `json:"categories"`
+	}
+	readJSON(t, "ruleset.json", &rs)
+	var ctxRef struct {
+		Context string `json:"context"`
+	}
+	readJSON(t, "ruleset.json", &ctxRef)
+	var ctx struct {
+		Lists map[string][]string `json:"lists"`
+	}
+	readJSON(t, ctxRef.Context, &ctx)
+
+	anchored := func(what, p string) *regexp.Regexp {
+		t.Helper()
+		if !strings.HasPrefix(p, "^") || !strings.HasSuffix(p, "$") {
+			t.Errorf("%s: format %q must start with ^ and end with $", what, p)
+		}
+		re, err := regexp.Compile(p)
+		if err != nil {
+			t.Fatalf("%s: %v", what, err)
+		}
+		return re
+	}
+	for name, c := range rs.Categories {
+		if enabled, ok := c["enabled"].(bool); ok && !enabled {
+			continue
+		}
+		f, _ := c["format"].(string)
+		if f == "" {
+			t.Errorf("category %s declares no format", name)
+			continue
+		}
+		anchored("category "+name, f)
+		if v, ok := c["max_length"]; ok {
+			if n, isNum := v.(float64); !isNum || n < 1 {
+				t.Errorf("category %s: max_length %v is not a positive number", name, v)
+			}
+		}
+	}
+	for list, pattern := range rs.ListFormats {
+		re := anchored("list_formats."+list, pattern)
+		items, ok := ctx.Lists[list]
+		if !ok {
+			t.Errorf("list_formats names %q, which the shipped context does not define", list)
+		}
+		for _, it := range items {
+			if !re.MatchString(it) {
+				t.Errorf("context list %s: item %q does not match %s", list, it, pattern)
+			}
+		}
+	}
+}

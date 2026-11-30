@@ -12,7 +12,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "antares-79.iam.puzzle-cabaret.example",
+   "fake": "wind-web93.iam.mining-is.example",
    "generator": "domain",
    "key": "acmewidgets.iam.gserviceaccount.com"
   },
@@ -28,7 +28,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "shale-66.corp.tadah.example",
+   "fake": "iwa-log49.corp.tadah.example",
    "generator": "domain",
    "key": "dc01.corp.acmewidgets.com"
   },
@@ -36,7 +36,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "puzzle-cabaret.example",
+   "fake": "mining-is.example",
    "generator": "domain",
    "key": "gserviceaccount.com"
   },
@@ -52,7 +52,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "saiph-76.corp.tadah.example",
+   "fake": "akatsuki-fs5.corp.tadah.example",
    "generator": "domain",
    "key": "prdsql01.corp.acmewidgets.com"
   },
@@ -60,7 +60,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "castor-39.tadah.example",
+   "fake": "iwa-srv93.tadah.example",
    "generator": "domain",
    "key": "registry.acmewidgets.com"
   },
@@ -76,7 +76,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "billing@antares-79.iam.puzzle-cabaret.example",
+   "fake": "billing@wind-web93.iam.mining-is.example",
    "generator": "email",
    "key": "billing@acmewidgets.iam.gserviceaccount.com"
   },
@@ -84,7 +84,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "orla.olsen@tadah.example",
+   "fake": "kakashi.nii@tadah.example",
    "generator": "email",
    "key": "john.smith@acmewidgets.com"
   },
@@ -100,7 +100,7 @@
    "attempt": 0,
    "canary": null,
    "category": "hostname",
-   "fake": "antares-79",
+   "fake": "wind-web93",
    "generator": "template",
    "key": "acmewidgets"
   },
@@ -108,7 +108,7 @@
    "attempt": 0,
    "canary": null,
    "category": "hostname",
-   "fake": "shale-66",
+   "fake": "iwa-log49",
    "generator": "template",
    "key": "dc01"
   },
@@ -116,7 +116,7 @@
    "attempt": 0,
    "canary": null,
    "category": "hostname",
-   "fake": "saiph-76",
+   "fake": "akatsuki-fs5",
    "generator": "template",
    "key": "prdsql01"
   },
@@ -124,7 +124,7 @@
    "attempt": 0,
    "canary": null,
    "category": "hostname",
-   "fake": "castor-39",
+   "fake": "iwa-srv93",
    "generator": "template",
    "key": "registry"
   },
@@ -228,7 +228,7 @@
    "attempt": 0,
    "canary": null,
    "category": "person",
-   "fake": "Orla Olsen",
+   "fake": "Kakashi Nii",
    "generator": "person",
    "key": "john smith"
   },
@@ -260,7 +260,7 @@
    "attempt": 0,
    "canary": null,
    "category": "username",
-   "fake": "Hamish Lomax",
+   "fake": "Kayui Terumi",
    "generator": "person",
    "key": "jsmith"
   },
@@ -268,7 +268,7 @@
    "attempt": 0,
    "canary": null,
    "category": "username",
-   "fake": "Delphine Lindqvist",
+   "fake": "Shikaku Umino",
    "generator": "person",
    "key": "svc_backup"
   }
@@ -301,7 +301,7 @@
   },
   {
    "category": "hostname",
-   "fake": "SHALE-66",
+   "fake": "IWA-LOG49",
    "real": "DC01"
   },
   {
@@ -321,7 +321,7 @@
   },
   {
    "category": "person",
-   "fake": "Orla Olsen",
+   "fake": "Kakashi Nii",
    "real": "John Smith"
   },
   {
@@ -331,7 +331,7 @@
   },
   {
    "category": "hostname",
-   "fake": "SAIPH-76",
+   "fake": "AKATSUKI-FS5",
    "real": "PRDSQL01"
   },
   {
@@ -346,7 +346,7 @@
   },
   {
    "category": "email",
-   "fake": "billing@antares-79.iam.puzzle-cabaret.example",
+   "fake": "billing@wind-web93.iam.mining-is.example",
    "real": "billing@acmewidgets.iam.gserviceaccount.com"
   },
   {
@@ -361,7 +361,7 @@
   },
   {
    "category": "domain",
-   "fake": "shale-66.corp.tadah.example",
+   "fake": "iwa-log49.corp.tadah.example",
    "real": "dc01.corp.acmewidgets.com"
   },
   {
@@ -371,17 +371,17 @@
   },
   {
    "category": "person",
-   "fake": "orla.olsen",
+   "fake": "kakashi.nii",
    "real": "john.smith"
   },
   {
    "category": "email",
-   "fake": "orla.olsen@tadah.example",
+   "fake": "kakashi.nii@tadah.example",
    "real": "john.smith@acmewidgets.com"
   },
   {
    "category": "person",
-   "fake": "oolsen",
+   "fake": "knii",
    "real": "jsmith"
   },
   {
@@ -401,22 +401,22 @@
   },
   {
    "category": "hostname",
-   "fake": "saiph-76",
+   "fake": "akatsuki-fs5",
    "real": "prdsql01"
   },
   {
    "category": "domain",
-   "fake": "saiph-76.corp.tadah.example",
+   "fake": "akatsuki-fs5.corp.tadah.example",
    "real": "prdsql01.corp.acmewidgets.com"
   },
   {
    "category": "domain",
-   "fake": "castor-39.tadah.example",
+   "fake": "iwa-srv93.tadah.example",
    "real": "registry.acmewidgets.com"
   },
   {
    "category": "username",
-   "fake": "dlindqvist",
+   "fake": "shikaku_umino",
    "real": "svc_backup"
   },
   {

@@ -52,7 +52,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "deneb-75.tadah.example",
+   "fake": "kiri-srv46.tadah.example",
    "generator": "domain",
    "key": "db01.acmewidgets.com"
   },
@@ -60,7 +60,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "saiph-76.corp.tadah.example",
+   "fake": "akatsuki-fs5.corp.tadah.example",
    "generator": "domain",
    "key": "prdsql01.corp.acmewidgets.com"
   },
@@ -68,7 +68,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "uma.lomax@tadah.example",
+   "fake": "hiashi.shimura@tadah.example",
    "generator": "email",
    "key": "mailer@acmewidgets.com"
   },
@@ -84,7 +84,7 @@
    "attempt": 0,
    "canary": null,
    "category": "hostname",
-   "fake": "deneb-75",
+   "fake": "kiri-srv46",
    "generator": "template",
    "key": "db01"
   },
@@ -92,7 +92,7 @@
    "attempt": 0,
    "canary": null,
    "category": "hostname",
-   "fake": "saiph-76",
+   "fake": "akatsuki-fs5",
    "generator": "template",
    "key": "prdsql01"
   },
@@ -156,7 +156,7 @@
    "attempt": 0,
    "canary": null,
    "category": "username",
-   "fake": "Elif Lachance",
+   "fake": "Fugaku Kato",
    "generator": "person",
    "key": "reportuser"
   },
@@ -164,7 +164,7 @@
    "attempt": 0,
    "canary": null,
    "category": "username",
-   "fake": "Odette Varga",
+   "fake": "Nagato Watarai",
    "generator": "person",
    "key": "svc_app"
   }
@@ -217,27 +217,27 @@
   },
   {
    "category": "domain",
-   "fake": "deneb-75.tadah.example",
+   "fake": "kiri-srv46.tadah.example",
    "real": "db01.acmewidgets.com"
   },
   {
    "category": "email",
-   "fake": "uma.lomax@tadah.example",
+   "fake": "hiashi.shimura@tadah.example",
    "real": "mailer@acmewidgets.com"
   },
   {
    "category": "domain",
-   "fake": "saiph-76.corp.tadah.example",
+   "fake": "akatsuki-fs5.corp.tadah.example",
    "real": "prdsql01.corp.acmewidgets.com"
   },
   {
    "category": "username",
-   "fake": "elachance",
+   "fake": "fkato",
    "real": "reportuser"
   },
   {
    "category": "username",
-   "fake": "ovarga",
+   "fake": "nagato_watarai",
    "real": "svc_app"
   },
   {

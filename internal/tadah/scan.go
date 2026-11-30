@@ -285,7 +285,7 @@ func (core *Core) fieldDetect(det *detector, order int, data, lower []byte, wkee
 				continue
 			}
 			v := data[vs:ve]
-			if !isSafeValue(v) || !boundaryOK(data, vs, ve, c.boundary) || !validate(c.validator, v) ||
+			if len(v) < c.minLen || !isSafeValue(v) || !boundaryOK(data, vs, ve, c.boundary) || !validate(c.validator, v) ||
 				wkeep[string(lowerBytes(v))] || core.keep(c, v) {
 				continue
 			}
