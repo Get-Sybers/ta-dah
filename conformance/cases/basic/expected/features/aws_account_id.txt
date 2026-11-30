@@ -1,0 +1,4 @@
+# ta-dah-features: 1
+# Feature-Recorder: aws_account_id
+config/app.env	400	aws_account_assign	210987654321	AWS_ACCOUNT_ID=210987654321
+src/billing.py	198	aws_account_arn	210987654321	= "arn:aws:iam::210987654321:role/acme-billi

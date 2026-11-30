@@ -1,0 +1,6 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: telephone
+# Filename: /evidence/share
+# Feature-File-Version: 1.1
+/evidence/share/notes.txt-80	(555) 867-5309	call (555) 867-5309 now

@@ -1,0 +1,5 @@
+# ta-dah-features: 1
+# Feature-Recorder: credit_card
+data/customers.csv	82	credit_card	4556 7375 8689 9855	+61 412 345 678,4556 7375 8689 9855\015
+data/customers.csv	157	credit_card	5351-2233-4455-6677	44 20 7946 0123,5351-2233-4455-6677\015
+data/customers.csv	236	credit_card_amex	378282246310005	uk,0412 345 679,378282246310005\015

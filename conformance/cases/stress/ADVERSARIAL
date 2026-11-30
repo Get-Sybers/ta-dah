@@ -1,0 +1,3 @@
+This corpus glues values together on purpose (a@b.com@c.org and similar), so
+substitutions can form new value-shaped strings. The conformance test skips the
+"output is clean" and "re-scan is a no-op" checks for this case.

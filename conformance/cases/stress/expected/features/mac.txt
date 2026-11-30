@@ -1,0 +1,115 @@
+# ta-dah-features: 1
+# Feature-Recorder: mac
+corpus.txt	899	mac_colon	60:C6:D4:CC:F5:63	60:C6:D4:CC:F5:63/
+corpus.txt	1157	mac_dash	ff-4a-74-f0-86-f3	z.c:ff-4a-74-f0-86-f3
+corpus.txt	1175	mac_dash	CF-43-64-A5-3C-84	CF-43-64-A5-3C-84-eqz.+8597691779
+corpus.txt	1236	mac_colon	b1:77:41:74:0d:bc	d.v138.9.053.8, b1:77:41:74:0d:bc:09_
+corpus.txt	1632	mac_dash	25-D0-F7-6A-DE-F9	kCIDE_b6VOdhdVZ:25-D0-F7-6A-DE-F9-5b959i2.4las3.j
+corpus.txt	2181	mac_dash	97-c7-68-ef-c4-e1	0296 \303\251 97-c7-68-ef-c4-e1\302\2407BA5V_TVWT@D6M
+corpus.txt	2450	mac_dash	62-c8-87-0e-d1-9e	1DSDORLR0.LOCAL'62-c8-87-0e-d1-9e"
+corpus.txt	2767	mac_dash	b6-14-08-b9-03-33	JOHN_b6-14-08-b9-03-33 -- 345581549077
+corpus.txt	2914	mac_dash	A6-77-E5-24-4E-B3	8.136.40.89"17\302\240A6-77-E5-24-4E-B3@B1-08-94-A8-49-
+corpus.txt	2932	mac_dash	B1-08-94-A8-49-6D	-77-E5-24-4E-B3@B1-08-94-A8-49-6D"5967 4348 3915 
+corpus.txt	3593	mac_dash	d5-01-16-6c-3f-68	 676145 82036 | d5-01-16-6c-3f-68=Bearer ZheUQ6bh
+corpus.txt	4246	mac_dash	68-a5-70-1d-b0-c6	3519-0485-8827..68-a5-70-1d-b0-c6-e8:xoxp-KMsh2lt
+corpus.txt	4408	mac_colon	78:7c:c4:8e:53:04	IoUj'=ssnakqzkt 78:7c:c4:8e:53:04@59.10.333.11 --
+corpus.txt	4442	mac_colon	98:a9:48:03:73:54	59.10.333.11 -- 98:a9:48:03:73:54 -- 12:53:47:47:
+corpus.txt	4463	mac_colon	12:53:47:47:70:E7	:48:03:73:54 -- 12:53:47:47:70:E7)
+corpus.txt	4541	mac_colon	3F:36:55:6D:16:C7	43241995115967\302\2403F:36:55:6D:16:C7,
+corpus.txt	5617	mac_dash	4b-23-84-e1-f3-0c	4b-23-84-e1-f3-0c\0117j-so.gm9f.kojh
+corpus.txt	6041	mac_colon	26:54:69:c4:ba:48	i..908.071.0176 26:54:69:c4:ba:48@19.22.97.20 -- 
+corpus.txt	6121	mac_dash	01-97-b5-d8-3a-6e	01-97-b5-d8-3a-6e-6b;
+corpus.txt	6212	mac_dash	8B-1E-D3-D4-F8-40	lboagq6-mst.au (8B-1E-D3-D4-F8-40-A7 | (03) 5872 
+corpus.txt	6682	mac_dash	92-F5-E5-42-77-3B	92-F5-E5-42-77-3B; 51_swp-kbbm@qv
+corpus.txt	6834	mac_colon	38:c6:67:52:7e:f4	9\0113.57.0.196.7) 38:c6:67:52:7e:f4 | Project Falco
+corpus.txt	7163	mac_colon	29:B9:7B:D5:93:92	BkF3JU1x_eC_Ow..29:B9:7B:D5:93:92)
+corpus.txt	7491	mac_colon	7B:41:55:CD:FE:46	3855-2660-2621, 7B:41:55:CD:FE:46"219
+corpus.txt	7599	mac_colon	C0:05:82:A2:FB:E5	rnal=3.89.22.2 (C0:05:82:A2:FB:E5_6977 1393 8035 
+corpus.txt	7746	mac_dash	52-fd-65-ad-3a-fe	cd -- 52-fd-65-ad-3a-fe-2a | 02-A3-2A-5
+corpus.txt	7769	mac_dash	02-A3-2A-53-18-C2	5-ad-3a-fe-2a | 02-A3-2A-53-18-C2.xoxp-yquAERFYmL
+corpus.txt	9202	mac_colon	57:5f:a7:6c:9c:9b	-8796-2815-4908:57:5f:a7:6c:9c:9b\302\2401176)
+corpus.txt	10481	mac_dash	8e-21-b0-20-83-0d	u:v45.160.3.129"8e-21-b0-20-83-0d=OR+JWH@QXWR03F6
+corpus.txt	10533	mac_dash	c7-10-c6-d5-f9-92	P.ZVSFSEHZ8.COM/c7-10-c6-d5-f9-92..8uvo0.internal
+corpus.txt	10677	mac_dash	84-98-c4-2d-9e-21	th-token: ****) 84-98-c4-2d-9e-21\302\2400486010337 Pro
+corpus.txt	11725	mac_dash	2f-c6-91-b4-20-3d	2f-c6-91-b4-20-3d/v039.36.2.97 | 
+corpus.txt	12438	mac_colon	CF:65:4B:23:9F:1F	xlp8biw.com.au) CF:65:4B:23:9F:1F..148.27.79.155"
+corpus.txt	12599	mac_dash	34-36-71-7D-24-68	3.amazonaws.com/34-36-71-7D-24-68-81=cf-f6-46-f2-
+corpus.txt	12620	mac_dash	cf-f6-46-f2-ed-42	-71-7D-24-68-81=cf-f6-46-f2-ed-42-8a |
+corpus.txt	12842	mac_colon	e2:12:a2:4c:72:84	gk6-cit.net_hr (e2:12:a2:4c:72:84..
+corpus.txt	14193	mac_colon	93:25:e1:fe:df:8a	0 | 961-5571 -- 93:25:e1:fe:df:8a:b9\011lgzjh u-sgyr
+corpus.txt	14300	mac_colon	54:3f:0d:36:3d:55	718-9.71.30.134_54:3f:0d:36:3d:55-
+corpus.txt	14666	mac_colon	CD:11:05:5A:7C:45	EB-09-6A-B6-3F (CD:11:05:5A:7C:45\302\240http://ofsf791
+corpus.txt	14785	mac_colon	dc:42:df:51:d5:65	dc:42:df:51:d5:65:4e | 6282-9224-
+corpus.txt	15227	mac_dash	b0-9b-aa-4f-67-b8	b0-9b-aa-4f-67-b8-44.0426978009)
+corpus.txt	15899	mac_colon	18:0f:0e:05:61:b2	18:0f:0e:05:61:b2"api_key="{{ vau
+corpus.txt	16029	mac_colon	d5:6b:b3:1a:64:44	d5:6b:b3:1a:64:44"yvnhp.v7.185.94
+corpus.txt	16122	mac_dash	f3-e4-38-f6-31-72	szjlubvh.comx | f3-e4-38-f6-31-72 pk_test_eliakeK
+corpus.txt	16465	mac_colon	15:7b:51:a4:2a:b9	555-0162=vupku) 15:7b:51:a4:2a:b9-\015
+corpus.txt	16675	mac_colon	8D:25:B3:6E:BC:7D	ASSWORD="****"..8D:25:B3:6E:BC:7D:76=
+corpus.txt	17407	mac_colon	4f:a2:3f:c2:92:15	1lgzc-c.uk:80 | 4f:a2:3f:c2:92:15.
+corpus.txt	17814	mac_colon	53:ce:e2:00:09:cb	53:ce:e2:00:09:cb \303\251 prdsql01\011+44
+corpus.txt	17862	mac_colon	45:88:8a:6d:a3:ac	45:88:8a:6d:a3:ac (0\011NXSOOJUK.RQS
+corpus.txt	18185	mac_dash	5B-69-AE-90-F9-8B	:JOHN, u6s0.io; 5B-69-AE-90-F9-8B:v82.78.85.7
+corpus.txt	18417	mac_colon	db:e4:6b:53:88:35	 41327, kqndbsx/db:e4:6b:53:88:35
+corpus.txt	19381	mac_colon	E6:D6:1A:27:32:50	E6:D6:1A:27:32:50 (Project Falcon
+corpus.txt	20081	mac_colon	75:AC:E5:49:4E:F8	670.216.85.3 -- 75:AC:E5:49:4E:F8:password:change
+corpus.txt	20921	mac_colon	aa:55:cb:ca:83:9c	yb8gn.internal; aa:55:cb:ca:83:9c_http://x.exampl
+corpus.txt	21804	mac_dash	7E-6C-EF-B8-6A-F3	7E-6C-EF-B8-6A-F3 | wdo 8774_+44-
+corpus.txt	23198	mac_dash	37-31-89-30-ac-d9	37-31-89-30-ac-d9 4613-9805-5261-
+corpus.txt	24072	mac_colon	e9:fb:48:91:1d:ba	41695132184784 (e9:fb:48:91:1d:ba:71 \303\251 Passwd'='
+corpus.txt	24264	mac_colon	E0:02:69:00:48:F6	E0:02:69:00:48:F6 (47843291666229
+corpus.txt	24434	mac_dash	09-64-d4-1e-2b-cb	2\302\2403.56.79.131) 09-64-d4-1e-2b-cb=TXWNEO-SB.DEOO4
+corpus.txt	24509	mac_dash	e4-e9-8c-30-f1-b6	87 334278 15402 e4-e9-8c-30-f1-b6\302\240j-
+corpus.txt	24602	mac_dash	E7-C2-2D-49-BC-AA	hA25sQJ6ToPeJ1) E7-C2-2D-49-BC-AA +61 495 788 979
+corpus.txt	25156	mac_dash	A6-5C-B8-E5-05-D9	A6-5C-B8-E5-05-D9; 45.hgkkyb@wkhl
+corpus.txt	26859	mac_colon	87:EA:42:DA:81:EE	93.Springfield) 87:EA:42:DA:81:EE:auth-token="5T2
+corpus.txt	26912	mac_colon	01:e3:88:93:0d:29	01:e3:88:93:0d:29 (v197.4.9.4-v23
+corpus.txt	28477	mac_colon	2D:42:CD:E0:15:4D	com"uv37-gkd.ai/2D:42:CD:E0:15:4D \303\251 A1:C6:BE:21:
+corpus.txt	29353	mac_dash	5e-7f-48-c0-5e-42	Thun5jr9fuA_9R; 5e-7f-48-c0-5e-42-xoxp--2eJkXLX/8
+corpus.txt	29964	mac_dash	F5-27-5E-F1-48-AA	F5-27-5E-F1-48-AA/s\011apikey=****-0
+corpus.txt	29996	mac_dash	0e-35-0d-35-d6-29	A/s\011apikey=****-0e-35-0d-35-d6-29"4.2.7.105 John 
+corpus.txt	31096	mac_colon	AB:D4:D2:35:CD:63	.bus4rq4r50.au, AB:D4:D2:35:CD:63
+corpus.txt	31217	mac_colon	bd:0f:07:5b:76:8e	yyu5UziEZyIamsT:bd:0f:07:5b:76:8e (6118) m+xlkhl@
+corpus.txt	32375	mac_colon	90:bf:97:b7:5a:b6	EtPgYE+TKpBH \303\251 90:bf:97:b7:5a:b6_
+corpus.txt	32926	mac_dash	be-2f-fb-df-6e-62	be-2f-fb-df-6e-62.bkz'242.059.103
+corpus.txt	33455	mac_colon	20:1c:e7:ed:2d:22	72'20:1c:e7:ed:2d:22"r\302\240github.com \303
+corpus.txt	33773	mac_dash	db-0e-23-76-4e-17	db-0e-23-76-4e-17\302\240xoxp-qYaVUgKgM
+corpus.txt	34216	mac_colon	96:ad:f9:11:15:b2	96:ad:f9:11:15:b2:04) 161.9.8.40.
+corpus.txt	34283	mac_dash	FB-24-0A-BE-68-55	thid@6KI1.CORP, FB-24-0A-BE-68-55-39)
+corpus.txt	34508	mac_colon	32:38:c3:f2:17:a5	:80/lg/ekvc#top@32:38:c3:f2:17:a5-v7.24.864.106.6
+corpus.txt	34789	mac_colon	CB:3F:8B:C5:55:EE	72@88.238.243.5"CB:3F:8B:C5:55:EE'
+corpus.txt	35195	mac_colon	04:b1:3d:1a:2d:67	VXPV5GVZxqEQcvb=04:b1:3d:1a:2d:67:d0\011rh7-lp@5.19p
+corpus.txt	35480	mac_colon	5e:28:9f:8f:7b:42	| 20.32.4.96 \303\251 5e:28:9f:8f:7b:42\302\240v5.6.24.7, 156
+corpus.txt	35921	mac_colon	df:48:31:c3:b4:e9	27.7.041.099.89\011df:48:31:c3:b4:e9..
+corpus.txt	35941	mac_dash	66-88-D9-E8-D6-71	66-88-D9-E8-D6-71 | 2 (5jt.consul
+corpus.txt	37248	mac_dash	a1-58-5b-da-60-9c	.50.240) iadwad_a1-58-5b-da-60-9c --
+corpus.txt	37405	mac_colon	93:2C:3D:E9:D6:7E	GD7bgPKcxJlsYP\302\24093:2C:3D:E9:D6:7E:77:0777=5754 74
+corpus.txt	38084	mac_colon	6b:72:59:7a:94:04	sswd="changeme".6b:72:59:7a:94:04 |
+corpus.txt	38510	mac_dash	AA-F7-D7-B0-E8-43	k-88.77.36.206\302\240AA-F7-D7-B0-E8-43_
+corpus.txt	38767	mac_colon	5B:3E:60:B8:0A:CF	= '44676778606'.5B:3E:60:B8:0A:CF..xaadf_
+corpus.txt	39253	mac_colon	43:dc:8b:49:06:14	3-9797 \303\251 8578\302\24043:dc:8b:49:06:14;
+corpus.txt	39284	mac_colon	69:31:ca:ee:25:35	zump=7655"u_69:31:ca:ee:25:35:60\302\240v230.7.1.7"
+corpus.txt	39621	mac_dash	1b-ff-f6-fb-b3-43	4 4402'yysbril) 1b-ff-f6-fb-b3-43
+corpus.txt	40935	mac_dash	1E-78-FC-3B-F3-A5	1E-78-FC-3B-F3-A5 (http://2PTNLZC
+corpus.txt	40991	mac_colon	c1:d0:2a:b5:e4:c7	SQBXK.AU:8443/..c1:d0:2a:b5:e4:c7..https://by.ai:
+corpus.txt	41135	mac_dash	39-91-51-9E-88-B8	39-91-51-9E-88-B8-BA \303\251 client_se
+corpus.txt	41431	mac_dash	2A-E6-4D-66-B6-F0	341744966985013.2A-E6-4D-66-B6-F0) v0.74.6.23=878
+corpus.txt	41491	mac_dash	79-32-7A-EC-CD-2D	64.1\011v55.97.4.7@79-32-7A-EC-CD-2D.
+corpus.txt	41642	mac_dash	58-ab-14-f2-6a-31	r9f.fo1qrqe.net\01158-ab-14-f2-6a-31-86/ghp_mbxpDfqx
+corpus.txt	41720	mac_colon	99:17:5F:C2:68:0B	v0.362.3.196, 99:17:5F:C2:68:0B/AI03PRT-PNKZPYX
+corpus.txt	41806	mac_dash	a2-a6-da-16-45-2f	7:role/hljfvafv:a2-a6-da-16-45-2f v18.0.149.96 \303\251
+corpus.txt	42218	mac_dash	DC-C1-AD-26-9A-83	4n.v-hfjvf.net) DC-C1-AD-26-9A-83-ys:
+corpus.txt	42735	mac_colon	E9:8B:01:80:C1:15	836 723 3984 -- E9:8B:01:80:C1:15:60\302\240prdsql01 \303\251
+corpus.txt	43183	mac_dash	9E-24-39-9A-0F-AD	2.2mjn.lr0xp.ai_9E-24-39-9A-0F-AD..
+corpus.txt	43227	mac_dash	4B-5D-CB-80-85-43	4B-5D-CB-80-85-43=
+corpus.txt	43419	mac_colon	b4:45:5d:1f:38:ef	p, 410-152-3640-b4:45:5d:1f:38:ef) CV2G1C+R@Y9QD6
+corpus.txt	43566	mac_dash	AE-62-90-5E-EC-23	11 734128 88011=AE-62-90-5E-EC-23 --
+corpus.txt	43715	mac_dash	9c-8b-b7-ab-8a-c9	 3577 4537 0049=9c-8b-b7-ab-8a-c9-2f@https://acme
+corpus.txt	44691	mac_dash	38-fe-3a-85-d6-a7	6.60.6.0-38-fe-3a-85-d6-a7 \303\251
+corpus.txt	44894	mac_dash	56-A1-F2-69-01-D1	56-A1-F2-69-01-D1-93.zzp..auth-to
+corpus.txt	45943	mac_dash	87-5b-4d-2d-33-5e	87-5b-4d-2d-33-5e \303\251 Falcon | drx
+corpus.txt	46049	mac_colon	cb:d7:f5:bc:9a:e9	44 20 7946 0243=cb:d7:f5:bc:9a:e9:fd -- 0462 600 
+corpus.txt	47439	mac_dash	5a-7f-52-a9-a4-c9	v31.78.57.235; 5a-7f-52-a9-a4-c9, ghp_SfThrBRS37
+corpus.txt	47884	mac_dash	9a-2d-23-64-c1-5a	 Acme Widgets | 9a-2d-23-64-c1-5a"154.81.86.21) g
+corpus.txt	48183	mac_dash	f0-34-c1-76-61-ab	 | 982.57.1.9 | f0-34-c1-76-61-ab | https://vvj.k
+corpus.txt	48267	mac_colon	1d:04:50:e3:ed:9e	7:1d:04:50:e3:ed:9e:c4 |

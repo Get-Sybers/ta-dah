@@ -1,0 +1,6 @@
+summary.txt	credit_card
+summary.txt	domain
+summary.txt	email
+summary.txt	ipv4
+summary.txt	mac
+summary.txt	phone

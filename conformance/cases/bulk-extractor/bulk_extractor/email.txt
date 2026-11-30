@@ -1,0 +1,9 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: email
+# Filename: /evidence/share
+# Feature-File-Version: 1.1
+/evidence/share/mail.eml-112	alice.ng@initech.com	To: alice.ng@initech.com\015\012From: 
+/evidence/share/archive.zip-4096-ZIP-0-GZIP-77	bob@initech.com	cc bob@initech.com\011ok
+/evidence/share/mail.eml-300	caf\351@bad-utf8.com	caf\351@bad-utf8.com
+/evidence/share/mail.eml-400	noreply@github.com	noreply@github.com

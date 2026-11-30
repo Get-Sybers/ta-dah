@@ -1,0 +1,13 @@
+# ta-dah-features: 1
+# Feature-Recorder: email
+data/customers.csv	39	email	john.smith@acmewidgets.com	1,John Smith,john.smith@acmewidgets.com,+61 412 345 678
+data/customers.csv	117	email	MONEIL@ACMEWIDGETS.COM	2,Mary O'Neil,MONEIL@ACMEWIDGETS.COM,+44 20 7946 012
+data/customers.csv	192	email	wile@roadrunner-supplies.co.uk	3,Wile Coyote,wile@roadrunner-supplies.co.uk,0412 345 679,37
+docs/edge-cases.txt	446	email	JOHN.SMITH@ACMEWIDGETS.COM	Shout: JOHN.SMITH@ACMEWIDGETS.COM and jsmith@acme
+docs/edge-cases.txt	477	email	jsmith@acmewidgets.com	WIDGETS.COM and jsmith@acmewidgets.com
+docs/edge-cases.txt	577	email	john.smith@acmewidgets.com	name\011john.smith@acmewidgets.com\011end\015
+docs/onboarding.md	55	email	john.smith@acmewidgets.com	 is John Smith (john.smith@acmewidgets.com, +61 412 345 67
+docs/onboarding.md	152	email	payroll@acmewidgets.com	, John or email payroll@acmewidgets.com.
+docs/onboarding.md	221	email	jose.alvarez@acmewidgets.com.au	Jos\303\251 \303\201lvarez <jose.alvarez@acmewidgets.com.au>, phone (07) 31
+docs/onboarding.md	357	email	support@acmewidgets.com	Support: support@acmewidgets.com or call (202) 5
+docs/onboarding.md	462	email	jsmith1987@gmail.com	ntact for John: jsmith1987@gmail.com

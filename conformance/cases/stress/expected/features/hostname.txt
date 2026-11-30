@@ -1,0 +1,30 @@
+# ta-dah-features: 1
+# Feature-Recorder: hostname
+corpus.txt	2805	term	PRDSQL01	45581549077306 (PRDSQL01 (wdln.rfw@hcr1b
+corpus.txt	5090	term	prdsql01	216:4.51.3.584, prdsql01\302\240zc_dftjgu@acme
+corpus.txt	5144	term	prdsql01	m -- 16.39.75.5:prdsql01_momv@
+corpus.txt	5943	term	PRDSQL01	Project Falcon PRDSQL01:5054-1792-4938-
+corpus.txt	6153	term	prdsql01	diwwsosla-prdsql01 | Jos\303\251 \303\201lvare
+corpus.txt	8975	term	PRDSQL01	0m7Ncqw; Falcon'PRDSQL01 (
+corpus.txt	10083	term	prdsql01	.+84264414989.v/prdsql01:
+corpus.txt	10426	term	PRDSQL01	19\011OFHTW58.COM; PRDSQL01"auth-token = <s
+corpus.txt	10634	term	prdsql01	prdsql01.
+corpus.txt	17756	term	PRDSQL01	PRDSQL01=6134\015
+corpus.txt	17835	term	prdsql01	:e2:00:09:cb \303\251 prdsql01\011+44 20 7946 061
+corpus.txt	18552	term	prdsql01	a8Z7Uj7mGxIBAD8.prdsql01/68/\015
+corpus.txt	21412	term	PRDSQL01	13229696 \303\251 spi_PRDSQL01:4.973.4.10.319'
+corpus.txt	24392	term	prdsql01	prdsql01=v646.076.652.30
+corpus.txt	27301	term	prdsql01	v68uci4l.com \303\251 prdsql01; SecretAccessKe
+corpus.txt	29104	term	prdsql01	k.t-gd.jeho.dev"prdsql01_148.021.66 (dvd
+corpus.txt	32561	term	prdsql01	prdsql01/WULP7.B7M7L4D.L
+corpus.txt	34146	term	PRDSQL01	nfbb2hya.net -- PRDSQL01@v130.67.5.73-
+corpus.txt	34206	term	prdsql01	4H.COM fuzapq.j'prdsql01)
+corpus.txt	35828	term	prdsql01	BA6tvM-325-0067-prdsql01 \303\251 GZ2JFO5_KUTT
+corpus.txt	36419	term	prdsql01	unity | Payroll"prdsql01 -- secret_acces
+corpus.txt	36693	term	prdsql01	prdsql01_588 (b.local-ht
+corpus.txt	37807	term	PRDSQL01	'69:45:88:CD:19/PRDSQL01=376463897911802
+corpus.txt	42757	term	prdsql01	01:80:C1:15:60\302\240prdsql01 \303\251 myz..https:/
+corpus.txt	43216	term	PRDSQL01	pwd\011=\011'****'/PRDSQL01..
+corpus.txt	45977	term	prdsql01	\303\251 Falcon | drx\011prdsql01 -- 2a-ce-6b-7a-
+corpus.txt	46227	term	PRDSQL01	PRDSQL01_
+corpus.txt	47686	term	prdsql01	82-8567:acme -- prdsql01_

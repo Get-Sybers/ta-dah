@@ -1,0 +1,6 @@
+# ta-dah-features: 1
+# Feature-Recorder: email
+bulk_extractor	/evidence/share/archive.zip-4096-ZIP-0-GZIP-77	bulk_extractor:email	bob@initech.com	cc bob@initech.com\011ok
+bulk_extractor	/evidence/share/mail.eml-112	bulk_extractor:email	alice.ng@initech.com	To: alice.ng@initech.com\015\012From: 
+summary.txt	16	email	alice.ng@initech.com	From the share: alice.ng@initech.com, bob@initech.co
+summary.txt	38	email	bob@initech.com	ng@initech.com, bob@initech.com, files.initech.

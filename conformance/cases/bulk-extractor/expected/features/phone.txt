@@ -1,0 +1,4 @@
+# ta-dah-features: 1
+# Feature-Recorder: phone
+bulk_extractor	/evidence/share/notes.txt-80	bulk_extractor:telephone	(555) 867-5309	call (555) 867-5309 now
+summary.txt	74	phone_us_paren	(555) 867-5309	es.initech.com, (555) 867-5309, 10.9.8.7

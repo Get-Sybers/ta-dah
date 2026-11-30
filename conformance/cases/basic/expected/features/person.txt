@@ -1,0 +1,15 @@
+# ta-dah-features: 1
+# Feature-Recorder: person
+data/customers.csv	28	term	John Smith	1,John Smith,john.smith@acme
+data/customers.csv	105	term	Mary O'Neil	2,Mary O'Neil,MONEIL@ACMEWIDG
+docs/edge-cases.txt	623	term	jsmith	path C:\134Users\134jsmith\134Desktop\134acmewid
+docs/onboarding.md	43	term	John Smith	Your manager is John Smith (john.smith@acm
+docs/onboarding.md	131	term	Smith, John	estions contact Smith, John or email payrol
+docs/onboarding.md	205	term	Jos\303\251 \303\201lvarez	 office lead is Jos\303\251 \303\201lvarez <jose.alvarez@a
+docs/onboarding.md	277	term	Mary O'Neil	Mary O'Neil (moneil) runs P
+docs/onboarding.md	290	term	moneil	Mary O'Neil (moneil) runs Project F
+docs/onboarding.md	456	term	John	nal contact for John: jsmith1987@gma
+logs/access.log	14	term	jsmith	10.20.30.40 - jsmith [30/Nov/2026:10
+notes/jsmith_review.txt	23	term	jsmith	ance review for jsmith (John Smith)
+notes/jsmith_review.txt	31	term	John Smith	iew for jsmith (John Smith)
+notes/jsmith_review.txt	69	term	Mary O'Neil	Reviewer: Mary O'Neil

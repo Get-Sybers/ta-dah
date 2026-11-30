@@ -1,0 +1,3 @@
+# ta-dah-features: 1
+# Feature-Recorder: aws_access_key_id
+config/app.env	299	aws_access_key_id	AKIAIOSFODNN7EXAMPLE	access_key_id = AKIAIOSFODNN7EXAMPLE

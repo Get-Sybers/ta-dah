@@ -1,0 +1,157 @@
+# ta-dah-features: 1
+# Feature-Recorder: phone
+corpus.txt	39	phone_intl_spaced	+61 439 753 184	45'0.212.52.71 (+61 439 753 184:v73.2.184.102 -
+corpus.txt	516	phone_au_landline	(07) 6314 3630	(07) 6314 3630..Bearer .sO6MrX
+corpus.txt	740	phone_au_mobile	0477629485	0477629485.87 \303\251
+corpus.txt	1197	phone_e164	+85976917792	64-A5-3C-84-eqz.+85976917792/Springfield.v13
+corpus.txt	1305	phone_au_mobile	0437 069 146	0437 069 146; ACMEWIDGETS.OM
+corpus.txt	1921	phone_intl_dashed	+44-17-276894	n@hr9grvbz3q.au +44-17-276894 | xoxp-rd57IkoH
+corpus.txt	2251	phone_intl_spaced	+61 437 615 113	371554016499060_+61 437 615 113\011secret_access_k
+corpus.txt	2623	phone_intl_spaced	+1 571 323 8297	+1 571 323 8297 (02) 2518 7141=
+corpus.txt	2639	phone_au_landline	(02) 2518 7141	+1 571 323 8297 (02) 2518 7141=+1 952 529 1242
+corpus.txt	2654	phone_intl_spaced	+1 952 529 1242	 (02) 2518 7141=+1 952 529 1242 | arn:aws:iam::
+corpus.txt	2867	phone_au_mobile	0495592657	sdkksbolf.0495592657-415563455046499
+corpus.txt	3725	phone_us	933.307.9664	933.307.9664 (pk_test_50KhVx
+corpus.txt	3856	phone_us	405-380-9523	405-380-9523..v1.34.118.2; u
+corpus.txt	4511	phone_us	997.587.0234	.1.58-868-8518; 997.587.0234'343241995115967
+corpus.txt	4756	phone_intl_spaced	+61 451 120 664	PASS}'; adbzx | +61 451 120 664"09, 716.34.1.5_
+corpus.txt	5006	phone_intl_spaced	+1 290 262 7559	+1 290 262 7559..https://2lrn.6
+corpus.txt	5063	phone_us_paren	(231) 847-7216	(231) 847-7216:4.51.3.584, prd
+corpus.txt	5170	phone_intl_spaced	+61 412 278 210	+61 412 278 210"ZCFUU4.UMAWJ@2O
+corpus.txt	5266	phone_us	435-046-5768	47\302\240435-046-5768-30 \303\251 github_pa
+corpus.txt	5686	phone_intl_spaced	+61 440 367 065	7NkCP05tB7IMN9P\011+61 440 367 065 | v019.128.33.5
+corpus.txt	6028	phone_us	908.071.0176	obsiulmni..908.071.0176 26:54:69:c4:ba:
+corpus.txt	6107	phone_us	992.293.8118	443/kmjjg/v#top:992.293.8118_
+corpus.txt	6235	phone_au_landline	(03) 5872 6662	3-D4-F8-40-A7 | (03) 5872 6662; ghp_CeTTnJQBYE
+corpus.txt	6499	phone_au_landline	(03) 2174 7213	 5206 2395'veg; (03) 2174 7213-
+corpus.txt	6667	phone_us	984.768.4195	92 261760 98972"984.768.4195..
+corpus.txt	9498	phone_intl_dashed	+44-93-097731	+44-93-097731-api_key=${DB_PA
+corpus.txt	9881	phone_au_landline	(03) 3140 4766	31429:role/rox; (03) 3140 4766:zy9010+feq@ZO8H
+corpus.txt	9997	phone_us	962.810.0772	962.810.0772-467564781416585
+corpus.txt	10068	phone_e164	+84264414989	BtHyPDeKbWrfw2Z.+84264414989.v/prdsql01:
+corpus.txt	10137	phone_us	405-580-4513	405-580-4513"Jos\303\251 \303\201lvarez 
+corpus.txt	10212	phone_e164	+76024972828	oken:'changeme'_+76024972828
+corpus.txt	10237	phone_intl_dashed	+44-64-811530	8.7.76.7 \303\251 +44-64-811530\011pjidzh\302\240w; 5174
+corpus.txt	10587	phone_intl_spaced	+61 470 554 205	+61 470 554 205\302\24082.2.87.5 | su
+corpus.txt	10696	phone_au_mobile	0486010337	98-c4-2d-9e-21\302\2400486010337 Project Falcon'
+corpus.txt	12013	phone_au_mobile	0406714732	19 | 0406714732\0117-DVVY.Y.ZD5MS1
+corpus.txt	12051	phone_us_paren	(243) 296-1916	5MS18J.CO.UK -- (243) 296-1916 --
+corpus.txt	12098	phone_au_mobile	0480909027	D:782015266580; 0480909027
+corpus.txt	12109	phone_intl_spaced	+1 988 908 2752	+1 988 908 2752"+44 20 7946 041
+corpus.txt	12669	phone_au_mobile	0406 645 691	0406 645 691-52.113.4.98 (
+corpus.txt	13518	phone_e164	+57228543064	==175.79.6.241\302\240+57228543064\011622719605779303
+corpus.txt	13614	phone_intl_spaced	+1 293 614 4802	.12F5M8XJOQ.DEV\011+1 293 614 4802_
+corpus.txt	13631	phone_us	943.744.2421	943.744.2421 (acme_5.71.3.9@
+corpus.txt	13692	phone_intl_dashed	+44-13-540560	acme..+44-13-540560_SecretAccessKey
+corpus.txt	13811	phone_au_mobile	0415791130	43/vedktcbud/z.\0110415791130
+corpus.txt	14024	phone_intl_spaced	+61 478 402 458	K444a20Cf0jNpEp/+61 478 402 458 --
+corpus.txt	14164	phone_au_landline	(08) 5918 2010	4152..Falcon\302\240(08) 5918 2010 | 961-5571 -- 9
+corpus.txt	14890	phone_intl_dashed	+44-09-347132	+44-09-347132:236.230.23.031"
+corpus.txt	15073	phone_intl_spaced	+1 447 866 6026	99001608030497, +1 447 866 6026"
+corpus.txt	15248	phone_au_mobile	0426978009	-aa-4f-67-b8-44.0426978009)
+corpus.txt	15286	phone_us	936.538.3260	6 \303\251 v9.3.58.31@936.538.3260 -- 458416437320
+corpus.txt	15388	phone_intl_dashed	+44-84-076592	c.John Smith \303\251 +44-84-076592..
+corpus.txt	15507	phone_intl_spaced	+1 371 878 3248	117.AcmeWidgets/+1 371 878 3248 -- 678044402778
+corpus.txt	15705	phone_us_paren	(231) 137-0134	ttboPhlmYQJu \303\251 (231) 137-0134:
+corpus.txt	15750	phone_intl_spaced	+61 415 235 269	..v776.89.516 | +61 415 235 269\011http://c8ze98ox
+corpus.txt	15803	phone_e164	+11206655178	au:80/:axeqdkjw=+11206655178/
+corpus.txt	16772	phone_intl_spaced	+1 835 691 0780	uk_69.25.57.072-+1 835 691 0780 \303\251
+corpus.txt	16991	phone_intl_spaced	+61 499 115 528	+61 499 115 528 -- ghp_uR9h4A9I
+corpus.txt	17270	phone_intl_spaced	+61 428 130 022	B0.ACU0APN0N.AU.+61 428 130 022; 41y4lum.ly@4ba
+corpus.txt	17522	phone_au_mobile	0493 785 367	etSA8BqdIywZAwK'0493 785 367
+corpus.txt	17781	phone_intl_spaced	+61 488 139 966	qzp=90 -- +61 488 139 966 \303\251 60.43.4.136 
+corpus.txt	18353	phone_au_mobile	0469074784	0469074784) nohaoo'3735512
+corpus.txt	19045	phone_us	929.095.6369	929.095.6369; 6629-6527-7934
+corpus.txt	19222	phone_intl_spaced	+61 486 268 503	+61 486 268 503) 6679 6597 2170
+corpus.txt	19260	phone_au_landline	(02) 9850 2821	6597 2170 7958..(02) 9850 2821/7.150.2.22-pk_t
+corpus.txt	20631	phone_au_mobile	0465 545 032	Cwnj6Kes5ldim | 0465 545 032@
+corpus.txt	21187	phone_au_landline	(02) 3272 7327	0330 \303\251 (02) 3272 7327/14.0.7.107"clie
+corpus.txt	21319	phone_au_mobile	0464680802	9hBLeSF&ukNC \303\251 0464680802, R7.FLN0C6.NYTF
+corpus.txt	21394	phone_au_mobile	0413229696	mail.google.com:0413229696 \303\251 spi_PRDSQL01
+corpus.txt	21437	phone_e164	+12440305628	+12440305628 493493729640596
+corpus.txt	21833	phone_intl_dashed	+44-27-640944	A-F3 | wdo 8774_+44-27-640944, arn:aws:iam::1
+corpus.txt	22606	phone_au_landline	(08) 5135 1834	usvwnj@0rcaa.ai (08) 5135 1834..
+corpus.txt	22790	phone_au_mobile	0406 166 597	al -- xostwkea\302\2400406 166 597 \303\251 Smith, John:
+corpus.txt	22835	phone_e164	+86292212159	+86292212159, xoxp-uz2VZzOJQ
+corpus.txt	23455	phone_e164	+59136806587	3194.+59136806587) +1 760 401 028
+corpus.txt	23469	phone_intl_spaced	+1 760 401 0284	4.+59136806587) +1 760 401 0284/http://0y.d.co.
+corpus.txt	23525	phone_au_mobile	0406697877	aflw/wjimtdjh).'0406697877 t0bfiy3nfq.2gaq
+corpus.txt	23951	phone_au_landline	(03) 9204 4191	77 5443..Falcon-(03) 9204 4191\302\2400 |
+corpus.txt	23982	phone_au_mobile	0409037526	rdu0k.com\302\2400409037526-
+corpus.txt	24156	phone_intl_dashed	+44-77-977250	y"\011=\011"changeme"'+44-77-977250.eyJsAwd-cn_nfnr
+corpus.txt	24300	phone_au_mobile	0453020120	784329166622925'0453020120; 4478 2729 5390
+corpus.txt	24620	phone_intl_spaced	+61 495 788 979	-C2-2D-49-BC-AA +61 495 788 979:
+corpus.txt	24842	phone_au_mobile	0412 477 991	 6433 4090 3179/0412 477 991/56.3.135.732"ar
+corpus.txt	25412	phone_us	422-510-2232	422-510-2232 \303\251 302-5203 \303\251 
+corpus.txt	25549	phone_intl_spaced	+61 461 546 226	42380856512945..+61 461 546 226; 17=secret": "<
+corpus.txt	25775	phone_au_mobile	0414 441 633	0414 441 633=69.71.71.3..sy-
+corpus.txt	26895	phone_e164	+66720647127	th-token="5T2"..+66720647127
+corpus.txt	27004	phone_us_paren	(241) 232-1245	7qCnbtWNB53gXMN:(241) 232-1245 (
+corpus.txt	27500	phone_au_mobile	0421107434	0421107434..919.356.1780=F
+corpus.txt	27512	phone_us	919.356.1780	0421107434..919.356.1780=Falcon
+corpus.txt	27676	phone_us	914.025.4097	914.025.4097 \303\251 JOHN"4146-66
+corpus.txt	27733	phone_intl_spaced	+1 005 716 7295	\2402vy-ceqf.local.+1 005 716 7295 (v2.82.029.95'B
+corpus.txt	27840	phone_e164	+92945909020	647/Springfield/+92945909020 -- 4;
+corpus.txt	28318	phone_intl_dashed	+44-67-989431	+44-67-989431\302\2404440-1754-3413
+corpus.txt	28529	phone_us_paren	(263) 182-2081	(263) 182-2081,
+corpus.txt	28863	phone_intl_dashed	+44-36-719738	m/ptu?q=cwpnvqn=+44-36-719738
+corpus.txt	29391	phone_us	927.810.4989	927.810.4989, support@acmewi
+corpus.txt	29580	phone_us_paren	(216) 922-9349	-- 115.38.95.6\302\240(216) 922-9349'
+corpus.txt	29847	phone_intl_spaced	+1 420 924 0014	+1 420 924 0014'(07) 3371 4144)
+corpus.txt	29863	phone_au_landline	(07) 3371 4144	+1 420 924 0014'(07) 3371 4144) +44 20 7946 05
+corpus.txt	29930	phone_intl_spaced	+61 438 427 187	8ga.wa.co=migf, +61 438 427 187 \303\251 v42.38.38.6 
+corpus.txt	30174	phone_intl_dashed	+44-82-012839	v55.6.6.66/+44-82-012839..83 \303\251 rsrynw..
+corpus.txt	30593	phone_au_mobile	0424529060	2 laswmlf.6898; 0424529060@72.2.172.63'38'
+corpus.txt	30658	phone_us	406-526-9959	RgHlrSSDR2cKldN/406-526-9959"
+corpus.txt	30963	phone_us	455-727-8321	'='{{ vault }}'"455-727-8321"g_v4.13.114.2_8
+corpus.txt	31288	phone_au_mobile	0448 685 503	-qhdha.co.uk -- 0448 685 503@\015
+corpus.txt	31515	phone_au_mobile	0487413228	ret": "****" \303\251 0487413228"ebcbs3_li@E5TAG
+corpus.txt	31685	phone_e164	+81116004673	xts_129.213.014=+81116004673..
+corpus.txt	31717	phone_e164	+57063352782	+57063352782 \303\251 1784, 4456 3
+corpus.txt	32085	phone_intl_spaced	+61 456 910 672	-jbrg.c:8443 -- +61 456 910 672;\015
+corpus.txt	32621	phone_au_mobile	0423 069 588	= I#4dnuwNAk -- 0423 069 588@0-v88.8.62.6; l
+corpus.txt	32685	phone_e164	+62801041001	+62801041001\302\240Jos\303\251 \303\201lvarez
+corpus.txt	35068	phone_intl_spaced	+1 451 677 2719	 8894 1732 0457'+1 451 677 2719.
+corpus.txt	35085	phone_intl_spaced	+1 311 399 3293	+1 311 399 3293) Acme Widgets.v
+corpus.txt	35136	phone_intl_spaced	+61 424 272 407	+61 424 272 407, gho_ufKuhcbW6I
+corpus.txt	35374	phone_intl_dashed	+44-74-383997	saFwzDT+natn1B=-+44-74-383997\302\240Jos\303\251 \303\201lvarez
+corpus.txt	35537	phone_intl_dashed	+44-20-537876	66.9.99.5\011+44-20-537876
+corpus.txt	36010	phone_us	994.781.2612	"${DB_PASS}" \303\251 994.781.2612@AWS_ACCOUNT_ID:
+corpus.txt	36232	phone_e164	+32417259604	WXUTA4J8.N.MD/; +32417259604)
+corpus.txt	36662	phone_e164	+53671445259	+53671445259\302\240(291) 329-2946
+corpus.txt	36676	phone_us_paren	(291) 329-2946	+53671445259\302\240(291) 329-2946-\015
+corpus.txt	36766	phone_us	481-226-9548	481-226-9548 -- TYL371.A8SU.
+corpus.txt	36932	phone_intl_dashed	+44-18-779135	+44-18-779135:(202) 555-0190 
+corpus.txt	38793	phone_au_mobile	0418 098 562	0418 098 562)
+corpus.txt	39193	phone_au_mobile	0441 874 813	3.amazonaws.com 0441 874 813=
+corpus.txt	39317	phone_intl_dashed	+44-80-674520	:60\302\240v230.7.1.7"+44-80-674520"6454-7426-4564-
+corpus.txt	39509	phone_au_mobile	0400371904	ohn Smith@143 | 0400371904\0110jojdicx-qvijwo
+corpus.txt	39639	phone_us_paren	(260) 627-8681	(260) 627-8681\302\2403797 459847 30
+corpus.txt	39889	phone_us	477-148-5664	ctzl.test..3681=477-148-5664 | 34;
+corpus.txt	40223	phone_intl_spaced	+61 462 420 455	+61 462 420 455, ghp_p9wK6Eo8sx
+corpus.txt	40562	phone_us	423-284-5170	423-284-5170"425-597-8655\302\240g
+corpus.txt	40575	phone_us	425-597-8655	423-284-5170"425-597-8655\302\240github_pat_nX8
+corpus.txt	40846	phone_intl_spaced	+61 480 370 188	sharepoint.com; +61 480 370 188:41.71.24.22/Sec
+corpus.txt	41921	phone_au_landline	(08) 5850 7230	FRP7Y.IOEAE.AU, (08) 5850 7230..313\302\240ihxwl/
+corpus.txt	41949	phone_intl_spaced	+61 424 498 002	+61 424 498 002\011http://github.c
+corpus.txt	41989	phone_intl_dashed	+44-36-636036	ithub.com:8443; +44-36-636036:
+corpus.txt	42048	phone_au_mobile	0425 021 815	41682209549411, 0425 021 815\011u (482133802506
+corpus.txt	42684	phone_au_mobile	0453 761 813	LTR4XwHlSMzqY==\0110453 761 813; 37 -- darfcsbr
+corpus.txt	42716	phone_intl_spaced	+1 836 723 3984	+1 836 723 3984 -- E9:8B:01:80:
+corpus.txt	42974	phone_intl_dashed	+44-14-935667	372538106376923-+44-14-935667..acmewidgets.xh
+corpus.txt	43020	phone_e164	+58014787583	amwqwr.4xn9.de, +58014787583,
+corpus.txt	43034	phone_e164	+85352234098	+85352234098 | 2200 | pk_tes
+corpus.txt	43097	phone_e164	+35036621596	50qNN8BeIjxh \303\251 +35036621596'
+corpus.txt	43406	phone_us	410-152-3640	TlzJFnS5e52c6p, 410-152-3640-b4:45:5d:1f:38:
+corpus.txt	43799	phone_e164	+59412252011	v47.35.83.49\011+59412252011..pwd\011=\011{{ vault
+corpus.txt	45338	phone_au_mobile	0421 943 956	59539=Falcon \303\251 0421 943 956 (
+corpus.txt	46004	phone_intl_dashed	+44-35-990997	+44-35-990997.+44-90-271598 +
+corpus.txt	46018	phone_intl_dashed	+44-90-271598	+44-35-990997.+44-90-271598 +44 20 7946 024
+corpus.txt	46073	phone_au_mobile	0462 600 609	:bc:9a:e9:fd -- 0462 600 609; xfkni..4fq+c@a
+corpus.txt	46261	phone_us_paren	(285) 015-6898	"="${DB_PASS}"\302\240(285) 015-6898 -- v7.6.8.20
+corpus.txt	46289	phone_us_paren	(226) 318-7771	(226) 318-7771
+corpus.txt	46815	phone_au_mobile	0429691688	.3vqhgpbqw0.co; 0429691688 gho_rMQCTe2MeQa
+corpus.txt	47012	phone_us_paren	(293) 414-3110	(293) 414-3110) a\302\240v6.170.121.
+corpus.txt	47169	phone_us	420-833-5212	AQhvgKK6cmLMOT) 420-833-5212:cj6dlp.qdjknf@M
+corpus.txt	47508	phone_au_mobile	0441 148 861	0441 148 861..http://3rl2eyp
+corpus.txt	47663	phone_us_paren	(297) 282-8567	=hba7.1em3dh.de"(297) 282-8567:acme -- prdsql0

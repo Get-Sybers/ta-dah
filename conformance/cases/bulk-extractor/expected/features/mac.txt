@@ -1,0 +1,4 @@
+# ta-dah-features: 1
+# Feature-Recorder: mac
+bulk_extractor	/evidence/share/capture.pcap-2100	bulk_extractor:ether	00:1b:44:11:3a:b7	
+summary.txt	125	mac_colon	00:1b:44:11:3a:b7	37586899855 mac 00:1b:44:11:3a:b7

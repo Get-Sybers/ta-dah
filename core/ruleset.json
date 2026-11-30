@@ -1,0 +1,905 @@
+{
+  "version": 1,
+  "name": "ta-dah default ruleset",
+  "description": "Central detection + mapping rules shared by every executor. See core/SPEC.md.",
+  "context": "context/tadah.json",
+  "charsets": {
+    "none": "",
+    "alnum": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+    "alnum_dash": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_",
+    "alnum_b64": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/="
+  },
+  "scan": {
+    "exclude_dirs": [
+      ".git",
+      ".hg",
+      ".svn",
+      ".tadah",
+      "node_modules",
+      "__pycache__",
+      ".venv",
+      "venv"
+    ],
+    "binary_sniff_bytes": 8192,
+    "context_bytes": 16,
+    "min_term_length": 2
+  },
+  "bulk_extractor": {
+    "recorders": {
+      "ccn": "credit_card",
+      "domain": "domain",
+      "email": "email",
+      "ether": "mac",
+      "ip": "ipv4",
+      "telephone": "phone",
+      "url": "url"
+    }
+  },
+  "categories": {
+    "aws_access_key_id": {
+      "priority": 1,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "none",
+      "generator": {
+        "type": "canary",
+        "kind": "aws_keys",
+        "field": "aws_access_key_id",
+        "pair_with": null,
+        "fallback": {
+          "type": "shape",
+          "keep_prefix": 4,
+          "hex": false,
+          "fixed_digits": "",
+          "luhn": false
+        }
+      }
+    },
+    "aws_secret_access_key": {
+      "priority": 1,
+      "enabled": true,
+      "boundary": "alnum_b64",
+      "normalize": "none",
+      "generator": {
+        "type": "canary",
+        "kind": "aws_keys",
+        "field": "aws_secret_access_key",
+        "pair_with": "aws_access_key_id",
+        "fallback": {
+          "type": "shape",
+          "keep_prefix": 0,
+          "hex": false,
+          "fixed_digits": "",
+          "luhn": false
+        }
+      }
+    },
+    "github_token": {
+      "priority": 2,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "none",
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 4,
+        "hex": false,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
+    "slack_token": {
+      "priority": 2,
+      "enabled": true,
+      "boundary": "alnum_dash",
+      "normalize": "none",
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 5,
+        "hex": false,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
+    "stripe_key": {
+      "priority": 2,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "none",
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 8,
+        "hex": false,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
+    "google_api_key": {
+      "priority": 2,
+      "enabled": true,
+      "boundary": "alnum_dash",
+      "normalize": "none",
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 4,
+        "hex": false,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
+    "jwt": {
+      "priority": 2,
+      "enabled": true,
+      "boundary": "alnum_dash",
+      "normalize": "none",
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 3,
+        "hex": false,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
+    "password": {
+      "priority": 3,
+      "enabled": true,
+      "boundary": "none",
+      "normalize": "none",
+      "keep": {
+        "exact": [
+          "changeme",
+          "password",
+          "secret",
+          "example",
+          "none",
+          "null",
+          "true",
+          "false",
+          "redacted",
+          "hunter2"
+        ],
+        "suffix": [],
+        "regex": [
+          "^\\$\\{[^}]*\\}$",
+          "^\\{\\{.*\\}\\}$",
+          "^%\\(",
+          "^<.*>$",
+          "^\\*+$",
+          "^x+$",
+          "^\\$[a-z_][a-z0-9_]*$"
+        ]
+      },
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 0,
+        "hex": false,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
+    "bearer_token": {
+      "priority": 3,
+      "enabled": true,
+      "boundary": "none",
+      "normalize": "none",
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 0,
+        "hex": false,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
+    "url": {
+      "priority": 5,
+      "enabled": false,
+      "boundary": "none",
+      "normalize": "none",
+      "keep": {
+        "exact": [],
+        "suffix": [],
+        "regex": [
+          "^https?://([a-z0-9-]+\\.)*(example\\.com|example\\.net|example\\.org|github\\.com|githubusercontent\\.com|gitlab\\.com|bitbucket\\.org|google\\.com|googleapis\\.com|gstatic\\.com|googleusercontent\\.com|gmail\\.com|googlemail\\.com|youtube\\.com|outlook\\.com|hotmail\\.com|live\\.com|msn\\.com|microsoft\\.com|microsoftonline\\.com|office\\.com|office365\\.com|azure\\.com|azureedge\\.net|amazon\\.com|cloudfront\\.net|apple\\.com|icloud\\.com|me\\.com|yahoo\\.com|proton\\.me|protonmail\\.com|npmjs\\.com|npmjs\\.org|pypi\\.org|python\\.org|pythonhosted\\.org|golang\\.org|nuget\\.org|docker\\.com|docker\\.io|kubernetes\\.io|k8s\\.io|stackoverflow\\.com|wikipedia\\.org|mozilla\\.org|w3\\.org|json-schema\\.org|schema\\.org|apache\\.org|cloudflare\\.com|atlassian\\.com|readthedocs\\.io|readthedocs\\.org|rubygems\\.org|crates\\.io|maven\\.org|jquery\\.com|jsdelivr\\.net|unpkg\\.com|openai\\.com|anthropic\\.com|twitter\\.com|x\\.com|facebook\\.com|linkedin\\.com|instagram\\.com|zoom\\.us|digicert\\.com|letsencrypt\\.org|stripe\\.com|paypal\\.com|twilio\\.com|sendgrid\\.net|cluster\\.local|storage\\.local)([:/?#]|$)",
+          "^https?://([a-z0-9-]+\\.)*[a-z0-9-]+\\.(example|test|invalid|localhost)([:/?#]|$)",
+          "^https?://localhost([:/?#]|$)"
+        ]
+      },
+      "generator": {
+        "type": "canary",
+        "kind": "web",
+        "field": "token_url",
+        "pair_with": null,
+        "fallback": {
+          "type": "template",
+          "templates": "url_templates",
+          "case": "none"
+        }
+      }
+    },
+    "email": {
+      "priority": 10,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "keep": {
+        "exact": [
+          "git@github.com",
+          "git@gitlab.com",
+          "git@bitbucket.org",
+          "noreply@github.com"
+        ],
+        "suffix": [],
+        "regex": [
+          "\\.(example|test|invalid|localhost)$"
+        ]
+      },
+      "generator": {
+        "type": "email",
+        "local_templates": "email_local_templates",
+        "role_mailboxes": [
+          "abuse",
+          "accounts",
+          "admin",
+          "administrator",
+          "alerts",
+          "billing",
+          "careers",
+          "contact",
+          "devops",
+          "enquiries",
+          "feedback",
+          "finance",
+          "hello",
+          "help",
+          "helpdesk",
+          "hostmaster",
+          "hr",
+          "info",
+          "it",
+          "jobs",
+          "legal",
+          "mail",
+          "marketing",
+          "media",
+          "no-reply",
+          "noc",
+          "noreply",
+          "notifications",
+          "office",
+          "ops",
+          "orders",
+          "postmaster",
+          "press",
+          "privacy",
+          "reception",
+          "root",
+          "sales",
+          "security",
+          "service",
+          "servicedesk",
+          "support",
+          "sysadmin",
+          "team",
+          "webmaster"
+        ],
+        "domain_category": "domain",
+        "mail_domain_category": "mail_domain",
+        "person_categories": [
+          "person",
+          "username"
+        ],
+        "safe_suffixes": [
+          ".example",
+          ".test",
+          ".invalid"
+        ]
+      }
+    },
+    "aws_account_id": {
+      "priority": 12,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "digits",
+      "keep": {
+        "exact": [
+          "123456789012",
+          "111122223333",
+          "000000000000"
+        ],
+        "suffix": [],
+        "regex": []
+      },
+      "generator": {
+        "type": "template",
+        "templates": "aws_account_templates",
+        "case": "none"
+      }
+    },
+    "domain": {
+      "priority": 20,
+      "enabled": true,
+      "boundary": "alnum_dash",
+      "normalize": "lower",
+      "keep": {
+        "exact": [
+          "system.io",
+          "system.net",
+          "java.net",
+          "asp.net",
+          "vb.net",
+          "ado.net",
+          "dot.net",
+          "microsoft.net",
+          "socket.io",
+          "localhost.localdomain"
+        ],
+        "suffix": [
+          "example.com",
+          "example.net",
+          "example.org",
+          "github.com",
+          "githubusercontent.com",
+          "gitlab.com",
+          "bitbucket.org",
+          "google.com",
+          "googleapis.com",
+          "gstatic.com",
+          "googleusercontent.com",
+          "gmail.com",
+          "googlemail.com",
+          "youtube.com",
+          "outlook.com",
+          "hotmail.com",
+          "live.com",
+          "msn.com",
+          "microsoft.com",
+          "microsoftonline.com",
+          "office.com",
+          "office365.com",
+          "azure.com",
+          "azureedge.net",
+          "amazon.com",
+          "cloudfront.net",
+          "apple.com",
+          "icloud.com",
+          "me.com",
+          "yahoo.com",
+          "proton.me",
+          "protonmail.com",
+          "npmjs.com",
+          "npmjs.org",
+          "pypi.org",
+          "python.org",
+          "pythonhosted.org",
+          "golang.org",
+          "nuget.org",
+          "docker.com",
+          "docker.io",
+          "kubernetes.io",
+          "k8s.io",
+          "stackoverflow.com",
+          "wikipedia.org",
+          "mozilla.org",
+          "w3.org",
+          "json-schema.org",
+          "schema.org",
+          "apache.org",
+          "cloudflare.com",
+          "atlassian.com",
+          "readthedocs.io",
+          "readthedocs.org",
+          "rubygems.org",
+          "crates.io",
+          "maven.org",
+          "jquery.com",
+          "jsdelivr.net",
+          "unpkg.com",
+          "openai.com",
+          "anthropic.com",
+          "twitter.com",
+          "x.com",
+          "facebook.com",
+          "linkedin.com",
+          "instagram.com",
+          "zoom.us",
+          "digicert.com",
+          "letsencrypt.org",
+          "stripe.com",
+          "paypal.com",
+          "twilio.com",
+          "sendgrid.net",
+          "cluster.local",
+          "storage.local"
+        ],
+        "regex": []
+      },
+      "generator": {
+        "type": "domain",
+        "root_templates": "domain_root_templates",
+        "second_levels": [
+          "com",
+          "net",
+          "org",
+          "gov",
+          "edu",
+          "co",
+          "ac",
+          "ltd",
+          "plc",
+          "nhs",
+          "sch",
+          "mil",
+          "asn",
+          "id",
+          "gen"
+        ],
+        "tenant_roots": [
+          "sharepoint.com",
+          "atlassian.net",
+          "slack.com",
+          "okta.com",
+          "my.salesforce.com",
+          "salesforce.com",
+          "zendesk.com",
+          "service-now.com",
+          "herokuapp.com",
+          "amazonaws.com",
+          "azurewebsites.net",
+          "blob.core.windows.net",
+          "onmicrosoft.com",
+          "auth0.com",
+          "freshdesk.com",
+          "myshopify.com",
+          "github.io"
+        ],
+        "generic_labels": [
+          "www",
+          "mail",
+          "smtp",
+          "imap",
+          "pop",
+          "mx",
+          "ns",
+          "ns1",
+          "ns2",
+          "api",
+          "app",
+          "apps",
+          "web",
+          "portal",
+          "login",
+          "auth",
+          "sso",
+          "vpn",
+          "remote",
+          "dev",
+          "test",
+          "qa",
+          "uat",
+          "stage",
+          "staging",
+          "prod",
+          "production",
+          "beta",
+          "cdn",
+          "static",
+          "assets",
+          "img",
+          "media",
+          "files",
+          "docs",
+          "wiki",
+          "intranet",
+          "extranet",
+          "git",
+          "ci",
+          "jenkins",
+          "build",
+          "jira",
+          "confluence",
+          "admin",
+          "internal",
+          "corp",
+          "office",
+          "db",
+          "sql",
+          "cache",
+          "redis",
+          "kafka",
+          "k8s",
+          "cluster",
+          "grafana",
+          "monitor",
+          "status",
+          "help",
+          "support",
+          "shop",
+          "store",
+          "blog",
+          "news",
+          "m",
+          "mobile",
+          "ftp",
+          "sftp",
+          "backup",
+          "logs",
+          "my",
+          "blob",
+          "core",
+          "s3",
+          "ec2",
+          "rds",
+          "sts",
+          "iam",
+          "lambda",
+          "elb",
+          "compute",
+          "dynamodb",
+          "sqs",
+          "sns",
+          "cloudfront",
+          "us-east-1",
+          "us-east-2",
+          "us-west-1",
+          "us-west-2",
+          "eu-west-1",
+          "eu-west-2",
+          "eu-west-3",
+          "eu-central-1",
+          "eu-north-1",
+          "ap-southeast-1",
+          "ap-southeast-2",
+          "ap-northeast-1",
+          "ap-northeast-2",
+          "ap-south-1",
+          "ca-central-1",
+          "sa-east-1"
+        ],
+        "label_category": "hostname",
+        "tenant_label_category": "tenant_label"
+      }
+    },
+    "ipv4": {
+      "priority": 30,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "none",
+      "validator": "ipv4",
+      "keep": {
+        "exact": [],
+        "suffix": [],
+        "regex": [
+          "^(0|127|255)\\.",
+          "^[0-9]\\.[0-9]\\.[0-9]{1,3}\\.[0-9]{1,3}$",
+          "^(198\\.1[89]|192\\.0\\.2|198\\.51\\.100|203\\.0\\.113)\\."
+        ]
+      },
+      "generator": {
+        "type": "ipv4",
+        "networks": "ipv4_networks"
+      }
+    },
+    "mac": {
+      "priority": 30,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "keep": {
+        "exact": [
+          "00:00:00:00:00:00",
+          "ff:ff:ff:ff:ff:ff",
+          "00-00-00-00-00-00",
+          "ff-ff-ff-ff-ff-ff"
+        ],
+        "suffix": [],
+        "regex": []
+      },
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 0,
+        "hex": true,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
+    "credit_card": {
+      "priority": 40,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "digits",
+      "validator": "luhn",
+      "keep": {
+        "exact": [],
+        "suffix": [],
+        "regex": [
+          "^4000 ?-?00"
+        ]
+      },
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 0,
+        "hex": false,
+        "fixed_digits": "400000",
+        "luhn": true
+      }
+    },
+    "phone": {
+      "priority": 45,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "digits",
+      "keep": {
+        "exact": [],
+        "suffix": [],
+        "regex": [
+          "555-01[0-9][0-9]$",
+          "^\\+1 202-555-01",
+          "^\\+44 20 7946 0",
+          "^\\+44 7700 900"
+        ]
+      },
+      "generator": {
+        "type": "template",
+        "templates": "phone_templates",
+        "case": "none"
+      }
+    },
+    "person": {
+      "priority": 60,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "generator": {
+        "type": "person",
+        "first": "first_names",
+        "last": "last_names"
+      }
+    },
+    "username": {
+      "priority": 60,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "generator": {
+        "type": "person",
+        "first": "first_names",
+        "last": "last_names"
+      }
+    },
+    "org": {
+      "priority": 60,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "generator": {
+        "type": "template",
+        "templates": "org_templates",
+        "case": "none"
+      }
+    },
+    "project": {
+      "priority": 60,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "generator": {
+        "type": "template",
+        "templates": "project_templates",
+        "case": "none"
+      }
+    },
+    "hostname": {
+      "priority": 60,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "generator": {
+        "type": "template",
+        "templates": "host_label_templates",
+        "case": "lower"
+      }
+    },
+    "location": {
+      "priority": 60,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "generator": {
+        "type": "template",
+        "templates": "location_templates",
+        "case": "none"
+      }
+    },
+    "custom": {
+      "priority": 60,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "generator": {
+        "type": "template",
+        "templates": "custom_templates",
+        "case": "none"
+      }
+    },
+    "tenant_label": {
+      "priority": 90,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "generator": {
+        "type": "template",
+        "templates": "tenant_label_templates",
+        "case": "lower"
+      },
+      "internal": true
+    },
+    "mail_domain": {
+      "priority": 90,
+      "enabled": true,
+      "boundary": "alnum",
+      "normalize": "lower",
+      "generator": {
+        "type": "template",
+        "templates": "mail_domain_templates",
+        "case": "lower"
+      },
+      "internal": true
+    }
+  },
+  "detectors": [
+    {
+      "id": "aws_access_key_id",
+      "category": "aws_access_key_id",
+      "pattern": "(AKIA|ASIA|ABIA|ACCA)[A-Z0-9]{16}"
+    },
+    {
+      "id": "aws_secret_access_key",
+      "category": "aws_secret_access_key",
+      "ignore_case": true,
+      "pattern": "secret_?access_?key[\"']?[ \t]*[:=][ \t]*[\"']?[a-z0-9/+]{40}",
+      "value": "[a-z0-9/+]{40}$"
+    },
+    {
+      "id": "github_token",
+      "category": "github_token",
+      "pattern": "(ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{36}"
+    },
+    {
+      "id": "github_pat",
+      "category": "github_token",
+      "pattern": "github_pat_[A-Za-z0-9_]{82}"
+    },
+    {
+      "id": "slack_token",
+      "category": "slack_token",
+      "pattern": "xox[abposr]-[A-Za-z0-9-]{10,}"
+    },
+    {
+      "id": "stripe_key",
+      "category": "stripe_key",
+      "pattern": "(sk|rk|pk)_(live|test)_[A-Za-z0-9]{16,}"
+    },
+    {
+      "id": "google_api_key",
+      "category": "google_api_key",
+      "pattern": "AIza[A-Za-z0-9_-]{35}"
+    },
+    {
+      "id": "jwt",
+      "category": "jwt",
+      "pattern": "eyJ[A-Za-z0-9_-]{8,}\\.eyJ[A-Za-z0-9_-]{8,}\\.[A-Za-z0-9_-]{8,}"
+    },
+    {
+      "id": "password_quoted",
+      "category": "password",
+      "ignore_case": true,
+      "pattern": "(password|passwd|pwd|secret|client_secret|api_?key|access_?token|auth_?token)[\"']?[ \t]*[:=][ \t]*[\"'][a-z0-9 !#$%&()*+,./:;<=>?@^_`{|}~-]{4,}",
+      "value": "[a-z0-9 !#$%&()*+,./:;<=>?@^_`{|}~-]{4,}$"
+    },
+    {
+      "id": "password_connstring",
+      "category": "password",
+      "ignore_case": true,
+      "pattern": "(password|pwd)=[a-z0-9!#$%&()*+,./:<>?@^_`{|}~-]{4,}",
+      "value": "[a-z0-9!#$%&()*+,./:<>?@^_`{|}~-]{4,}$"
+    },
+    {
+      "id": "bearer_token",
+      "category": "bearer_token",
+      "ignore_case": true,
+      "pattern": "bearer [a-z0-9._~+/-]{20,}=*",
+      "value": "[a-z0-9._~+/-]{20,}=*$"
+    },
+    {
+      "id": "url",
+      "category": "url",
+      "pattern": "https?://[A-Za-z0-9.-]+(:[0-9]{1,5})?(/([A-Za-z0-9._~%!$&'()*+,;=:@/?#-]*[A-Za-z0-9_~%$&+=/#-])?)?"
+    },
+    {
+      "id": "email",
+      "category": "email",
+      "pattern": "[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\\.[A-Za-z0-9-]+)*\\.[A-Za-z]{2,24}"
+    },
+    {
+      "id": "aws_account_arn",
+      "category": "aws_account_id",
+      "pattern": "arn:aws[a-z-]*:[a-z0-9-]*:[a-z0-9-]*:[0-9]{12}",
+      "value": "[0-9]{12}$"
+    },
+    {
+      "id": "aws_account_assign",
+      "category": "aws_account_id",
+      "ignore_case": true,
+      "pattern": "(aws_?)?account_?id[\"']?[ \t]*[:=][ \t]*[\"']?[0-9]{12}",
+      "value": "[0-9]{12}$"
+    },
+    {
+      "id": "domain",
+      "category": "domain",
+      "ignore_case": true,
+      "pattern": "[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?(\\.[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?)*\\.(localdomain|consulting|insurance|solutions|internal|intranet|ventures|capital|company|digital|finance|systems|agency|design|online|studio|legal|local|media|asia|bank|corp|news|shop|site|tech|biz|com|edu|gov|lan|law|mil|net|org|ae|ai|ar|at|au|br|ca|ch|cl|cn|co|cz|de|dk|eg|es|eu|fi|fr|gr|hk|hu|ie|il|io|it|jp|ke|kr|lu|me|mx|nl|no|nz|pe|ph|ro|ru|sa|se|sg|sk|th|tv|tw|ua|uk|us|vn|za)",
+      "not_followed_by": "\\.[a-z0-9]"
+    },
+    {
+      "id": "ipv4",
+      "category": "ipv4",
+      "pattern": "[0-9]{1,3}\\.[0-9]{1,3}\\.[0-9]{1,3}\\.[0-9]{1,3}",
+      "not_preceded_by": "[0-9]\\.",
+      "not_followed_by": "\\.[0-9]"
+    },
+    {
+      "id": "mac_colon",
+      "category": "mac",
+      "pattern": "[0-9A-Fa-f]{2}:[0-9A-Fa-f]{2}:[0-9A-Fa-f]{2}:[0-9A-Fa-f]{2}:[0-9A-Fa-f]{2}:[0-9A-Fa-f]{2}"
+    },
+    {
+      "id": "mac_dash",
+      "category": "mac",
+      "pattern": "[0-9A-Fa-f]{2}-[0-9A-Fa-f]{2}-[0-9A-Fa-f]{2}-[0-9A-Fa-f]{2}-[0-9A-Fa-f]{2}-[0-9A-Fa-f]{2}"
+    },
+    {
+      "id": "credit_card",
+      "category": "credit_card",
+      "pattern": "[0-9]{4}[ -]?[0-9]{4}[ -]?[0-9]{4}[ -]?[0-9]{4}"
+    },
+    {
+      "id": "credit_card_amex",
+      "category": "credit_card",
+      "pattern": "3[47][0-9]{2}[ -]?[0-9]{6}[ -]?[0-9]{5}"
+    },
+    {
+      "id": "phone_intl_spaced",
+      "category": "phone",
+      "pattern": "\\+[1-9][0-9]{0,2} [0-9]{2,6} [0-9]{2,6}( [0-9]{2,6})?( [0-9]{2,6})?"
+    },
+    {
+      "id": "phone_intl_dashed",
+      "category": "phone",
+      "pattern": "\\+[1-9][0-9]{0,2}-[0-9]{2,6}-[0-9]{2,6}(-[0-9]{2,6})?(-[0-9]{2,6})?"
+    },
+    {
+      "id": "phone_e164",
+      "category": "phone",
+      "pattern": "\\+[1-9][0-9]{7,14}"
+    },
+    {
+      "id": "phone_us_paren",
+      "category": "phone",
+      "pattern": "\\([2-9][0-9]{2}\\) ?[0-9]{3}-[0-9]{4}"
+    },
+    {
+      "id": "phone_us",
+      "category": "phone",
+      "pattern": "[2-9][0-9]{2}[-.][0-9]{3}[-.][0-9]{4}"
+    },
+    {
+      "id": "phone_au_landline",
+      "category": "phone",
+      "pattern": "\\(0[2-9]\\) ?[0-9]{4} ?[0-9]{4}"
+    },
+    {
+      "id": "phone_au_mobile",
+      "category": "phone",
+      "pattern": "04[0-9]{2} ?[0-9]{3} ?[0-9]{3}"
+    }
+  ]
+}

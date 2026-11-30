@@ -1,0 +1,16 @@
+# ta-dah-features: 1
+# Feature-Recorder: jwt
+corpus.txt	602	jwt	eyJpIput-UATIAn.eyJVH4V0Mt4xhll0rOxTxQq.tumjm4pzwVJ2rD8c	j8ars04.pd.org, eyJpIput-UATIAn.eyJVH4V0Mt4xhll0rOxTxQq.tumjm4pzwVJ2rD8c\302\240MONEIL@ACME.SH
+corpus.txt	7010	jwt	eyJbvzoAnVU8-Cb.eyJs-jpve7XfqK2vCEovOGr.xvoZHO645EFtn4WS	h0orOsH5lQH'/i; eyJbvzoAnVU8-Cb.eyJs-jpve7XfqK2vCEovOGr.xvoZHO645EFtn4WS@
+corpus.txt	8238	jwt	eyJ71MBwGkRnpQ8.eyJkjfgudyGqCU7PRnzuTRn.cLd4-VnEhNBQ8Yu8	eyJ71MBwGkRnpQ8.eyJkjfgudyGqCU7PRnzuTRn.cLd4-VnEhNBQ8Yu8"
+corpus.txt	11658	jwt	eyJ1q_R8UyiUCZP.eyJFXEhF8BCqgdbbHpZ_Orl.hKgfZWvgYkpW6brk	xoxp-Flp7HumQz) eyJ1q_R8UyiUCZP.eyJFXEhF8BCqgdbbHpZ_Orl.hKgfZWvgYkpW6brk; 663.8.45
+corpus.txt	16909	jwt	eyJ32mkJN4CLzBp.eyJvmmyYAuE3FatfJDCPA2m.M_fPwZMU_gOXD22-	5608847845"acme.eyJ32mkJN4CLzBp.eyJvmmyYAuE3FatfJDCPA2m.M_fPwZMU_gOXD22-) http://uenq3.b
+corpus.txt	18495	jwt	eyJzhuODUSOyqNU.eyJrqqWcNoVcq_eCoLVlCKT.La8Z7Uj7mGxIBAD8	74101:role/e \303\251 eyJzhuODUSOyqNU.eyJrqqWcNoVcq_eCoLVlCKT.La8Z7Uj7mGxIBAD8.prdsql01/68/\015
+corpus.txt	19309	jwt	eyJwX8Lfrl0UsL8.eyJppJuuG980TFhBvUT3E_M.DgYeV_LJ1yV-9CDd	_5U71lNxVunhON9:eyJwX8Lfrl0UsL8.eyJppJuuG980TFhBvUT3E_M.DgYeV_LJ1yV-9CDd:jsmith'
+corpus.txt	23139	jwt	eyJZDdqArKrKjJF.eyJMp5S9k9P-BNWMD5B4D2h.n_SgDK3GVXOIhZ5X	mple.com; rllb, eyJZDdqArKrKjJF.eyJMp5S9k9P-BNWMD5B4D2h.n_SgDK3GVXOIhZ5X (
+corpus.txt	24170	jwt	eyJsAwd-cn_nfnr.eyJUjqmbAINi7pnUBOMTKYT.uuqYE8Hik3PLFUNc	"'+44-77-977250.eyJsAwd-cn_nfnr.eyJUjqmbAINi7pnUBOMTKYT.uuqYE8Hik3PLFUNc'32.49.211.57 j-
+corpus.txt	29295	jwt	eyJttzYxGQXl6rA.eyJErJsRHLnyvlJjAJejEtG.siThun5jr9fuA_9R	swd: ${DB_PASS}@eyJttzYxGQXl6rA.eyJErJsRHLnyvlJjAJejEtG.siThun5jr9fuA_9R; 5e-7f-48-c0-5e
+corpus.txt	31160	jwt	eyJrO0w4sdaYzvN.eyJFUTmzT0G6bPxLBgVBGEQ.lyyu5UziEZyIamsT	/34y0w.uk:8443 (eyJrO0w4sdaYzvN.eyJFUTmzT0G6bPxLBgVBGEQ.lyyu5UziEZyIamsT:bd:0f:07:5b:76:
+corpus.txt	33143	jwt	eyJrPFLnjfl6zA9.eyJs5vVqY2hiyRPxuxIP7i_.u_gNfit-rrr2f7FS	eyJrPFLnjfl6zA9.eyJs5vVqY2hiyRPxuxIP7i_.u_gNfit-rrr2f7FS\302\240mail.google.co
+corpus.txt	33999	jwt	eyJNXUYEkTiWr1R.eyJzmPzxeyRBg1HilRLK6nh.DHzQmLyd-0wWcnTl	 (JOHN; Payroll"eyJNXUYEkTiWr1R.eyJzmPzxeyRBg1HilRLK6nh.DHzQmLyd-0wWcnTl@gqfkdr"
+corpus.txt	34305	jwt	eyJzqlpkOLyevFM.eyJIFK-jf5cU_vyuuN0k0xr.rsJz7wWyLt-WRdwE	eyJzqlpkOLyevFM.eyJIFK-jf5cU_vyuuN0k0xr.rsJz7wWyLt-WRdwE) 130-9312/278.1

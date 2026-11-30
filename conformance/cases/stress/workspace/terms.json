@@ -1,0 +1,95 @@
+{
+  "terms": [
+    {
+      "category": "org",
+      "values": [
+        "Acme Widgets",
+        "AcmeWidgets",
+        "ACME"
+      ],
+      "fake": "Ta-dah Holdings"
+    },
+    {
+      "category": "org",
+      "values": [
+        "Globex"
+      ]
+    },
+    {
+      "category": "domain",
+      "values": [
+        "acmewidgets.com"
+      ],
+      "fake": "tadah.example"
+    },
+    {
+      "category": "person",
+      "values": [
+        "John Smith",
+        "Smith, John",
+        "John",
+        "jsmith"
+      ]
+    },
+    {
+      "category": "username",
+      "values": [
+        "svc_billing"
+      ]
+    },
+    {
+      "category": "person",
+      "values": [
+        "José Álvarez"
+      ]
+    },
+    {
+      "category": "person",
+      "values": [
+        "Mary O'Neil",
+        "moneil"
+      ]
+    },
+    {
+      "category": "project",
+      "values": [
+        "Project Falcon",
+        "Falcon"
+      ]
+    },
+    {
+      "category": "hostname",
+      "values": [
+        "PRDSQL01",
+        "prdweb02"
+      ]
+    },
+    {
+      "category": "location",
+      "values": [
+        "Springfield"
+      ]
+    },
+    {
+      "category": "location",
+      "values": [
+        "Brisbane"
+      ]
+    },
+    {
+      "category": "custom",
+      "values": [
+        "CUST-88421"
+      ]
+    },
+    {
+      "category": "custom",
+      "values": [
+        "Payroll"
+      ]
+    }
+  ],
+  "keep": [
+    "localhost"
+  ]
+}

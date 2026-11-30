@@ -1,0 +1,11 @@
+# ta-dah-features: 1
+# Feature-Recorder: org
+config/app.env	2	term	Acme Widgets	# Acme Widgets production sett
+config/app.env	44	term	acme	APP_NAME=acme-billing
+docs/edge-cases.txt	26	term	AcmeWidgets	widgets.com. Or AcmeWidgets on socials.
+docs/edge-cases.txt	388	term	acmewidgets	 host db01.corp.acmewidgets.internal.exampl
+docs/onboarding.md	13	term	Acme Widgets	# Welcome to Acme Widgets
+docs/onboarding.md	516	term	acme	ps://github.com/acme-widgets/billing
+docs/onboarding.md	621	term	Globex	mer CUST-88421 (Globex) is on the ACME
+docs/onboarding.md	639	term	ACME	obex) is on the ACME enterprise plan
+src/billing.py	216	term	acme	0987654321:role/acme-billing"

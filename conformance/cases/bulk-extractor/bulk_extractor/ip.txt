@@ -1,0 +1,6 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: ip
+# Filename: /evidence/share
+# Feature-File-Version: 1.1
+/evidence/share/capture.pcap-2048	10.9.8.7	src=10.9.8.7

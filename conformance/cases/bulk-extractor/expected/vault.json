@@ -1,0 +1,111 @@
+{
+ "entities": [
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "credit_card",
+   "fake": "4000009554275233",
+   "generator": "shape",
+   "key": "4556737586899855"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "files.tadah.example",
+   "generator": "domain",
+   "key": "files.initech.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "tadah.example",
+   "generator": "pinned",
+   "key": "initech.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "anika.ramaswamy@tadah.example",
+   "generator": "email",
+   "key": "alice.ng@initech.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "tariq.jaramillo@tadah.example",
+   "generator": "email",
+   "key": "bob@initech.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "ipv4",
+   "fake": "198.19.173.27",
+   "generator": "ipv4",
+   "key": "10.9.8.7"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "mac",
+   "fake": "fb:14:42:71:a7:2e",
+   "generator": "shape",
+   "key": "00:1b:44:11:3a:b7"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "phone",
+   "fake": "+44 7700 900558",
+   "generator": "template",
+   "key": "5558675309"
+  }
+ ],
+ "substitutions": [
+  {
+   "category": "phone",
+   "fake": "+44 7700 900558",
+   "real": "(555) 867-5309"
+  },
+  {
+   "category": "mac",
+   "fake": "fb:14:42:71:a7:2e",
+   "real": "00:1b:44:11:3a:b7"
+  },
+  {
+   "category": "ipv4",
+   "fake": "198.19.173.27",
+   "real": "10.9.8.7"
+  },
+  {
+   "category": "credit_card",
+   "fake": "4000009554275233",
+   "real": "4556737586899855"
+  },
+  {
+   "category": "email",
+   "fake": "anika.ramaswamy@tadah.example",
+   "real": "alice.ng@initech.com"
+  },
+  {
+   "category": "email",
+   "fake": "tariq.jaramillo@tadah.example",
+   "real": "bob@initech.com"
+  },
+  {
+   "category": "domain",
+   "fake": "files.tadah.example",
+   "real": "files.initech.com"
+  },
+  {
+   "category": "domain",
+   "fake": "tadah.example",
+   "real": "initech.com"
+  }
+ ],
+ "version": 1
+}

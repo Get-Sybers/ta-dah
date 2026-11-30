@@ -1,0 +1,34 @@
+# ta-dah-features: 1
+# Feature-Recorder: aws_account_id
+corpus.txt	2685	aws_account_arn	177582359472	 | arn:aws:iam::177582359472:role/jr (rqrmcr
+corpus.txt	3686	aws_account_arn	863695706812	arn:aws:iam::863695706812:role/ktaog:aa-e
+corpus.txt	5467	aws_account_assign	544914555137	ohn) account_id=544914555137=
+corpus.txt	5913	aws_account_assign	316386463818	S_ACCOUNT_ID': '316386463818'"
+corpus.txt	7238	aws_account_arn	415345761956	.9_arn:aws:iam::415345761956:role/kmhqu\302\240git
+corpus.txt	8443	aws_account_assign	793179482614	.6; account_id: 793179482614\302\2404228 1345 7774
+corpus.txt	8710	aws_account_assign	585601010846	.9'account_id: "585601010846"=http://ax.pnjj
+corpus.txt	8770	aws_account_arn	118810326539	-- arn:aws:iam::118810326539:role/phwj:2/v32
+corpus.txt	9858	aws_account_arn	837820231429	fo\011arn:aws:iam::837820231429:role/rox; (03) 
+corpus.txt	12084	aws_account_assign	782015266580	AWS_ACCOUNT_ID:782015266580; 0480909027
+corpus.txt	16408	aws_account_arn	825493826698	49 arn:aws:iam::825493826698:role/yyc.v67.42
+corpus.txt	16859	aws_account_arn	242022099740	X"@arn:aws:iam::242022099740:role/dzfmtflki\011
+corpus.txt	17708	aws_account_arn	590453995002	74@arn:aws:iam::590453995002:role/tpqznqwq, 
+corpus.txt	18472	aws_account_arn	005896274101	57\011arn:aws:iam::005896274101:role/e \303\251 eyJzh
+corpus.txt	18591	aws_account_assign	559742403384	S_ACCOUNT_ID': '559742403384'=njtgjkh -- git
+corpus.txt	19438	aws_account_arn	152546544241	ul/arn:aws:iam::152546544241:role/yl;
+corpus.txt	21861	aws_account_arn	109172219175	4, arn:aws:iam::109172219175:role/x \303\251
+corpus.txt	24022	aws_account_assign	884993852792	account_id:'884993852792') acmewidgets.y
+corpus.txt	24881	aws_account_arn	084019941030	32"arn:aws:iam::084019941030:role/pqelceg..
+corpus.txt	27915	aws_account_arn	143855752352	ez_arn:aws:iam::143855752352:role/dxeqjukd \303
+corpus.txt	28681	aws_account_arn	902484115525	55_arn:aws:iam::902484115525:role/s; v140.66
+corpus.txt	29800	aws_account_arn	695549994832	M; arn:aws:iam::695549994832:role/cftp \303\251 54
+corpus.txt	31980	aws_account_arn	816379184961	\303\251 arn:aws:iam::816379184961:role/vdytpr | v
+corpus.txt	33847	aws_account_arn	980227932496	41'arn:aws:iam::980227932496:role/jme@
+corpus.txt	34970	aws_account_arn	171487501918	3/:arn:aws:iam::171487501918:role/bba --
+corpus.txt	36829	aws_account_arn	948775717158	zk:arn:aws:iam::948775717158:role/gbnhb -- B
+corpus.txt	39728	aws_account_arn	582219243734	arn:aws:iam::582219243734:role/pweeypbh..
+corpus.txt	39783	aws_account_arn	171001080704	58.arn:aws:iam::171001080704:role/ttcxk:pvn_
+corpus.txt	41779	aws_account_arn	648617614987	RG\011arn:aws:iam::648617614987:role/hljfvafv:a
+corpus.txt	42331	aws_account_assign	042090612865	WS_ACCOUNT_ID = 042090612865) v12.216.152.25
+corpus.txt	42632	aws_account_arn	353157599660	0/'arn:aws:iam::353157599660:role/yc.Bearer 
+corpus.txt	44158	aws_account_arn	052141231561	7=arn:aws:iam::052141231561:role/rynqipija\011

@@ -1,0 +1,5 @@
+{"email":"ops@tadah.example","memo":"ta-dah canary (aws_keys)","token_type":"aws_keys"}
+{"email":"ops@tadah.example","memo":"ta-dah canary (dns)","token_type":"dns"}
+{"memo":"release 42","token_type":"web","webhook_url":"https://hooks.tadah.example/x"}
+{"email":"ops@tadah.example","memo":"ta-dah canary (smtp)","token_type":"smtp"}
+{"email":"ops@tadah.example","memo":"ta-dah canary (smtp)","token_type":"smtp"}

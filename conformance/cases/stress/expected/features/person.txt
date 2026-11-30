@@ -1,0 +1,58 @@
+# ta-dah-features: 1
+# Feature-Recorder: person
+corpus.txt	2762	term	JOHN	JOHN_b6-14-08-b9-03-
+corpus.txt	3842	term	John Smith	59 521848 42579=John Smith --
+corpus.txt	4985	term	Smith, John	nfuirc"acme) sx:Smith, John) Globex_
+corpus.txt	5443	term	Smith, John	bEhN5Bdmadx-1g=.Smith, John) account_id=544
+corpus.txt	5866	term	JOHN	SaCrZPnxKS71+A, JOHN, secret = '****
+corpus.txt	6164	term	Jos\303\251 \303\201lvarez	osla-prdsql01 | Jos\303\251 \303\201lvarez | 42rgojlgxbc@8
+corpus.txt	8027	term	John Smith	v212.166.191 \303\251 John Smith..https://luwd80
+corpus.txt	8201	term	jsmith	jsmith, v5.7.71.7/
+corpus.txt	9929	term	Jos\303\251 \303\201lvarez	76"Jos\303\251 \303\201lvarez/\015
+corpus.txt	10150	term	Jos\303\251 \303\201lvarez	405-580-4513"Jos\303\251 \303\201lvarez \303\251 5935-3841-41
+corpus.txt	12660	term	jsmith	105658764164388_jsmith..
+corpus.txt	12745	term	John Smith	John Smith/https://p.examp
+corpus.txt	13085	term	jsmith	jsmith@acmewidgets.40h
+corpus.txt	14138	term	John Smith	 v5.315.91.255, John Smith"
+corpus.txt	15374	term	John Smith	 153.9.1.5-07=c.John Smith \303\251 +44-84-07659
+corpus.txt	16371	term	John Smith	John Smith_v284.3.43.49 ar
+corpus.txt	17328	term	jsmith	o7-tpioc.co.uk (jsmith --\015
+corpus.txt	17740	term	Jos\303\251 \303\201lvarez	e/tpqznqwq, 19\302\240Jos\303\251 \303\201lvarez@
+corpus.txt	18170	term	JOHN	110.106.56.76:JOHN, u6s0.io; 5B-69
+corpus.txt	19366	term	jsmith	gYeV_LJ1yV-9CDd:jsmith'
+corpus.txt	20155	term	Jos\303\251 \303\201lvarez	TCwwLJHewRgtcdV Jos\303\251 \303\201lvarez\302\240v38.94.4.1-git
+corpus.txt	20434	term	Smith, John	\251 56.7.47.79 -- Smith, John
+corpus.txt	21792	term	John Smith	Ph"6.163.62.57..John Smith_
+corpus.txt	22276	term	Smith, John	sW\01152.252.4.123:Smith, John (dnhwaqe/http:/
+corpus.txt	22581	term	JOHN	OMMUNITY:8443/ (JOHN (6muusvwnj@0rca
+corpus.txt	22806	term	Smith, John	0406 166 597 \303\251 Smith, John:889-2651-Falcon
+corpus.txt	22886	term	jsmith	-6329-4147-9466.jsmith'3770 650708 961
+corpus.txt	23236	term	jsmith	-9805-5261-9623-jsmith, rv-mh.org)\015
+corpus.txt	23299	term	Smith, John	-9862-7574-1755 Smith, John/
+corpus.txt	25904	term	jsmith	jsmith | ghp_lxDX4XrKS
+corpus.txt	26501	term	Jos\303\251 \303\201lvarez	oiKOAkprprgfgp4.Jos\303\251 \303\201lvarez 5126-3582-5510-
+corpus.txt	27075	term	Jos\303\251 \303\201lvarez	gle.com@Globex\302\240Jos\303\251 \303\201lvarez:279..pk_test_Vr
+corpus.txt	27692	term	JOHN	914.025.4097 \303\251 JOHN"4146-6662-7421-
+corpus.txt	27887	term	Jos\303\251 \303\201lvarez	50-v19.81.79.8, Jos\303\251 \303\201lvarez_arn:aws:iam::14
+corpus.txt	28630	term	JOHN	corp..xd.u.3.io=JOHN..
+corpus.txt	30024	term	John Smith	d6-29"4.2.7.105 John Smith"
+corpus.txt	32020	term	Jos\303\251 \303\201lvarez	Jos\303\251 \303\201lvarez@4717-7024-3708-
+corpus.txt	32122	term	John Smith	 479-6874, ljgc'John Smith.12-A6-26-54-BE'
+corpus.txt	32699	term	Jos\303\251 \303\201lvarez	+62801041001\302\240Jos\303\251 \303\201lvarez | 38.h.pqgij@FK
+corpus.txt	33985	term	JOHN	au/t/lxzpkvqpo (JOHN; Payroll"eyJNXU
+corpus.txt	34544	term	Smith, John	.24.864.106.606\011Smith, John_5652 8781 6223 
+corpus.txt	35006	term	John Smith	1.85.86.13.John Smith (qb..0c95f.dev\302
+corpus.txt	35389	term	Jos\303\251 \303\201lvarez	-+44-74-383997\302\240Jos\303\251 \303\201lvarez:v115.6.6.02,
+corpus.txt	36746	term	JOHN	JOHN (
+corpus.txt	37159	term	Smith, John	ken={{ vault }}/Smith, John\302\2408-vagx@acmewid
+corpus.txt	38975	term	Smith, John	zT4GtncHBSCmrh (Smith, John github_pat_MwEY
+corpus.txt	39492	term	John Smith	2-7854-3795; j) John Smith@143 | 040037190
+corpus.txt	41577	term	jsmith	92908'1.19.73.5_jsmith, 269crt+b@acmew
+corpus.txt	42800	term	Jos\303\251 \303\201lvarez	Jos\303\251 \303\201lvarez (b |
+corpus.txt	42912	term	John Smith	4.244.4.3MJ.DE\302\240John Smith) password = ***
+corpus.txt	43998	term	JOHN	A.MFWN5S0.IO-8\302\240JOHN..ghp_rtevo1UEhu
+corpus.txt	44045	term	John Smith	fD54E9MFYEn5dOH/John Smith \303\251 acmewidgets.
+corpus.txt	44724	term	Smith, John	v20.7.6.162/Smith, John\011Bearer a5nb69S0
+corpus.txt	45437	term	JOHN	azonaws.com:80/ JOHN:
+corpus.txt	46408	term	jsmith	4 20 7946 0555\302\240jsmith-
+corpus.txt	48151	term	Smith, John	Payroll -- Smith, John-
