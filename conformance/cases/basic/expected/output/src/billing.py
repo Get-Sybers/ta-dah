@@ -14,4 +14,4 @@ def charge(user, amount):
     # user.id and self.app style attributes must survive untouched
     logger.info("charging %s via %s", user.id, BILLING_API)
     headers = {"Authorization": "Bearer qhgjzkvnquhbbkneobwkyuvqzc4220514043"}
-    return {"host": "ruby-89.corp.tadah.example", "amount": amount, "headers": headers}
+    return {"host": "fire-web28.corp.tadah.example", "amount": amount, "headers": headers}
