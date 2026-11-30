@@ -4,7 +4,7 @@ package main
 import (
 	"os"
 
-	"github.com/Get-Sybers/ta-dah/executors/go/internal/tadah"
+	"github.com/Get-Sybers/ta-dah/internal/tadah"
 )
 
 func main() {

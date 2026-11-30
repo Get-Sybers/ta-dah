@@ -17,7 +17,7 @@ import (
 	"time"
 )
 
-// Version is the executor version reported by `tadah version` and mint's User-Agent.
+// Version is the version reported by `tadah version` and mint's User-Agent.
 const Version = "0.1.0"
 
 const apiGenerate = "/d3aece8093b71007b5ccfedad91ebb11/generate"
@@ -36,7 +36,8 @@ commands:
   mint --kind KIND [--count N] (--email E | --webhook URL) [--memo M] [--server URL]
                                         create canarytokens and add them to the pool
 
-global options: --workspace DIR (default .tadah)  --core DIR
+global options: --workspace DIR (default .tadah, or $TADAH_WORKSPACE)
+                --core DIR      use rules from DIR instead of the ones built in (or $TADAH_CORE)
 `
 
 var valueOpts = map[string]bool{
@@ -113,7 +114,7 @@ func Run(args []string, stdout, stderr io.Writer) (code int) {
 		return 0
 	}
 	if cmd == "version" {
-		fmt.Fprintf(stdout, "ta-dah go executor %s\n", Version)
+		fmt.Fprintf(stdout, "tadah %s\n", Version)
 		return 0
 	}
 	wsPath := opts["--workspace"]

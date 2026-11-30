@@ -4,7 +4,6 @@
 *.tadah/
 
 # build outputs
-executors/go/tadah
-executors/go/tadah.exe
-__pycache__/
-*.pyc
+/tadah
+/tadah.exe
+/dist/

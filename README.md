@@ -12,55 +12,38 @@ anonymised copy is consistent, realistic and safe to hand to an AI. If someone
 uses one of the planted keys or opens one of the planted links, you get an alert.
 
 ```
-John Smith <john.smith@acmewidgets.com>, +61 412 345 678     Orla Olsen <orla.olsen@tadah.example>, +44 7700 900298
+John Smith (john.smith@acmewidgets.com, +61 412 345 678)     Orla Olsen (orla.olsen@tadah.example, +44 7700 900298)
 DB_HOST=prdsql01.corp.acmewidgets.com                  ──▶   DB_HOST=saiph-76.corp.tadah.example
 aws_access_key_id = AKIAIOSFODNN7EXAMPLE                     aws_access_key_id = <your AWS canarytoken>
 REDIS_HOST=10.20.30.40                                       REDIS_HOST=198.19.65.212
 ```
 
-The same real value always becomes the same fake, across files, runs and
-executors. You can therefore anonymise a repo today and more logs next week, and
-the AI still sees one coherent company. `restore` maps AI output (code, reports,
-patches) back to the real values.
+The same real value always becomes the same fake, across files and runs. You can
+anonymise a repo today and more logs next week, and the AI still sees one
+coherent company. `restore` maps AI output (code, reports, patches) back to the
+real values.
 
-## One core, four executors
+## Install
 
-The behaviour lives in **one place**, `core/`, as data plus a normative spec.
-Four native executors implement it, so ta-dah runs wherever you are: a static
-Go binary, a stdlib-only Python script, a PowerShell script for Windows shops, or
-Bash on any Linux box.
+`tadah` is a single self-contained binary for Linux, macOS and Windows (amd64
+and arm64), with no runtime dependencies. The rules and the fake business are
+compiled in.
 
-```
-core/                       ← the single source of truth
-  ruleset.json              what is sensitive (detectors) and how each category is mapped (generators, keep-lists)
-  context/tadah.json        the fake business every value is mapped into
-  SPEC.md                   the algorithm, precise enough for byte-identical output
-  tools/lint_ruleset.py     keeps detector regexes in a dialect that is identical in RE2, Python, .NET and POSIX awk
-conformance/                ← proves each executor matches the core
-executors/
-  go/  python/  powershell/  bash/
-```
+* **Download** a build from the latest CI run (Actions → `ci` → artifacts
+  `tadah-<os>-<arch>`), or
+* **build it** with Go 1.24+:
 
-Executors contain no rules of their own. Add a detector, keep-list entry or fake
-company to `core/` and every executor picks it up. `conformance/run.sh` runs the
-same cases (including a 600-line adversarial corpus) against any executor and
-requires byte-identical feature files, outputs and vaults. CI runs it for all
-four.
-
-| Executor | Run | Needs |
-| --- | --- | --- |
-| Python | `python3 executors/python/tadah.py …` | Python 3.8+ (stdlib only) |
-| Go | `cd executors/go && go build -o tadah ./cmd/tadah` then `executors/go/tadah …` | Go 1.24 to build; the binary has no dependencies |
-| PowerShell | `pwsh -File executors/powershell/tadah.ps1 …` | PowerShell 7.2+ |
-| Bash | `bash executors/bash/tadah.sh …` | bash 4+, gawk (not mawk), jq, openssl, curl |
-
-All four take the same arguments, which are used below as `tadah`.
+  ```sh
+  go build -o tadah ./cmd/tadah            # tadah.exe on Windows
+  # or for another platform:
+  GOOS=windows GOARCH=amd64 go build -o tadah.exe ./cmd/tadah
+  ```
 
 ## Workflow
 
 ```sh
 tadah init                                  # creates ./.tadah (secret key, vault, terms, canary pool)
-$EDITOR .tadah/terms.json                   # tell it your company, people and project names (see below)
+# edit .tadah/terms.json: your company, people and project names (see below)
 tadah mint --kind aws_keys --count 5 --email you@yourco.com   # optional: fill the canary pool
 tadah run ./real-data ./for-ai              # scan + map + apply
 tadah verify ./for-ai                       # advisory leak check against every real value in the vault
@@ -104,6 +87,22 @@ Values in one entry are one entity. `John Smith`, `Smith, John` and `jsmith`
 become `Orla Olsen`, `Olsen, Orla` and `oolsen`, and `john.smith@…` becomes
 `orla.olsen@…`. `fake` pins an entity to a specific member of the fake business,
 for example your company → Ta-dah Holdings and your domain → `tadah.example`.
+
+## How it is organised
+
+```
+core/                       ← the single source of truth, embedded into the binary
+  ruleset.json              what is sensitive (detectors) and how each category is mapped (generators, keep-lists)
+  context/tadah.json        the fake business every value is mapped into
+  SPEC.md                   the algorithm, precise enough to give byte-identical output
+cmd/tadah/                  the CLI entry point
+internal/tadah/             the implementation (scan, map, apply/restore/verify, mint)
+conformance/                fixtures + expected outputs; `go test ./...` proves the binary matches the spec
+```
+
+Behaviour is data. To add a detector, a keep-list entry or a whole new fake
+company, edit `core/`. To try an edit without rebuilding, run
+`tadah --core ./core …` (or set `TADAH_CORE`). Rebuild to bake it in.
 
 ## The fake business: Ta-dah Holdings
 
@@ -173,6 +172,18 @@ bulk_extractor found inside compressed or encoded data (`…-GZIP-…`) are mapp
 and replaced wherever they appear in plain text. The compressed bytes themselves
 are not rewritten.
 
+## Development
+
+```sh
+go vet ./...
+go test ./...                          # ruleset consistency + the conformance suite
+go test ./conformance -update          # after an intended behaviour change: rewrite expectations, then review git diff
+```
+
+CI runs the tests on Linux, macOS and Windows and builds binaries for six
+OS/architecture pairs. `.gitattributes` disables line-ending conversion because
+the conformance fixtures are compared byte for byte.
+
 ## Limitations (v0.1)
 
 * People, company and project names are only found through `terms.json`. There
@@ -183,15 +194,6 @@ are not rewritten.
 * `restore` is exact except where two real spellings of one entity share a fake
   (`Project Falcon` and `Falcon` → `Labyrinth-Wisp`). It then picks one.
 * `verify` is advisory: a fake can contain a short real value by coincidence.
-* The Bash executor needs gawk. Ubuntu's default mawk mis-handles regex
-  intervals. Other awks must pass its self-test.
-
-## Contributing
-
-* Changing behaviour means changing `core/` (and `SPEC.md` if the algorithm
-  changes), then `python3 core/tools/lint_ruleset.py`, then regenerating
-  expectations with `conformance/run.sh --regen python3 executors/python/tadah.py`.
-  Review the diff, then make the other executors pass `conformance/run.sh <executor>`.
-* Detector regexes must stay in the portable dialect (SPEC §3.1). The linter
-  rejects anything that would behave differently in RE2, Python, .NET or POSIX
-  awk.
+* `--bulk-extractor` (running the tool itself) has only been exercised with a
+  stand-in binary. Importing its output (`--from-bulk-extractor`) is covered by
+  the tests.

@@ -1,18 +1,19 @@
 # ta-dah core specification (v1)
 
-This document is **normative**. Every executor (Go, Python, PowerShell, Bash)
-implements exactly this behaviour, driven by the data files in `core/`:
+This document is **normative**. The `tadah` binary (Go, in `internal/tadah`)
+implements exactly this behaviour, driven by the data files in `core/`, which are
+embedded into the binary at build time:
 
 | File | What it centralises |
 | --- | --- |
 | `core/ruleset.json` | what counts as sensitive (detectors), how each category is mapped (generators), keep-lists |
 | `core/context/*.json` | the pre-established **fake business** every real value is mapped into |
 | `core/SPEC.md` | the algorithm (this file) |
-| `conformance/` | fixtures and expected outputs that prove an executor matches the spec |
+| `conformance/` | fixtures and expected outputs that prove the binary matches the spec (`go test ./...`) |
 
-When this text and the Python executor disagree, fix whichever is wrong
-and regenerate the conformance expectations. An executor change is done only
-when `conformance/run.sh` passes for that executor.
+When this text and the code disagree, fix whichever is wrong and regenerate
+the expectations with `go test ./conformance -update`, then review the diff. A
+change is done only when `go test ./...` passes on Linux, macOS and Windows.
 
 Key words: *bytes* means raw octets; *string* means the UTF-8 encoding of a
 JSON string. All comparisons and sorts are **bytewise** unless stated.
@@ -52,8 +53,9 @@ existing file.
 
 ### 2.1 Locating the core
 
-`--core DIR` › env `TADAH_CORE` › the executor's default (`<executor dir>/../../core`)
-› `./core`. The first candidate that contains `ruleset.json` wins.
+`--core DIR` › env `TADAH_CORE` › the core **embedded in the binary**. A directory
+given with `--core` or `TADAH_CORE` must contain `ruleset.json`; this is how to
+try rule edits without rebuilding.
 
 The context file is `config.json:context` (relative to the workspace) when not
 null, else `ruleset.json:context` (relative to the core dir).
@@ -114,10 +116,12 @@ override object **replaces** the same key of that category in the ruleset
   `\303`). This is bulk_extractor's escaping. **unescape** reverses `\ooo`, and
   also accepts `\xHH` (bulk_extractor 1.x).
 
-### 3.1 Portable regex dialect
+### 3.1 Detector regex style
 
-Detector `pattern` and `value` regexes must use only this subset, which behaves
-the same in Go RE2, Python `re`, .NET and POSIX ERE (awk):
+Regexes use Go RE2 syntax and are matched leftmost-first against raw bytes. The
+shipped ruleset keeps to a conservative subset (it behaves identically in other
+regex engines too, which keeps the rules easy to reason about), and new rules
+should follow it:
 
 * literal ASCII characters; escapes only of punctuation outside brackets
   (`\.` `\+` `\(` …);
@@ -133,8 +137,12 @@ the same in Go RE2, Python `re`, .NET and POSIX ERE (awk):
   match whitespace around `=`, but never in a `value` regex;
 * when `ignore_case` is true the pattern contains no `A-Z`.
 
-`core/tools/lint_ruleset.py` checks these rules. `keep.regex` entries are
-filters, not detectors, and may use `^`, `$`, `.` and `[^…]`.
+`go test ./core` checks that every regex compiles, that `value` regexes end with
+`$`, that `ignore_case` patterns contain no `A-Z`, and that every list or
+category a generator names exists. The hard rules are the ones the algorithm
+relies on: values must not contain `\n`, `\r` or bytes `>= 0x80`, and `value`
+regexes are anchored with `$`. `keep.regex` entries are filters, not detectors,
+and may use `^`, `$`, `.` and `[^…]`.
 
 ## 4. scan
 
@@ -186,8 +194,8 @@ loop:
 ```
 
 `ls`/`le` are the bounds of the line holding the value (as for context in §4.6).
-`not_preceded_by` / `not_followed_by` are optional regexes in the portable dialect
-(without `$`); they emulate the lookarounds that RE2 and POSIX ERE lack. A
+`not_preceded_by` / `not_followed_by` are optional regexes (without `$`); they
+stand in for the lookarounds RE2 does not support. A
 *suffix match* means `(?:re)$` is found in that slice, and a *prefix match* means
 `re` matches anchored at its start.
 

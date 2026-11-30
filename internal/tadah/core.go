@@ -11,13 +11,16 @@ import (
 	"io"
 	"io/fs"
 	"os"
+	"path"
 	"path/filepath"
 	"regexp"
 	"sort"
 	"strings"
+
+	embeddedcore "github.com/Get-Sybers/ta-dah/core"
 )
 
-// tadahError and usageError mirror the reference's exceptions: they are
+// tadahError and usageError are
 // raised with panic deep in the pipeline and turned into exit status 1 / 2 by
 // realMain.
 type tadahError struct{ msg string }
@@ -112,7 +115,7 @@ func loadJSON(path string, v any) {
 }
 
 // encodeJSON renders v with 2-space indent, no HTML escaping and a final
-// newline (the reference uses json.dumps(indent=2, ensure_ascii=False)).
+// newline, like the expected vaults in conformance/.
 func encodeJSON(v any) []byte {
 	var buf bytes.Buffer
 	enc := json.NewEncoder(&buf)
@@ -365,7 +368,7 @@ type detector struct {
 }
 
 type Core struct {
-	dir          string
+	src          string
 	ruleset      obj
 	lists        obj
 	charsets     map[string]*charset
@@ -396,22 +399,40 @@ func asciiOnly(s string) string {
 	return s
 }
 
-func loadCore(dir string, ws *Workspace) *Core {
-	core := &Core{dir: dir, tsets: map[string]*templateSet{}}
-	loadJSON(filepath.Join(dir, "ruleset.json"), &core.ruleset)
+// loadJSONFS is loadJSON for a file inside a core filesystem (embedded or a
+// directory given with --core); name uses '/' separators.
+func loadJSONFS(fsys fs.FS, label, name string, v any) {
+	data, err := fs.ReadFile(fsys, name)
+	if err != nil {
+		if errors.Is(err, fs.ErrNotExist) {
+			panic(errorf("missing file: %s/%s", label, name))
+		}
+		panic(errorf("%v", err))
+	}
+	if err := json.Unmarshal(data, v); err != nil {
+		panic(errorf("invalid JSON in %s/%s: %v", label, name, err))
+	}
+}
 
+// loadCore reads ruleset.json (and the context it names) from src. A context
+// set in the workspace's config.json is read from disk, relative to the workspace.
+func loadCore(src coreSource, ws *Workspace) *Core {
+	core := &Core{src: src.label, tsets: map[string]*templateSet{}}
+	loadJSONFS(src.fsys, src.label, "ruleset.json", &core.ruleset)
+
+	var ctx obj
 	var ctxPath string
 	if s, ok := ws.config["context"].(string); ok && s != "" {
 		ctxPath = joinPath(ws.path, s)
+		loadJSON(ctxPath, &ctx)
 	} else {
 		rc, ok := core.ruleset["context"].(string)
 		if !ok {
 			panic(errorf("ruleset.json has no context"))
 		}
-		ctxPath = joinPath(dir, rc)
+		ctxPath = path.Clean(filepath.ToSlash(rc))
+		loadJSONFS(src.fsys, src.label, ctxPath, &ctx)
 	}
-	var ctx obj
-	loadJSON(ctxPath, &ctx)
 	lists, ok := ctx["lists"].(map[string]any)
 	if !ok {
 		panic(errorf("context %s has no lists", ctxPath))
@@ -609,38 +630,24 @@ func (core *Core) tset(name string) *templateSet {
 // ---------------------------------------------------------------------------
 // core location (SPEC §2.1)
 
-func defaultCore() string {
-	var cands []string
-	if exe, err := os.Executable(); err == nil {
-		if r, err := filepath.EvalSymlinks(exe); err == nil {
-			exe = r
-		}
-		cands = append(cands, filepath.Join(filepath.Dir(exe), "..", "..", "core"))
-	}
-	if wd, err := os.Getwd(); err == nil {
-		cands = append(cands, filepath.Join(wd, "core"))
-	}
-	for _, c := range cands {
-		if isFile(filepath.Join(c, "ruleset.json")) {
-			return filepath.Clean(c)
-		}
-	}
-	return ""
+// coreSource is where the ruleset and contexts are read from.
+type coreSource struct {
+	fsys  fs.FS
+	label string // for error messages
 }
 
-func findCore(opt string) string {
+// findCore returns --core DIR, else $TADAH_CORE, else the core embedded in the
+// binary, so a single tadah binary works anywhere with no other files.
+func findCore(opt string) coreSource {
 	for _, c := range []string{opt, os.Getenv("TADAH_CORE")} {
 		if c != "" {
 			if !isFile(filepath.Join(c, "ruleset.json")) {
 				panic(errorf("no ruleset.json in core dir %s", c))
 			}
-			return c
+			return coreSource{os.DirFS(c), c}
 		}
 	}
-	if c := defaultCore(); c != "" {
-		return c
-	}
-	panic(errorf("cannot locate the core directory (use --core)"))
+	return coreSource{embeddedcore.FS, "embedded core"}
 }
 
 // ---------------------------------------------------------------------------

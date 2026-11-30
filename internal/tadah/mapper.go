@@ -256,7 +256,7 @@ func (m *mapper) generate(cat, key string, rec *mapRecord, gen obj) *genResult {
 		var local, dom string
 		if at := strings.LastIndexByte(key, '@'); at >= 0 {
 			local, dom = key[:at], key[at+1:]
-		} else { // the reference's key[:-1], key[0:]
+		} else { // no '@' (only from a hand-edited feature file): split as the expectations were generated
 			if len(key) > 0 {
 				local = key[:len(key)-1]
 			}
