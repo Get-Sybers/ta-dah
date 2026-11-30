@@ -47,7 +47,7 @@ func TestRulesetIsConsistent(t *testing.T) {
 		}
 		for g, _ := c["generator"].(map[string]any); g != nil; g, _ = g["fallback"].(map[string]any) {
 			switch g["type"] {
-			case "template", "person", "email", "domain", "ipv4", "shape", "canary":
+			case "template", "person", "email", "domain", "ipv4", "shape", "canary", "uuid":
 			default:
 				t.Errorf("category %s: unknown generator %v", name, g["type"])
 			}
@@ -84,7 +84,17 @@ func TestRulesetIsConsistent(t *testing.T) {
 			t.Errorf("detector %s: duplicate id", id)
 		}
 		seen[id] = true
-		if _, ok := rs.Categories[d["category"].(string)]; !ok {
+		if fields, ok := d["fields"].([]any); ok {
+			if d["category"] != nil {
+				t.Errorf("detector %s: a field detector has no category of its own", id)
+			}
+			for _, f := range fields {
+				fm, _ := f.(map[string]any)
+				if cat, _ := fm["category"].(string); rs.Categories[cat] == nil {
+					t.Errorf("detector %s: field names unknown category %v", id, fm["category"])
+				}
+			}
+		} else if cat, _ := d["category"].(string); rs.Categories[cat] == nil {
 			t.Errorf("detector %s: unknown category %v", id, d["category"])
 		}
 		for _, k := range []string{"pattern", "value", "not_preceded_by", "not_followed_by"} {

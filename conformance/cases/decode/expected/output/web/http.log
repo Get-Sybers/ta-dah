@@ -1,0 +1,6 @@
+GET /api/v2/invoices HTTP/1.1
+Authorization: Basic ZGxpbmRxdmlzdDpObmFlcm4jOTk2Nmpr
+Host: portal.tadah.example
+
+{"auths": {"castor-39.tadah.example": {"auth": "b29sc2VuOkJ5eXA2ZFpAc2wh"}}}
+//registry.npmjs.org/:_auth=b29sc2VuOlpmci1JNXQwaC05

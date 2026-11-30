@@ -12962,6 +12962,14 @@
    "attempt": 0,
    "canary": null,
    "category": "password",
+   "fake": "Q4z*R@c41.99.03.17/997:",
+   "generator": "shape",
+   "key": "N4m*S@v98.44.91.23/807:"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "password",
    "fake": "F2GX0bYS!T",
    "generator": "shape",
    "key": "U5IX8eXS!L"
@@ -18089,6 +18097,11 @@
    "category": "bearer_token",
    "fake": "Yv6BLCDg9G_-0PmwShlpN_N+sWA_D/1q-078-5650",
    "real": "Mv2WRTOv5D_-5SqhTdhhF_G+xXP_N/4t-428-3124"
+  },
+  {
+   "category": "password",
+   "fake": "Q4z*R@c41.99.03.17/997:",
+   "real": "N4m*S@v98.44.91.23/807:"
   },
   {
    "category": "email",

@@ -26,11 +26,12 @@ const usageText = `usage: tadah <command> [options]
 
 commands:
   init                                  create the workspace (key, vault, terms, canaries)
-  scan INPUT [--bulk-extractor] [--from-bulk-extractor DIR]
+  scan INPUT [--bulk-extractor] [--from-bulk-extractor DIR] [--slopmop] [--from-slopmop DIR]
                                         find sensitive values -> workspace/features/*.txt
   map                                   map features to the fake business + canaries -> vault
   apply INPUT OUTPUT                    write an anonymised copy of INPUT to OUTPUT
-  run INPUT OUTPUT [--bulk-extractor]   scan + map + apply
+  run INPUT OUTPUT [--bulk-extractor] [--slopmop]
+                                        scan + map + apply
   restore INPUT OUTPUT                  reverse the mapping (e.g. on AI-generated output)
   verify PATH [--show]                  check PATH for any real value that leaked through
   mint --kind KIND [--count N] (--email E | --webhook URL) [--memo M] [--server URL]
@@ -41,11 +42,11 @@ global options: --workspace DIR (default .tadah, or $TADAH_WORKSPACE)
 `
 
 var valueOpts = map[string]bool{
-	"--workspace": true, "--core": true, "--from-bulk-extractor": true, "--kind": true, "--count": true,
+	"--workspace": true, "--core": true, "--from-bulk-extractor": true, "--from-slopmop": true, "--kind": true, "--count": true,
 	"--email": true, "--webhook": true, "--memo": true, "--server": true,
 }
 
-var flagOpts = map[string]bool{"--bulk-extractor": true, "--show": true}
+var flagOpts = map[string]bool{"--bulk-extractor": true, "--slopmop": true, "--show": true}
 
 // parseArgs: options may appear anywhere; the first positional argument is
 // the command. help is true for no arguments, -h/--help or "help".
@@ -163,7 +164,7 @@ func Run(args []string, stdout, stderr io.Writer) (code int) {
 		if len(pos) == 1 {
 			input = pos[0]
 		}
-		cmdScan(core, ws, input, bulk, opts["--from-bulk-extractor"])
+		cmdScan(core, ws, input, bulk, opts["--from-bulk-extractor"], opts["--slopmop"] != "", opts["--from-slopmop"])
 	case "map":
 		need(0)
 		cmdMap(core, ws)
@@ -175,7 +176,7 @@ func Run(args []string, stdout, stderr io.Writer) (code int) {
 		transformTree(core, ws, pos[0], pos[1], true)
 	case "run":
 		need(2)
-		cmdScan(core, ws, pos[0], bulk, opts["--from-bulk-extractor"])
+		cmdScan(core, ws, pos[0], bulk, opts["--from-bulk-extractor"], opts["--slopmop"] != "", opts["--from-slopmop"])
 		cmdMap(core, newWorkspace(ws.path, stdout, stderr))
 		transformTree(core, newWorkspace(ws.path, stdout, stderr), pos[0], pos[1], false)
 	case "verify":

@@ -1,0 +1,4 @@
+# ta-dah-features: 1
+# Feature-Recorder: org
+k8s/secret.yaml	287-BASE64-0	term	Acme Widgets	Acme Widgets billing databas
+win/events-be.txt	0-UTF16BE-14	term	Acme Widgets	John Smith of Acme Widgets signed in from 

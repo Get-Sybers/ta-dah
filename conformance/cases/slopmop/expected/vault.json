@@ -1,0 +1,250 @@
+{
+ "entities": [
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "api_key",
+   "fake": "cbcf471c8fa2587ccd55eabea64d2d03",
+   "generator": "shape",
+   "key": "0123456789abcdef0123456789abcdef"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "api_key",
+   "fake": "TLVSMIHHMQVN1NCORZNO",
+   "generator": "shape",
+   "key": "AKIAIOSFODNN7EXAMPLE"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "api_key",
+   "fake": "jIhxiSGtaCPZX/S6GUVZV/wMrSpfCAZGMGDMMYPV",
+   "generator": "shape",
+   "key": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "aws_access_key_id",
+   "fake": "AKIATNHVEBSM6EKAWHCK",
+   "generator": "shape",
+   "key": "AKIAIOSFODNN7EXAMPLE"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "aws_secret_access_key",
+   "fake": "yNdjkYXmpDUIM/T9CSKMH/hGbQnuSHMNQLSFUMRN",
+   "generator": "shape",
+   "key": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "tadah.example",
+   "generator": "pinned",
+   "key": "acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "deneb-75.tadah.example",
+   "generator": "domain",
+   "key": "db01.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "saiph-76.corp.tadah.example",
+   "generator": "domain",
+   "key": "prdsql01.corp.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "uma.lomax@tadah.example",
+   "generator": "email",
+   "key": "mailer@acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "guid",
+   "fake": "6f825f7d-1c5b-4c24-8c78-5ac1c6860aa4",
+   "generator": "uuid",
+   "key": "6f1d2c3b-4a5e-4f60-8b7c-9d0e1f2a3b4c"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "hostname",
+   "fake": "deneb-75",
+   "generator": "template",
+   "key": "db01"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "hostname",
+   "fake": "saiph-76",
+   "generator": "template",
+   "key": "prdsql01"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "ipv4",
+   "fake": "198.19.65.212",
+   "generator": "ipv4",
+   "key": "10.20.30.40"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "ipv4",
+   "fake": "198.18.18.206",
+   "generator": "ipv4",
+   "key": "10.20.30.41"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "password",
+   "fake": "2699935679hdouix1377951894pmseji",
+   "generator": "shape",
+   "key": "0123456789abcdef0123456789abcdef"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "password",
+   "fake": "Xg9@rT8#qB8n",
+   "generator": "shape",
+   "key": "Hj6@kL9#nM3q"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "password",
+   "fake": "Km1$Aq8@Mc2m",
+   "generator": "shape",
+   "key": "Mq3$Lp8@Wv5z"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "password",
+   "fake": "Iv3&sG1*iD0n",
+   "generator": "shape",
+   "key": "Rt4&yU8*iO1p"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "password",
+   "fake": "Tj9!wR8#kH8i",
+   "generator": "shape",
+   "key": "Zx9!qT7#mP2w"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "username",
+   "fake": "Elif Lachance",
+   "generator": "person",
+   "key": "reportuser"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "username",
+   "fake": "Odette Varga",
+   "generator": "person",
+   "key": "svc_app"
+  }
+ ],
+ "substitutions": [
+  {
+   "category": "api_key",
+   "fake": "cbcf471c8fa2587ccd55eabea64d2d03",
+   "real": "0123456789abcdef0123456789abcdef"
+  },
+  {
+   "category": "ipv4",
+   "fake": "198.19.65.212",
+   "real": "10.20.30.40"
+  },
+  {
+   "category": "ipv4",
+   "fake": "198.18.18.206",
+   "real": "10.20.30.41"
+  },
+  {
+   "category": "guid",
+   "fake": "6f825f7d-1c5b-4c24-8c78-5ac1c6860aa4",
+   "real": "6f1d2c3b-4a5e-4f60-8b7c-9d0e1f2a3b4c"
+  },
+  {
+   "category": "api_key",
+   "fake": "TLVSMIHHMQVN1NCORZNO",
+   "real": "AKIAIOSFODNN7EXAMPLE"
+  },
+  {
+   "category": "password",
+   "fake": "Xg9@rT8#qB8n",
+   "real": "Hj6@kL9#nM3q"
+  },
+  {
+   "category": "password",
+   "fake": "Km1$Aq8@Mc2m",
+   "real": "Mq3$Lp8@Wv5z"
+  },
+  {
+   "category": "password",
+   "fake": "Iv3&sG1*iD0n",
+   "real": "Rt4&yU8*iO1p"
+  },
+  {
+   "category": "password",
+   "fake": "Tj9!wR8#kH8i",
+   "real": "Zx9!qT7#mP2w"
+  },
+  {
+   "category": "domain",
+   "fake": "deneb-75.tadah.example",
+   "real": "db01.acmewidgets.com"
+  },
+  {
+   "category": "email",
+   "fake": "uma.lomax@tadah.example",
+   "real": "mailer@acmewidgets.com"
+  },
+  {
+   "category": "domain",
+   "fake": "saiph-76.corp.tadah.example",
+   "real": "prdsql01.corp.acmewidgets.com"
+  },
+  {
+   "category": "username",
+   "fake": "elachance",
+   "real": "reportuser"
+  },
+  {
+   "category": "username",
+   "fake": "ovarga",
+   "real": "svc_app"
+  },
+  {
+   "category": "api_key",
+   "fake": "jIhxiSGtaCPZX/S6GUVZV/wMrSpfCAZGMGDMMYPV",
+   "real": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  }
+ ],
+ "version": 1
+}

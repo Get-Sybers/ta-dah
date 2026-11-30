@@ -365,6 +365,8 @@ type detector struct {
 	value      *regexp.Regexp
 	npb        *regexp.Regexp // (?:P)$, tested on H[ls:vs]
 	nfb        *regexp.Regexp // ^(?:P), tested on H[ve:le]
+	needs      [][]byte       // lower-cased literals; the detector runs only on a text holding one
+	fields     []fieldRule    // a field detector: capture groups that are values of their own categories
 }
 
 type Core struct {
@@ -380,12 +382,29 @@ type Core struct {
 	minTermLen   int
 	recorders    map[string]string
 	tsets        map[string]*templateSet
+	decode       decodeLimits
+	decoders     []*decoder
+	slop         *slopConfig
+	res          map[string]*regexp.Regexp
 }
 
 func compileRe(pattern string) *regexp.Regexp {
 	re, err := regexp.Compile(pattern)
 	if err != nil {
 		panic(errorf("invalid regex %q: %v", pattern, err))
+	}
+	return re
+}
+
+// cachedRe compiles a generator's regex once.
+func (core *Core) cachedRe(pattern string) *regexp.Regexp {
+	if core.res == nil {
+		core.res = map[string]*regexp.Regexp{}
+	}
+	re, ok := core.res[pattern]
+	if !ok {
+		re = compileRe(pattern)
+		core.res[pattern] = re
 	}
 	return re
 }
@@ -496,6 +515,10 @@ func loadCore(src coreSource, ws *Workspace) *Core {
 			ignoreCase: truthy(d["ignore_case"]),
 			re:         compileRe(asciiOnly(getStr(d, "pattern", ""))),
 		}
+		for _, n := range getStrList(d, "needs") {
+			det.needs = append(det.needs, []byte(asciiOnly(lowerStr(n))))
+		}
+		core.loadFields(det, d)
 		if v := getStr(d, "value", ""); v != "" {
 			det.value = compileRe(asciiOnly(v))
 		}
@@ -513,6 +536,8 @@ func loadCore(src coreSource, ws *Workspace) *Core {
 		s, _ := v.(string)
 		core.recorders[rec] = s
 	}
+	core.loadDecoders(ws)
+	core.loadSlopmop()
 	return core
 }
 

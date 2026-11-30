@@ -7,7 +7,8 @@
     "none": "",
     "alnum": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
     "alnum_dash": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_",
-    "alnum_b64": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/="
+    "alnum_b64": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=",
+    "b64_run": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/_-"
   },
   "scan": {
     "exclude_dirs": [
@@ -35,6 +36,184 @@
       "url": "url"
     }
   },
+  "slopmop": {
+    "kinds": {
+      "password": "password",
+      "apikey": "api_key",
+      "username": "username",
+      "email": "email",
+      "tenant": "domain",
+      "application": "guid",
+      "device": "domain",
+      "ip": "ipv4"
+    },
+    "routes": [
+      {"kind": "username", "match": "^[^@\\s]+@[^@\\s]+\\.[A-Za-z]{2,24}$", "category": "email"},
+      {"kind": "tenant", "match": "^[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}$", "category": "guid"},
+      {"kind": "device", "match": "^[^.]+$", "category": "hostname"}
+    ],
+    "min_length": {"password": 4, "apikey": 8, "username": 3, "device": 2},
+    "skip_forms": ["hash"],
+    "decoded_not": ["eyJ", "-----BEGIN "]
+  },
+  "decode": {
+    "enabled": true,
+    "max_depth": 3,
+    "max_regions": 2048,
+    "max_region_bytes": 8388608,
+    "max_inflate_bytes": 16777216
+  },
+  "decoders": [
+    {
+      "id": "jwt",
+      "codec": "jwt",
+      "owns": true,
+      "boundary": "alnum_dash",
+      "min_length": 30,
+      "pattern": "eyJ[A-Za-z0-9_-]{8,}\\.eyJ[A-Za-z0-9_-]{8,}\\.[A-Za-z0-9_-]{8,}",
+      "extract": [
+        {
+          "pattern": "\\n([A-Za-z0-9_-]+)$",
+          "fields": [{"group": 1, "category": "jwt_signature"}]
+        },
+        {
+          "pattern": "\"(?:name|nickname)\"[ \\t]*:[ \\t]*\"([A-Za-z][A-Za-z .'-]{1,62})\"",
+          "fields": [{"group": 1, "category": "person"}]
+        },
+        {
+          "pattern": "\"(?:preferred_username|unique_name|upn)\"[ \\t]*:[ \\t]*\"([A-Za-z0-9._-]{2,64})\"",
+          "fields": [{"group": 1, "category": "username"}]
+        },
+        {
+          "pattern": "\"(?:oid|tid|sub|uid|azp|appid)\"[ \\t]*:[ \\t]*\"([0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12})\"",
+          "fields": [{"group": 1, "category": "guid"}]
+        }
+      ]
+    },
+    {
+      "id": "pem_private_key",
+      "codec": "pem",
+      "owns": true,
+      "boundary": "none",
+      "min_length": 64,
+      "pattern": "-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----(?:\\r?\\n|\\\\r\\\\n|\\\\n)((?:[A-Za-z0-9+/=]|\\r?\\n|\\\\r\\\\n|\\\\n)+)",
+      "value_group": 1,
+      "extract": [
+        {
+          "pattern": "(?s)^(.+)$",
+          "fields": [{"group": 1, "category": "private_key"}]
+        }
+      ]
+    },
+    {
+      "id": "powershell_encoded",
+      "codec": "base64",
+      "text": "utf16le",
+      "owns": true,
+      "ignore_case": true,
+      "boundary": "b64_run",
+      "min_length": 16,
+      "pattern": "[ \t\"']-(encodedcommand|encodedcomman|encodedcomma|encodedcomm|encodedcom|encodedco|encodedc|encoded|encode|encod|enco|enc|en|ec|e)[ \t]+[\"']?[a-z0-9+/]{16,}={0,2}",
+      "value": "[a-z0-9+/]{16,}={0,2}$"
+    },
+    {
+      "id": "basic_auth",
+      "codec": "base64",
+      "text": "utf8",
+      "owns": true,
+      "ignore_case": true,
+      "boundary": "b64_run",
+      "min_length": 8,
+      "pattern": "(authorization[\"']?[ \t]*[:=][ \t]*[\"']?basic[ \t]+|[\"']?auth[\"']?[ \t]*[:=][ \t]*[\"']?|_auth[ \t]*=[ \t]*[\"']?)[a-z0-9+/]{8,}={0,2}",
+      "value": "[a-z0-9+/]{8,}={0,2}$",
+      "not_followed_by": "\\.[a-z0-9_-]",
+      "extract": [
+        {
+          "pattern": "(?s)^([^:\\s]+):(.+)$",
+          "fields": [{"group": 1, "category": "username"}, {"group": 2, "category": "password"}]
+        }
+      ]
+    },
+    {
+      "id": "base64_literal",
+      "codec": "base64",
+      "text": "plain",
+      "raw_deflate": true,
+      "owns": true,
+      "ignore_case": true,
+      "boundary": "b64_run",
+      "min_length": 16,
+      "pattern": "(frombase64string|b64decode|base64decode|atob)\\(?[ \t]*b?[\"'][a-z0-9+/]{16,}={0,2}",
+      "value": "[a-z0-9+/]{16,}={0,2}$"
+    },
+    {
+      "id": "secret_field_b64",
+      "codec": "base64",
+      "text": "utf8",
+      "owns": true,
+      "ignore_case": true,
+      "boundary": "b64_run",
+      "min_length": 8,
+      "pattern": "(password|passwd|pwd|passphrase|secret|token|api_?key|credential|private_?key)[a-z0-9_.-]*[\"']?[ \t]*[:=][ \t]*[\"']?[a-z0-9+/]{8,}={0,2}",
+      "value": "[a-z0-9+/]{8,}={0,2}$",
+      "not_followed_by": "\\.[a-z0-9_-]",
+      "extract": [
+        {
+          "pattern": "(?s)^(.+)$",
+          "fields": [{"group": 1, "category": "password"}]
+        }
+      ]
+    },
+    {
+      "id": "user_field_b64",
+      "codec": "base64",
+      "text": "utf8",
+      "owns": true,
+      "ignore_case": true,
+      "boundary": "b64_run",
+      "min_length": 8,
+      "pattern": "(username|user|login|account)(name|id)?[\"']?[ \t]*[:=][ \t]*[\"']?[a-z0-9+/]{8,}={0,2}",
+      "value": "[a-z0-9+/]{8,}={0,2}$",
+      "not_followed_by": "\\.[a-z0-9_-]",
+      "extract": [
+        {
+          "pattern": "(?s)^([^\\s:@]+)$",
+          "fields": [{"group": 1, "category": "username"}]
+        }
+      ]
+    },
+    {
+      "id": "password_percent",
+      "codec": "percent",
+      "owns": true,
+      "ignore_case": true,
+      "boundary": "none",
+      "min_length": 3,
+      "pattern": "(password|passwd|pwd)=[a-z0-9._~-]*(%[0-9a-f]{2}[a-z0-9._~-]*)+",
+      "value": "[a-z0-9._~-]*(%[0-9a-f]{2}[a-z0-9._~-]*)+$",
+      "extract": [
+        {
+          "pattern": "(?s)^(.+)$",
+          "fields": [{"group": 1, "category": "password"}]
+        }
+      ]
+    },
+    {
+      "id": "base64_blob",
+      "codec": "base64",
+      "text": "plain",
+      "boundary": "b64_run",
+      "min_length": 24,
+      "pattern": "[A-Za-z0-9+/_-]{24,}={0,2}"
+    },
+    {
+      "id": "percent",
+      "codec": "percent",
+      "boundary": "none",
+      "min_length": 3,
+      "pattern": "[A-Za-z0-9._~-]*(%[0-9A-Fa-f]{2}[A-Za-z0-9._~-]*)+"
+    }
+  ],
   "categories": {
     "aws_access_key_id": {
       "priority": 1,
@@ -139,6 +318,57 @@
         "luhn": false
       }
     },
+    "jwt_signature": {
+      "priority": 2,
+      "enabled": true,
+      "boundary": "alnum_dash",
+      "normalize": "none",
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 0,
+        "hex": false,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
+    "guid": {
+      "priority": 25,
+      "enabled": true,
+      "boundary": "alnum_dash",
+      "normalize": "lower",
+      "generator": {
+        "type": "uuid"
+      }
+    },
+    "private_key": {
+      "priority": 2,
+      "enabled": true,
+      "boundary": "none",
+      "normalize": "none",
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 0,
+        "keep_re": "^(?:b3BlbnNzaC1rZXktdjEAAAAA|MII)",
+        "hex": false,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
+    "api_key": {
+      "priority": 2,
+      "enabled": true,
+      "boundary": "alnum_dash",
+      "normalize": "none",
+      "generator": {
+        "type": "shape",
+        "keep_prefix": 0,
+        "keep_re": "^(?:sk-ant-|sk-proj-|sk-|hf_|npm_|pypi-|dop_v1_|dckr_pat_|gsk_|r8_|xai-|pplx-|lsv2_(?:pt|sk)_|pcsk_|tvly-|e2b_|hv[sb]\\.|dapi|ATATT3xFfGF0|shp(?:at|ca|pa|ss)_|NR(?:AK|AL|II|JS|RA)-|sntry[su]_|gl(?:sa|c)_|gl(?:pat|rt|dt|ptt|soat|ft)-|PMAK-|ntn_|figd_|lin_api_|sq0(?:atp|csp)-|dp\\.(?:pt|st|ct|sa)\\.|sbp_|ya29\\.|GOCSPX-|1//0|whsec_|SG\\.|xapp-[0-9]-)",
+        "auto_hex": true,
+        "hex": false,
+        "fixed_digits": "",
+        "luhn": false
+      }
+    },
     "password": {
       "priority": 3,
       "enabled": true,
@@ -165,7 +395,14 @@
           "^<.*>$",
           "^\\*+$",
           "^x+$",
-          "^\\$[a-z_][a-z0-9_]*$"
+          "^\\$[a-z_][a-z0-9_]*$",
+          "^[$%<{(\\[]",
+          "^[^a-z0-9]+$",
+          "^(?:string|str|bool|boolean|int|integer|number|float|text|object|array|bytes|varchar|char|uuid|required|optional|hidden|masked|encrypted|hashed|securestring|sensitive|enabled|disabled|expired|locked|unset|valid|invalid|failed|missing|incorrect|wrong|denied|changed|empty|default|undefined|unknown|notset|todo|tbd|fixme|yes|no|on|off|nil|bearer|basic)$",
+          "^(?:your[-_]\\S*|\\S*[-_]here|replace[-_]?me|placeholder|dummy|sample)$",
+          "^[a-z_][a-z0-9_.]*\\(",
+          "^(?:args|self|this|var|local|cfg|config|conf|settings|opts|options|params|props|env|environ|os|process|request|req|ctx|context|secrets|module|creds|credentials|vars|inputs|values|input|data|form|body|headers|query|payload|result|response|resp|row|record|item|obj|user|account|cls|app)\\.[a-z_]",
+          "^[a-z_][a-z0-9_]*[._](?:password|passwd|pwd|secret|token|apikey|api_key|secretkey|secret_key|accesskey|access_key|key|credentials?)$"
         ]
       },
       "generator": {
@@ -659,6 +896,111 @@
       "enabled": true,
       "boundary": "alnum",
       "normalize": "lower",
+      "keep": {
+        "exact": [
+          "root",
+          "admin",
+          "administrator",
+          "guest",
+          "anonymous",
+          "nobody",
+          "user",
+          "username",
+          "test",
+          "demo",
+          "default",
+          "system",
+          "localsystem",
+          "everyone",
+          "app",
+          "apps",
+          "application",
+          "deploy",
+          "deployer",
+          "deployment",
+          "svc",
+          "service",
+          "ci",
+          "cd",
+          "build",
+          "builder",
+          "jenkins",
+          "backup",
+          "bot",
+          "api",
+          "web",
+          "www",
+          "db",
+          "database",
+          "dev",
+          "prod",
+          "staging",
+          "ops",
+          "operator",
+          "support",
+          "monitor",
+          "monitoring",
+          "nagios",
+          "git",
+          "github",
+          "gitlab",
+          "ubuntu",
+          "debian",
+          "centos",
+          "ec2-user",
+          "vagrant",
+          "pi",
+          "postgres",
+          "mysql",
+          "redis",
+          "mongo",
+          "sa",
+          "www-data",
+          "nginx",
+          "apache",
+          "tomcat",
+          "oracle",
+          "ftp",
+          "mail",
+          "smtp",
+          "noreply",
+          "daemon",
+          "sys",
+          "local",
+          "localhost",
+          "true",
+          "false",
+          "null",
+          "none",
+          "nil",
+          "yes",
+          "no",
+          "on",
+          "off",
+          "enabled",
+          "disabled",
+          "undefined",
+          "unknown",
+          "example",
+          "string",
+          "value",
+          "id",
+          "name",
+          "host",
+          "hostname",
+          "domain",
+          "password",
+          "pass"
+        ],
+        "suffix": [],
+        "regex": [
+          "^\\$\\{[^}]*\\}$",
+          "^\\$[a-z_][a-z0-9_]*$",
+          "^%[a-z_]+%$",
+          "^<.*>$",
+          "^your[-_]"
+        ]
+      },
       "generator": {
         "type": "person",
         "first": "first_names",
@@ -900,6 +1242,374 @@
       "id": "phone_au_mobile",
       "category": "phone",
       "pattern": "04[0-9]{2} ?[0-9]{3} ?[0-9]{3}"
+    },
+    {
+      "id": "sshpass_password",
+      "needs": ["sshpass"],
+      "pattern": "\\bsshpass[ \\t]+-p[ \\t]*(?:\"([^\"]+)\"|'([^']+)'|([^\\s\"']+))",
+      "fields": [{"group": 1, "category": "password"}, {"group": 2, "category": "password"}, {"group": 3, "category": "password"}]
+    },
+    {
+      "id": "curl_user",
+      "needs": ["curl", "--user"],
+      "pattern": "(?:[ \\t]-u|[ \\t]--user)[= ][ \\t]*[\"']?([^\\s:\"']+):([^\\s\"']+)",
+      "fields": [{"group": 1, "category": "username"}, {"group": 2, "category": "password"}]
+    },
+    {
+      "id": "cli_password_option",
+      "needs": ["password", "passwd", "passphrase"],
+      "ignore_case": true,
+      "pattern": "--(?:[a-z0-9]+-)*(?:password|passwd|passphrase)[= ][ \\t]*(?:\"([^\"]+)\"|'([^']+)'|([^\\s\"']+))",
+      "fields": [{"group": 1, "category": "password"}, {"group": 2, "category": "password"}, {"group": 3, "category": "password"}]
+    },
+    {
+      "id": "cli_secret_option",
+      "needs": ["secret", "token", "key"],
+      "ignore_case": true,
+      "pattern": "--(?:[a-z0-9]+-)*(?:secret|token|api-?key|access-?key|secret-?key)[= ][ \\t]*(?:\"([^\"]+)\"|'([^']+)'|([^\\s\"']+))",
+      "fields": [{"group": 1, "category": "password"}, {"group": 2, "category": "password"}, {"group": 3, "category": "password"}]
+    },
+    {
+      "id": "url_credentials",
+      "needs": ["://"],
+      "ignore_case": true,
+      "pattern": "://([^:/\\s@\"'<>]*):([0-9]*[^0-9@/\\s\"'<>][^@/\\s\"'<>]*)@[a-z0-9]",
+      "fields": [{"group": 1, "category": "username"}, {"group": 2, "category": "password"}]
+    },
+    {
+      "id": "net_use_user",
+      "needs": ["/user:"],
+      "ignore_case": true,
+      "pattern": "/user:(?:[a-z0-9._-]+\\\\)?([^\\s\"']+)[ \\t]+(?:\"([^\"]+)\"|'([^']+)'|([^/\\s\"'][^\\s\"']*))",
+      "fields": [{"group": 1, "category": "username"}, {"group": 2, "category": "password"}, {"group": 3, "category": "password"}, {"group": 4, "category": "password"}]
+    },
+    {
+      "id": "net_user_add",
+      "needs": ["net user", "net1 user", "net.exe user"],
+      "ignore_case": true,
+      "pattern": "\\bnet1?(?:\\.exe)?[ \\t]+user[ \\t]+([^\\s/\"]+)[ \\t]+(?:\"([^\"]+)\"|'([^']+)'|([^\\s/*\"'][^\\s\"']*))[ \\t]+/add",
+      "fields": [{"group": 1, "category": "username"}, {"group": 2, "category": "password"}, {"group": 3, "category": "password"}, {"group": 4, "category": "password"}]
+    },
+    {
+      "id": "securestring_plaintext",
+      "needs": ["asplaintext"],
+      "ignore_case": true,
+      "pattern": "convertto-securestring[ \\t]+(?:-string[ \\t]+)?[\"']([^\"']+)[\"'][ \\t]+-asplaintext",
+      "fields": [{"group": 1, "category": "password"}]
+    },
+    {
+      "id": "securestring_plaintext_first",
+      "needs": ["asplaintext"],
+      "ignore_case": true,
+      "pattern": "convertto-securestring[ \\t]+-asplaintext(?:[ \\t]+-force)?[ \\t]+(?:-string[ \\t]+)?[\"']([^\"']+)[\"']",
+      "fields": [{"group": 1, "category": "password"}]
+    },
+    {
+      "id": "ps_password_param",
+      "needs": ["-password", "-passwd", "-pwd"],
+      "ignore_case": true,
+      "pattern": "[ \\t]-(?:password|passwd|pwd)[ \\t]+(?:\"([^\"$]+)\"|'([^'$]+)')",
+      "fields": [{"group": 1, "category": "password"}, {"group": 2, "category": "password"}]
+    },
+    {
+      "id": "ldap_bind_password",
+      "needs": ["ldapsearch", "ldapmodify", "ldapadd", "ldapwhoami", "ldapdelete", "ldappasswd"],
+      "pattern": "[ \\t]-D[ \\t]+(?:\"[^\"]+\"|'[^']+'|\\S+)[^\\n|;]*?[ \\t]-w[ \\t]+(?:\"([^\"]+)\"|'([^']+)'|(\\S+))",
+      "fields": [{"group": 1, "category": "password"}, {"group": 2, "category": "password"}, {"group": 3, "category": "password"}]
+    },
+    {
+      "id": "ldap_bind_password_first",
+      "needs": ["ldapsearch", "ldapmodify", "ldapadd", "ldapwhoami", "ldapdelete", "ldappasswd"],
+      "pattern": "[ \\t]-w[ \\t]+(?:\"([^\"]+)\"|'([^']+)'|(\\S+))[^\\n|;]*?[ \\t]-D[ \\t]+",
+      "fields": [{"group": 1, "category": "password"}, {"group": 2, "category": "password"}, {"group": 3, "category": "password"}]
+    },
+    {
+      "id": "mysql_inline_password",
+      "needs": ["mysql", "mariadb"],
+      "pattern": "[ \\t]-u[ \\t]*([^\\s-]\\S*)[ \\t]+(?:\\S+[ \\t]+)*?-p([^\\s-]\\S+)",
+      "fields": [{"group": 1, "category": "username"}, {"group": 2, "category": "password"}]
+    },
+    {
+      "id": "plink_pw",
+      "needs": [" -pw "],
+      "pattern": "[ \\t]-pw[ \\t]+(?:\"([^\"]+)\"|'([^']+)'|(\\S+))",
+      "fields": [{"group": 1, "category": "password"}, {"group": 2, "category": "password"}, {"group": 3, "category": "password"}]
+    },
+    {
+      "id": "win_p_flag",
+      "needs": ["/p:"],
+      "ignore_case": true,
+      "pattern": "[ \\t]/p:(?:\"([^\"]+)\"|'([^']+)'|([^\\s\"']+))",
+      "fields": [{"group": 1, "category": "password"}, {"group": 2, "category": "password"}, {"group": 3, "category": "password"}]
+    },
+    {
+      "id": "smb_user_percent",
+      "needs": ["smbclient", "rpcclient", "smbget", "net rpc", "pth-"],
+      "ignore_case": true,
+      "pattern": "[ \\t]-u[ \\t]+[\"']?([^\\s%\"']+)%([^\\s\"']+)",
+      "fields": [{"group": 1, "category": "username"}, {"group": 2, "category": "password"}]
+    },
+    {
+      "id": "schtasks_rp",
+      "needs": ["schtasks", "wmic", "psexec"],
+      "ignore_case": true,
+      "pattern": "[ \\t]/r?p[ \\t]+(?:\"([^\"]+)\"|'([^']+)'|([^\\s/*\"'][^\\s\"']*))",
+      "fields": [{"group": 1, "category": "password"}, {"group": 2, "category": "password"}, {"group": 3, "category": "password"}]
+    },
+    {
+      "id": "xml_add_secret",
+      "needs": ["<add "],
+      "ignore_case": true,
+      "pattern": "<add[ \\t]+key=[\"'][^\"']*(?:password|passwd|pwd|secret|token|api[-_ ]?key|access[-_ ]?key|account[-_ ]?key)[^\"']*[\"'][ \\t]+value=[\"']([^\"']+)[\"']",
+      "fields": [{"group": 1, "category": "password"}]
+    },
+    {
+      "id": "xml_secret_element",
+      "needs": ["password", "passwd", "pwd", "secret"],
+      "ignore_case": true,
+      "pattern": "<[a-z0-9_.:-]*(?:password|passwd|pwd|secret)[a-z0-9_.:-]*>[ \\t]*([^<\\s](?:[^<]*[^<\\s])?)[ \\t]*</",
+      "fields": [{"group": 1, "category": "password"}]
+    },
+    {
+      "id": "netrc_login",
+      "needs": ["machine "],
+      "pattern": "\\bmachine[ \\t]+\\S+[ \\t]+login[ \\t]+(\\S+)[ \\t]+password[ \\t]+([^\\s\"'`]+)",
+      "fields": [{"group": 1, "category": "username"}, {"group": 2, "category": "password"}]
+    },
+    {
+      "id": "php_define_secret",
+      "needs": ["define("],
+      "ignore_case": true,
+      "pattern": "define\\([ \\t]*[\"']\\w*(?:password|passwd|pwd|secret|token|_key|_salt)\\w*[\"'][ \\t]*,[ \\t]*[\"']([^\"']+)[\"']",
+      "fields": [{"group": 1, "category": "password"}]
+    },
+    {
+      "id": "password_assignment",
+      "needs": ["password", "passwd", "pwd", "passphrase", "secret", "key", "credential", "token"],
+      "pattern": "(?m)^[ \\t]*(?:export[ \\t]+|-[ \\t]+)?[\"']?[A-Za-z0-9_.-]*(?i:password|passwd|pwd|passphrase|secret|api[_-]?key|access[_-]?key|private[_-]?key|credentials?|token)[\"']?[ \\t]*[:=][ \\t]*([A-Za-z_.]*[0-9!#&@^+~|/\\\\?:-][^\\s\"'`]*)[ \\t]*(?:#.*)?\\r?$",
+      "fields": [{"group": 1, "category": "password"}]
+    },
+    {
+      "id": "gitlab_token",
+      "category": "api_key",
+      "needs": ["glpat-", "glrt-", "gldt-", "glptt-", "glsoat-", "glft-"],
+      "pattern": "gl(?:pat|rt|dt|ptt|soat|ft)-[A-Za-z0-9_-]{20,}"
+    },
+    {
+      "id": "slack_app_token",
+      "category": "api_key",
+      "needs": ["xapp-"],
+      "pattern": "xapp-[0-9]-[A-Z0-9]+-[0-9]+-[a-f0-9]{32,}"
+    },
+    {
+      "id": "stripe_webhook_secret",
+      "category": "api_key",
+      "needs": ["whsec_"],
+      "pattern": "whsec_[A-Za-z0-9]{32,}"
+    },
+    {
+      "id": "anthropic_key",
+      "category": "api_key",
+      "needs": ["sk-ant-"],
+      "pattern": "sk-ant-[A-Za-z0-9_-]{20,}"
+    },
+    {
+      "id": "openai_key",
+      "category": "api_key",
+      "needs": ["sk-"],
+      "pattern": "sk-(?:proj-)?[A-Za-z0-9_-]{20,}"
+    },
+    {
+      "id": "huggingface_token",
+      "category": "api_key",
+      "needs": ["hf_"],
+      "pattern": "hf_[A-Za-z0-9]{30,}"
+    },
+    {
+      "id": "sendgrid_key",
+      "category": "api_key",
+      "needs": ["sg."],
+      "pattern": "SG\\.[A-Za-z0-9_-]{22}\\.[A-Za-z0-9_-]{43}"
+    },
+    {
+      "id": "npm_token",
+      "category": "api_key",
+      "needs": ["npm_"],
+      "pattern": "npm_[A-Za-z0-9]{36}"
+    },
+    {
+      "id": "pypi_token",
+      "category": "api_key",
+      "needs": ["pypi-"],
+      "pattern": "pypi-[A-Za-z0-9_-]{50,}"
+    },
+    {
+      "id": "digitalocean_token",
+      "category": "api_key",
+      "needs": ["dop_v1_"],
+      "pattern": "dop_v1_[a-f0-9]{64}"
+    },
+    {
+      "id": "dockerhub_token",
+      "category": "api_key",
+      "needs": ["dckr_pat_"],
+      "pattern": "dckr_pat_[A-Za-z0-9_-]{27,}"
+    },
+    {
+      "id": "telegram_bot_token",
+      "category": "api_key",
+      "needs": [":aa"],
+      "pattern": "[0-9]{8,10}:AA[A-Za-z0-9_-]{33}"
+    },
+    {
+      "id": "groq_key",
+      "category": "api_key",
+      "needs": ["gsk_"],
+      "pattern": "gsk_[A-Za-z0-9]{40,}"
+    },
+    {
+      "id": "replicate_token",
+      "category": "api_key",
+      "needs": ["r8_"],
+      "pattern": "r8_[A-Za-z0-9]{30,}"
+    },
+    {
+      "id": "xai_key",
+      "category": "api_key",
+      "needs": ["xai-"],
+      "pattern": "xai-[A-Za-z0-9]{60,}"
+    },
+    {
+      "id": "perplexity_key",
+      "category": "api_key",
+      "needs": ["pplx-"],
+      "pattern": "pplx-[A-Za-z0-9]{40,}"
+    },
+    {
+      "id": "langsmith_key",
+      "category": "api_key",
+      "needs": ["lsv2_"],
+      "pattern": "lsv2_(?:pt|sk)_[0-9a-f]{32}_[0-9a-f]{10}"
+    },
+    {
+      "id": "pinecone_key",
+      "category": "api_key",
+      "needs": ["pcsk_"],
+      "pattern": "pcsk_[A-Za-z0-9_]{40,}"
+    },
+    {
+      "id": "tavily_key",
+      "category": "api_key",
+      "needs": ["tvly-"],
+      "pattern": "tvly-[A-Za-z0-9_-]{28,}"
+    },
+    {
+      "id": "e2b_key",
+      "category": "api_key",
+      "needs": ["e2b_"],
+      "pattern": "e2b_[0-9a-f]{40}"
+    },
+    {
+      "id": "vault_token",
+      "category": "api_key",
+      "needs": ["hvs.", "hvb."],
+      "pattern": "hv[sb]\\.[A-Za-z0-9_-]{24,}"
+    },
+    {
+      "id": "databricks_token",
+      "category": "api_key",
+      "needs": ["dapi"],
+      "pattern": "dapi[0-9a-f]{32}(?:-[0-9])?"
+    },
+    {
+      "id": "atlassian_token",
+      "category": "api_key",
+      "needs": ["atatt3xfgf0"],
+      "pattern": "ATATT3xFfGF0[A-Za-z0-9_=-]{40,}"
+    },
+    {
+      "id": "shopify_token",
+      "category": "api_key",
+      "needs": ["shpat_", "shpca_", "shppa_", "shpss_"],
+      "pattern": "shp(?:at|ca|pa|ss)_[0-9a-fA-F]{32}"
+    },
+    {
+      "id": "newrelic_key",
+      "category": "api_key",
+      "needs": ["nrak-", "nral-", "nrii-", "nrjs-", "nrra-"],
+      "pattern": "NR(?:AK|AL|II|JS|RA)-[A-Z0-9]{27,}"
+    },
+    {
+      "id": "sentry_token",
+      "category": "api_key",
+      "needs": ["sntrys_", "sntryu_"],
+      "pattern": "sntry[su]_[A-Za-z0-9_=+/-]{40,}"
+    },
+    {
+      "id": "grafana_token",
+      "category": "api_key",
+      "needs": ["glsa_", "glc_"],
+      "pattern": "gl(?:sa|c)_[A-Za-z0-9_=]{32,}"
+    },
+    {
+      "id": "postman_key",
+      "category": "api_key",
+      "needs": ["pmak-"],
+      "pattern": "PMAK-[0-9a-f]{24}-[0-9a-f]{34}"
+    },
+    {
+      "id": "notion_token",
+      "category": "api_key",
+      "needs": ["ntn_"],
+      "pattern": "ntn_[A-Za-z0-9]{40,}"
+    },
+    {
+      "id": "figma_token",
+      "category": "api_key",
+      "needs": ["figd_"],
+      "pattern": "figd_[A-Za-z0-9_-]{40,}"
+    },
+    {
+      "id": "linear_key",
+      "category": "api_key",
+      "needs": ["lin_api_"],
+      "pattern": "lin_api_[A-Za-z0-9]{40}"
+    },
+    {
+      "id": "square_token",
+      "category": "api_key",
+      "needs": ["sq0atp-", "sq0csp-"],
+      "pattern": "sq0(?:atp|csp)-[A-Za-z0-9_-]{22,}"
+    },
+    {
+      "id": "doppler_token",
+      "category": "api_key",
+      "needs": ["dp.pt.", "dp.st.", "dp.ct.", "dp.sa."],
+      "pattern": "dp\\.(?:pt|st|ct|sa)\\.[A-Za-z0-9]{40,}"
+    },
+    {
+      "id": "supabase_token",
+      "category": "api_key",
+      "needs": ["sbp_"],
+      "pattern": "sbp_[0-9a-f]{40}"
+    },
+    {
+      "id": "google_oauth_access",
+      "category": "api_key",
+      "needs": ["ya29."],
+      "pattern": "ya29\\.[A-Za-z0-9_-]{20,}"
+    },
+    {
+      "id": "google_oauth_secret",
+      "category": "api_key",
+      "needs": ["gocspx-"],
+      "pattern": "GOCSPX-[A-Za-z0-9_-]{20,}"
+    },
+    {
+      "id": "google_oauth_refresh",
+      "category": "api_key",
+      "needs": ["1//0"],
+      "pattern": "1//0[A-Za-z0-9_-]{20,}"
     }
   ]
 }

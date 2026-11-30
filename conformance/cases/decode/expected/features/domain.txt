@@ -1,0 +1,12 @@
+# ta-dah-features: 1
+# Feature-Recorder: domain
+k8s/secret.yaml	225-BASE64-0	domain	prdsql01.corp.acmewidgets.com	prdsql01.corp.acmewidgets.com
+ps/step01.ps1	66-BASE64-10	domain	dc01.corp.acmewidgets.com	net use \134\134dc01.corp.acmewidgets.com\134c$ /user:ACME\134j
+ps/step01.ps1	66-BASE64-103	domain	prdsql01.corp.acmewidgets.com	d -ComputerName prdsql01.corp.acmewidgets.com -ScriptBlock { 
+ps/step01.ps1	500-BASE64-30	domain	dc01.corp.acmewidgets.com	n.smith -Server dc01.corp.acmewidgets.com | Out-File \134\134pr
+sh/step02.sh	15-BASE64-37	domain	vpn.acmewidgets.com	Hunter2 https://vpn.acmewidgets.com/api && scp back
+sh/step02.sh	213-BASE64-27	domain	prdsql01.corp.acmewidgets.com	os.system("ping prdsql01.corp.acmewidgets.com")
+web/http.log	92	domain	portal.acmewidgets.com	Host: portal.acmewidgets.com\015
+web/http.log	130	domain	registry.acmewidgets.com	{"auths": {"registry.acmewidgets.com": {"auth": "anN
+web/links.md	15	domain	portal.acmewidgets.com	Reset: https://portal.acmewidgets.com/reset?mail=john
+web/links.md	123	domain	db.acmewidgets.com	app:p%40ssw0rd9@db.acmewidgets.com/prod

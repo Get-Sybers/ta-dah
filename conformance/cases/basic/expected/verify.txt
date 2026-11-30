@@ -41,5 +41,6 @@ src/billing.py	aws_account_id
 src/billing.py	bearer_token
 src/billing.py	domain
 src/billing.py	ipv4
-src/billing.py	jwt
+src/billing.py	jwt_signature
 src/billing.py	org
+src/billing.py	person

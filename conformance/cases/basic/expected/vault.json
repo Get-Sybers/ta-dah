@@ -305,10 +305,10 @@
   {
    "attempt": 0,
    "canary": null,
-   "category": "jwt",
-   "fake": "eyJrcQzaFoLSZoF5HtE4.pxZcnAQfMqUpd35moUaiyZ.k1fjokF2lTEwNTbsKRFvlZMqUI",
+   "category": "jwt_signature",
+   "fake": "l8lmqdS6pPEvHIcuMZOcrWAmWC",
    "generator": "shape",
-   "key": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqc21pdGgifQ.c2lnbmF0dXJlLWdvZXMtaGVyZQ"
+   "key": "c2lnbmF0dXJlLWdvZXMtaGVyZQ"
   },
   {
    "attempt": 0,
@@ -686,9 +686,9 @@
    "real": "billing.acmewidgets.com"
   },
   {
-   "category": "jwt",
-   "fake": "eyJrcQzaFoLSZoF5HtE4.pxZcnAQfMqUpd35moUaiyZ.k1fjokF2lTEwNTbsKRFvlZMqUI",
-   "real": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqc21pdGgifQ.c2lnbmF0dXJlLWdvZXMtaGVyZQ"
+   "category": "jwt_signature",
+   "fake": "l8lmqdS6pPEvHIcuMZOcrWAmWC",
+   "real": "c2lnbmF0dXJlLWdvZXMtaGVyZQ"
   },
   {
    "category": "github_token",

@@ -1,3 +1,0 @@
-# ta-dah-features: 1
-# Feature-Recorder: jwt
-src/billing.py	237	jwt	eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqc21pdGgifQ.c2lnbmF0dXJlLWdvZXMtaGVyZQ	JWT = "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqc21pdGgifQ.c2lnbmF0dXJlLWdvZXMtaGVyZQ"

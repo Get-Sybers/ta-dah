@@ -1,0 +1,12 @@
+{
+  "terms": [
+    {
+      "category": "domain",
+      "values": [
+        "acmewidgets.com"
+      ],
+      "fake": "tadah.example"
+    }
+  ],
+  "keep": []
+}

@@ -1,0 +1,46 @@
+{
+  "terms": [
+    {
+      "category": "org",
+      "values": [
+        "Acme Widgets",
+        "AcmeWidgets"
+      ],
+      "fake": "Ta-dah Holdings"
+    },
+    {
+      "category": "domain",
+      "values": [
+        "acmewidgets.com"
+      ],
+      "fake": "tadah.example"
+    },
+    {
+      "category": "person",
+      "values": [
+        "John Smith",
+        "jsmith",
+        "john.smith"
+      ]
+    },
+    {
+      "category": "hostname",
+      "values": [
+        "PRDSQL01"
+      ]
+    },
+    {
+      "category": "hostname",
+      "values": [
+        "DC01"
+      ]
+    },
+    {
+      "category": "username",
+      "values": [
+        "svc_backup"
+      ]
+    }
+  ],
+  "keep": []
+}

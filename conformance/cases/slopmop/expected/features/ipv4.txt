@@ -1,0 +1,8 @@
+# ta-dah-features: 1
+# Feature-Recorder: ipv4
+deploy.xml	L0	slopmop:ip	10.20.30.40	slopmop ip 
+deploy.xml	77	ipv4	10.20.30.40	nection server="10.20.30.40" user="sa" /></
+hosts.csv	L2	slopmop:ip	10.20.30.40	slopmop ip 
+hosts.csv	L3	slopmop:ip	10.20.30.41	slopmop ip 
+hosts.csv	13	ipv4	10.20.30.40	DC01,10.20.30.40
+hosts.csv	34	ipv4	10.20.30.41	PRDSQL01,10.20.30.41

@@ -273,6 +273,9 @@ func runCase(t *testing.T, dir string) {
 	if be := filepath.Join(dir, "bulk_extractor"); exists(be) {
 		scan = append(scan, "--from-bulk-extractor", be)
 	}
+	if sm := filepath.Join(dir, "slopmop"); exists(sm) {
+		scan = append(scan, "--from-slopmop", sm)
+	}
 	must(t, 0, scan...)
 	expectTree(t, filepath.Join(exp, "features"), filepath.Join(ws, "features"))
 

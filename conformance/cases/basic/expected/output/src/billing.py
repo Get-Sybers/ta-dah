@@ -7,7 +7,7 @@ BILLING_API = "https://api.tadah.example/v2/invoices"
 FALLBACK_IP = "198.19.110.246"
 VERSION = "1.2.3.4"
 AWS_ROLE = "arn:aws:iam::111122227373:role/ta-dah-holdings-billing"
-JWT = "eyJrcQzaFoLSZoF5HtE4.pxZcnAQfMqUpd35moUaiyZ.k1fjokF2lTEwNTbsKRFvlZMqUI"
+JWT = "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJvb2xzZW4ifQ.l8lmqdS6pPEvHIcuMZOcrWAmWC"
 
 
 def charge(user, amount):

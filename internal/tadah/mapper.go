@@ -209,6 +209,14 @@ func (m *mapper) generate(cat, key string, rec *mapRecord, gen obj) *genResult {
 		fixedAll := getStr(gen, "fixed_digits", "")
 		luhn := truthy(gen["luhn"])
 		kb := []byte(key)
+		if re := getStr(gen, "keep_re", ""); re != "" {
+			if loc := core.cachedRe(re).FindIndex(kb); loc != nil && loc[0] == 0 {
+				kp = max(kp, loc[1])
+			}
+		}
+		if truthy(gen["auto_hex"]) && isLowerHexBody(kb[min(kp, len(kb)):]) {
+			hexmode = true
+		}
 		for attempt := 0; attempt < 100; attempt++ {
 			ks := keystream(m.key, cat, kb, attempt, len(kb))
 			out := append([]byte(nil), kb...)
@@ -251,6 +259,9 @@ func (m *mapper) generate(cat, key string, rec *mapRecord, gen obj) *genResult {
 			}
 		}
 		panic(errorf("shape generator could not find a unique fake for category %s", cat))
+
+	case "uuid":
+		return m.uuid(cat, key)
 
 	case "email":
 		var local, dom string
@@ -411,6 +422,49 @@ func (m *mapper) generate(cat, key string, rec *mapRecord, gen obj) *genResult {
 	default:
 		panic(errorf("unknown generator type '%s'", t))
 	}
+}
+
+// uuid is SPEC §6.5 uuid: a UUID or GUID with the same version and variant as
+// the real one, so that a validator that checks them still accepts it.
+func (m *mapper) uuid(cat, key string) *genResult {
+	kb := []byte(key)
+	if len(kb) != 36 || kb[8] != '-' || kb[13] != '-' || kb[18] != '-' || kb[23] != '-' {
+		panic(errorf("%s: %q is not a UUID", cat, key))
+	}
+	for attempt := 0; attempt < 100; attempt++ {
+		ks := keystream(m.key, cat, kb, attempt, len(kb))
+		out := append([]byte(nil), kb...)
+		for i, b := range kb {
+			if !isHexDigit(b) {
+				continue
+			}
+			d := "0123456789abcdef"[ks[i]%16]
+			switch i {
+			case 14: // version
+				d = lowerStr(string(b))[0]
+			case 19: // variant: keep its two high bits
+				d = "0123456789abcdef"[(hexVal(b)&0xC)|(ks[i]&3)]
+			}
+			out[i] = d
+		}
+		if f := string(out); m.acceptable(cat, key, f) {
+			return &genResult{f, "uuid", attempt, nil}
+		}
+	}
+	panic(errorf("uuid generator could not find a unique fake for category %s", cat))
+}
+
+func isLowerHexBody(b []byte) bool {
+	n := 0
+	for _, c := range b {
+		switch {
+		case isDigit(c) || ('a' <= c && c <= 'f'):
+			n++
+		case ('A' <= c && c <= 'Z') || ('g' <= c && c <= 'z'):
+			return false
+		}
+	}
+	return n >= 16
 }
 
 func parseCIDR(cidr string) (uint64, uint64) {

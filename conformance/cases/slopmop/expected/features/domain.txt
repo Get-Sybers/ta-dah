@@ -1,0 +1,6 @@
+# ta-dah-features: 1
+# Feature-Recorder: domain
+app.ini	L2	slopmop:device	db01.acmewidgets.com	slopmop device 
+app.ini	18	domain	db01.acmewidgets.com	host = db01.acmewidgets.com
+app.json	L16	slopmop:device	prdsql01.corp.acmewidgets.com	slopmop device 
+app.json	25	domain	prdsql01.corp.acmewidgets.com	    "host": "prdsql01.corp.acmewidgets.com",
