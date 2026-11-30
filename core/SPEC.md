@@ -89,6 +89,22 @@ override object **replaces** the same key of that category in the ruleset
 * `fake` (optional) **pins** the entity to that canonical fake (§6.2).
 * `keep` lists values that are never anonymised (compared with `ascii_lower`).
 
+### 2.4 Context files
+
+A context file is a JSON object. Only its `lists` are read: an object of list
+name → list of strings. A list holds plain values (`first_names`) or templates
+(`host_label_templates`, §6.5). The optional `profile` (a description of the fake
+business) and `source` (where its data came from) are informational and never
+read by `tadah`.
+
+The shipped context, `core/context/tadah.json`, is generated from the fake data of
+the FGNW repository by `tools/fgnwctx`
+(`go run ./tools/fgnwctx --fgnw DIR [--tld example]`), which reduces every value to
+the format of the value it replaces (§3.2) and refuses to write a list that
+breaks `list_formats`. The one knob is `--tld`: every generated domain ends in an
+RFC 2606 reserved TLD (`example`, `test` or `invalid`), never in one of FGNW's own,
+so no fake can belong to a third party.
+
 ## 3. Primitives
 
 * `ascii_lower(b)` / `ascii_upper(b)`: map only bytes `A-Z` / `a-z`; all other
@@ -143,6 +159,41 @@ category a generator names exists. The hard rules are the ones the algorithm
 relies on: values must not contain `\n`, `\r` or bytes `>= 0x80`, and `value`
 regexes are anchored with `$`. `keep.regex` entries are filters, not detectors,
 and may use `^`, `$`, `.` and `[^…]`.
+
+### 3.2 Substitute formats
+
+A fake is in the format of the value it replaces: a person is "First Last", a
+host label is DNS-safe and fits in 15 characters (NetBIOS), an e-mail address is
+`local@domain`, a card number passes the Luhn check, a token keeps its prefix.
+`ruleset.json` declares the formats:
+
+* `categories.<name>.format`: an anchored RE2 regex (it starts with `^` and ends
+  with `$`, else the core does not load) that the canonical fake of the category
+  matches. `max_length` (optional) bounds the canonical fake in bytes. The
+  category's `validator` (§4.3) must accept it too.
+* `list_formats`: an object of context list name → anchored regex that every item
+  of that list matches. A list the context does not define is skipped.
+
+They are enforced in three places:
+
+1. **Loading the core.** An item that does not match its list's format stops the
+   run: `context list 'L': item "X" does not match its format R (ruleset list_formats)`.
+   For an enabled category with `max_length` and a `template` or `person`
+   generator, the longest fake it can render must fit: the sum, over a template,
+   of its literal bytes, one byte per `#` and the longest item of each list it
+   names (for `person`: the longest first name, a space, the longest last name).
+   Otherwise: `category C: the context can produce a fake of N characters, longer than max_length M`.
+2. **Mapping.** A canonical fake that is generated, taken from a canary token or
+   pinned in `terms.json` must match `format`, fit `max_length` and satisfy
+   `validator`, else the run stops with an error that names the category, the real
+   value and the format. Entities already in the vault are not checked: existing
+   mappings never change.
+3. **The test suite.** It renders every template space (or an even sample of the
+   larger ones) and a sample of every category against the formats, and requires
+   every enabled category to declare one.
+
+`config.json:categories` (§2.2) may replace `format` and `max_length` of a
+category, for a context whose fakes follow other rules.
 
 ## 4. scan
 
@@ -310,8 +361,9 @@ vault plus the key of every record (computed before any generation).
 
 The **term index** maps `(category, ascii_lower(value))` → entity key for every
 term value (the first one wins). Each term entry with `fake` is a pin
-`(category, key, fake)`. In terms order: if the entity does not exist, create it
-with `generator = "pinned"`, `attempt = 0`, `canary = null`. If it exists with a
+`(category, key, fake)`. In terms order: if the entity does not exist, check the
+pinned fake against its category's format (§3.2) and create it with
+`generator = "pinned"`, `attempt = 0`, `canary = null`. If it exists with a
 different fake, stop with an error (pins never silently rewrite a mapping).
 
 ### 6.3 Records
@@ -333,7 +385,7 @@ Existing substitutions are never changed.
 ### 6.4 entity(c, key, record)
 
 Return the existing entity `(c, key)` if present. Otherwise run the category's
-generator. If it returns a fake, store the new entity and return it.
+generator. If it returns a fake, check it against the category's format (§3.2), store the new entity and return it.
 
 **Acceptable fake**: a candidate fake `f` for category `c` is acceptable iff
 `f != key`, `f` is not the fake of any entity of `c`, and `f ∉ all_keys[c]`.
@@ -376,14 +428,21 @@ template. The fake is dotted decimal.
 
 #### shape (format-preserving)
 
-Parameters: `keep_prefix`, `hex`, `fixed_digits`, `luhn`.
+Parameters: `keep_prefix`, `keep_prefixes`, `hex`, `fixed_digits`, `luhn`.
+
+`kp` is the larger of `keep_prefix` and the length of the longest string of
+`keep_prefixes` that `key` starts with, so a token family whose prefixes differ in
+length (`ghp_`, `github_pat_`) keeps each of them whole. `fixed_digits` is a
+string, or an object mapping the number of digits in `key` to a string with an
+optional `default`: a 15-digit card number is American Express and gets the
+`370000` test prefix, any other length `400000`. `fixed` below is that string.
 
 ```
 for attempt in 0 … 99:
     ks = keystream(c, key, attempt, len(key))
     out = key (bytes)
-    fixed = fixed_digits
-    for i in keep_prefix … len(key)-1:
+    fixed = fixed_digits (for key)
+    for i in kp … len(key)-1:
         b = key[i]; k = ks[i]
         if hex and b in 0-9a-fA-F: out[i] = "0123456789abcdef"[k mod 16]
         elif b in 0-9:
@@ -470,23 +529,72 @@ else error "canary pool exhausted for kind <kind>: run tadah mint"
 
 ### 6.6 render(c, ent, surface)
 
+The canonical fake is written in the form of the real surface `s` it replaces:
+the same separators, case and trailing digits.
+
 Let `g = ent.generator`, except that `pinned` is replaced by the type of the
 category's configured generator.
 
-* `g == person`: person forms, chosen by looking at the surface `s`
-  (`First`/`Last` = the canonical fake split at its first space; `Last` is empty
-  if there is no space): `,` in s → `"Last, First"`; else a space in s →
-  `"First Last"`; else `.` in s → `ascii_lower(First + "." + Last)`; else s has a
-  letter but no `A-Z` → `ascii_lower(First[0] + Last)`; else `First`. Then apply
-  the upper rule.
+* `g == person`: the person forms below.
 * `g == canary`: the fake unchanged.
 * `g == shape` and `normalize == digits`: copy the surface, replacing its digits
   left to right with the fake's digits (in order).
+* `normalize == digits` (any other generator, such as phone numbers): the groups
+  of the fake, which are separated by spaces or hyphens, joined by the separator
+  `s` uses between two of its digits (a space, `-` or `.`), or by nothing when it
+  uses none: `+61 412 345 678` keeps spaces, `0412345678` becomes
+  `+447700900308`, `555-123-4567` keeps hyphens. A fake without groups is unchanged.
 * otherwise: start from the fake. If `s` contains no space, the fake does, and
   `s` looks like an identifier (it has no `A-Z`, or no `a-z`, or an `A-Z` after its
-  first byte: `acme`, `ACME`, `AcmeWidgets`, but not `Brisbane`), replace every
-  space with `-`, and `ascii_lower` the result if `s` has no `A-Z`. Then apply the
-  upper rule if `normalize == lower`.
+  first byte: `acme`, `ACME`, `AcmeWidgets`, but not `Brisbane`), join the words of
+  the fake (split at spaces and hyphens) the way an identifier joins its own: with
+  `_` when `s` contains `_`; with nothing, each word capitalised and the first
+  kept lower case if `s` starts with a lower case letter (`acmeWidgets`), when `s`
+  is camel case (an `a-z` and an `A-Z` after its first byte, and no `-` or `_`);
+  otherwise with `-`. Then `ascii_lower` the result if `s` has no `A-Z`, and apply
+  the upper rule if `normalize == lower`.
+
+#### Person forms
+
+`First` and `Last` are the canonical fake split at its first space (`Last` is
+empty if there is no space). Let `D` be the trailing ASCII digits of `s` when the
+rest of `s` holds a letter (else empty), and `s'` the rest. The result is
+`form(s') + D`, then the upper rule on `s`.
+
+`mimic(part, word)` writes `word` the way the real name part `part` is written. A
+`part` of one letter, optionally followed by `.` (an initial), gives the first
+letter of `word` in the case of `part`, then the `.`. Any other `part` gives
+`word` in upper case if `part` has an upper case letter and no lower case one, in
+lower case if it has a lower case letter and no upper case one, and as it stands
+otherwise (Unicode case).
+
+`form(s')` is the first of these that applies:
+
+1. `s'` contains `,`: `mimic(left, Last) + sep + mimic(right, First)`, where
+   `left` and `right` are the trimmed text before and after the first comma and
+   `sep` is `", "` if the text after the comma starts with a space, else `","`.
+2. `s'` contains a space: `mimic(left, First) + " " + mimic(right, Last)`, split at
+   the first space.
+3. `s'` has `.`, `_` or `-` after its first byte; the first of them is the
+   separator, and a hyphen counts only when `s'` is not mixed case (`Mary-Jane`
+   is one name). Split at the separator: if there are two parts or more and the
+   first and last are not empty, `mimic(first part, First) + sep + mimic(last part,
+   Last)` (middle parts are dropped).
+4. `s'` is letters only and camel case, where a lower case letter is followed by
+   an upper case one, or one capital initial by a capital and a lower case letter:
+   split there (`JohnSmith`, `johnSmith`, `JSmith`), `mimic(left, First) +
+   mimic(right, Last)`.
+5. `s'` has a letter but no `A-Z`: `ascii_lower(First[0] + Last)`.
+6. otherwise `First`.
+
+| Real surface | Fake (for `Naruto Uzumaki`) |
+| --- | --- |
+| `John Smith`, `JOHN SMITH`, `J. Smith` | `Naruto Uzumaki`, `NARUTO UZUMAKI`, `N. Uzumaki` |
+| `Smith, John` | `Uzumaki, Naruto` |
+| `john.smith`, `John.Smith`, `j.smith` | `naruto.uzumaki`, `Naruto.Uzumaki`, `n.uzumaki` |
+| `john_smith`, `john-smith`, `JOHN_SMITH` | `naruto_uzumaki`, `naruto-uzumaki`, `NARUTO_UZUMAKI` |
+| `jsmith`, `jsmith2`, `john.smith01` | `nuzumaki`, `nuzumaki2`, `naruto.uzumaki01` |
+| `JohnSmith`, `johnSmith`, `JSmith` | `NarutoUzumaki`, `narutoUzumaki`, `NUzumaki` |
 
 ## 7. apply / restore
 

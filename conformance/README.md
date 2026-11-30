@@ -28,5 +28,7 @@ and cross-checked against this one, so they are not just a snapshot of the Go
 code. Treat any `-update` diff as a behaviour change to review.
 
 All fixture secrets are fake: AWS's documented example key, `pk_test_EXAMPLE…`,
-and canary values on `.invalid` hosts. `.gitattributes` keeps the fixtures'
+and canary values on `.invalid` hosts. The fixture canary values are in the format of
+the real thing (`AKIAFIXTURECANARY001`, a 40-character secret) because a substitute
+that is not in the format of what it replaces is rejected (SPEC §3.2). `.gitattributes` keeps the fixtures'
 line endings (some are CRLF on purpose) identical on every OS.
