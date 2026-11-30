@@ -1,0 +1,6 @@
+# ta-dah-features: 1
+# Feature-Recorder: api_key
+app.ini	L5	slopmop:apikey	0123456789abcdef0123456789abcdef	slopmop apikey key
+app.json	L0	slopmop:apikey	AKIAIOSFODNN7EXAMPLE	slopmop apikey key
+app.json	L16	slopmop:apikey	AKIAIOSFODNN7EXAMPLE	slopmop apikey key
+app.json	L16	slopmop:apikey	wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY	slopmop apikey key

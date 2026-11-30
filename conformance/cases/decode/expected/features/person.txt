@@ -1,0 +1,14 @@
+# ta-dah-features: 1
+# Feature-Recorder: person
+k8s/secret.yaml	188-BASE64-0	term	jsmith	jsmith:Sup3rS3cret!
+k8s/secret.yaml	287-BASE64-37	term	John Smith	database, owner John Smith
+ps/step01.ps1	500-BASE64-11	term	john.smith	Get-ADUser john.smith -Server dc01.co
+web/http.log	167-BASE64-0	term	jsmith	jsmith:Dock3rP@ss!
+web/http.log	225-BASE64-0	term	jsmith	jsmith:Npm-T0k3n-9
+web/links.md	160	term	jsmith	Query: ?user=jsmith&password=p%40ss
+web/token.txt	13-JWT-106	term	jsmith	rred_username":"jsmith","tid":"6f1d2c3
+web/token.txt	13-JWT-72	term	John Smith	ts.com","name":"John Smith","preferred_use
+web/token.txt	344-BASE64-44	term	John Smith	ts.com","name":"John Smith","preferred_use
+web/token.txt	344-BASE64-78	term	jsmith	rred_username":"jsmith","tid":"6f1d2c3
+win/events-be.txt	0-UTF16BE-0	term	John Smith	John Smith of Acme Widgets
+win/events.log	0-UTF16LE-22	term	jsmith	3-02 09:09 user jsmith logged on to PR

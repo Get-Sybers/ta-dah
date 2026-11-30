@@ -204,11 +204,19 @@ func (m *mapper) generate(cat, key string, rec *mapRecord, gen obj) *genResult {
 		}, "ipv4")
 
 	case "shape":
-		kp := int(getNum(gen, "keep_prefix", 0))
+		kp := keepPrefixFor(gen, key)
 		hexmode := truthy(gen["hex"])
-		fixedAll := getStr(gen, "fixed_digits", "")
+		fixedAll := fixedDigitsFor(gen, key)
 		luhn := truthy(gen["luhn"])
 		kb := []byte(key)
+		if re := getStr(gen, "keep_re", ""); re != "" {
+			if loc := core.cachedRe(re).FindIndex(kb); loc != nil && loc[0] == 0 {
+				kp = max(kp, loc[1])
+			}
+		}
+		if truthy(gen["auto_hex"]) && isLowerHexBody(kb[min(kp, len(kb)):]) {
+			hexmode = true
+		}
 		for attempt := 0; attempt < 100; attempt++ {
 			ks := keystream(m.key, cat, kb, attempt, len(kb))
 			out := append([]byte(nil), kb...)
@@ -251,6 +259,9 @@ func (m *mapper) generate(cat, key string, rec *mapRecord, gen obj) *genResult {
 			}
 		}
 		panic(errorf("shape generator could not find a unique fake for category %s", cat))
+
+	case "uuid":
+		return m.uuid(cat, key)
 
 	case "email":
 		var local, dom string
@@ -413,6 +424,49 @@ func (m *mapper) generate(cat, key string, rec *mapRecord, gen obj) *genResult {
 	}
 }
 
+// uuid is SPEC §6.5 uuid: a UUID or GUID with the same version and variant as
+// the real one, so that a validator that checks them still accepts it.
+func (m *mapper) uuid(cat, key string) *genResult {
+	kb := []byte(key)
+	if len(kb) != 36 || kb[8] != '-' || kb[13] != '-' || kb[18] != '-' || kb[23] != '-' {
+		panic(errorf("%s: %q is not a UUID", cat, key))
+	}
+	for attempt := 0; attempt < 100; attempt++ {
+		ks := keystream(m.key, cat, kb, attempt, len(kb))
+		out := append([]byte(nil), kb...)
+		for i, b := range kb {
+			if !isHexDigit(b) {
+				continue
+			}
+			d := "0123456789abcdef"[ks[i]%16]
+			switch i {
+			case 14: // version
+				d = lowerStr(string(b))[0]
+			case 19: // variant: keep its two high bits
+				d = "0123456789abcdef"[(hexVal(b)&0xC)|(ks[i]&3)]
+			}
+			out[i] = d
+		}
+		if f := string(out); m.acceptable(cat, key, f) {
+			return &genResult{f, "uuid", attempt, nil}
+		}
+	}
+	panic(errorf("uuid generator could not find a unique fake for category %s", cat))
+}
+
+func isLowerHexBody(b []byte) bool {
+	n := 0
+	for _, c := range b {
+		switch {
+		case isDigit(c) || ('a' <= c && c <= 'f'):
+			n++
+		case ('A' <= c && c <= 'Z') || ('g' <= c && c <= 'z'):
+			return false
+		}
+	}
+	return n >= 16
+}
+
 func parseCIDR(cidr string) (uint64, uint64) {
 	addr, pfx, ok := strings.Cut(cidr, "/")
 	prefix, err := strconv.Atoi(pfx)
@@ -441,6 +495,11 @@ func (m *mapper) entity(cat, key string, rec *mapRecord) *entity {
 	if res == nil {
 		return nil
 	}
+	origin := "generated fake"
+	if res.canary != nil {
+		origin = "canary value"
+	}
+	m.checkFormat(c, key, res.fake, origin)
 	e := &entity{cat, key, res.fake, res.gen, res.attempt, res.canary}
 	m.store(e)
 	return e
@@ -456,24 +515,7 @@ func (m *mapper) render(cat string, ent *entity, s string) string {
 	fake := ent.fake
 	switch {
 	case g == "person":
-		first, last := fake, ""
-		if sp := strings.IndexByte(fake, ' '); sp >= 0 {
-			first, last = fake[:sp], fake[sp+1:]
-		}
-		var out string
-		switch {
-		case strings.Contains(s, ","):
-			out = last + ", " + first
-		case strings.Contains(s, " "):
-			out = first + " " + last
-		case strings.Contains(s, "."):
-			out = lowerStr(first + "." + last)
-		case (hasUpper(s) || hasLower(s)) && !hasUpper(s):
-			out = lowerStr(first[:min(1, len(first))] + last)
-		default:
-			out = first
-		}
-		return upperRule(s, out)
+		return personForm(fake, s)
 	case g == "canary":
 		return fake
 	case g == "shape" && c.normalize == "digits":
@@ -492,12 +534,12 @@ func (m *mapper) render(cat string, ent *entity, s string) string {
 		}
 		return string(out)
 	}
+	if c.normalize == "digits" {
+		return reseparate(fake, s)
+	}
 	if !strings.Contains(s, " ") && strings.Contains(fake, " ") &&
 		(!hasUpper(s) || !hasLower(s) || (len(s) > 1 && hasUpper(s[1:]))) {
-		fake = strings.ReplaceAll(fake, " ", "-")
-		if !hasUpper(s) {
-			fake = lowerStr(fake)
-		}
+		fake = identifierForm(fake, s)
 	}
 	if c.normalize == "lower" {
 		return upperRule(s, fake)
@@ -595,6 +637,7 @@ func (m *mapper) run() {
 	for _, p := range m.pins {
 		ent := m.entities[[2]string{p.cat, p.key}]
 		if ent == nil {
+			m.checkFormat(m.cat(p.cat), p.key, p.fake, "pinned fake")
 			m.store(&entity{p.cat, p.key, p.fake, "pinned", 0, nil})
 		} else if ent.fake != p.fake {
 			panic(errorf("pin for %s '%s' conflicts with the existing mapping '%s'; edit vault.json to change it",

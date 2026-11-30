@@ -10,8 +10,8 @@
       "auth_token": "fixtureauth1",
       "manage_url": "https://canarytokens.invalid/nest/manage/fixtureauth1/fixturetoken0000aws1",
       "values": {
-        "aws_access_key_id": "AKIA-FIXTURE-CANARY-1",
-        "aws_secret_access_key": "fixture-canary-secret-not-real-1",
+        "aws_access_key_id": "AKIAFIXTURECANARY001",
+        "aws_secret_access_key": "fixtureCanarySecretNotReal00000000000001",
         "region": "us-east-2"
       }
     },
@@ -24,8 +24,8 @@
       "auth_token": "fixtureauth2",
       "manage_url": "https://canarytokens.invalid/nest/manage/fixtureauth2/fixturetoken0000aws2",
       "values": {
-        "aws_access_key_id": "AKIA-FIXTURE-CANARY-2",
-        "aws_secret_access_key": "fixture-canary-secret-not-real-2",
+        "aws_access_key_id": "AKIAFIXTURECANARY002",
+        "aws_secret_access_key": "fixtureCanarySecretNotReal00000000000002",
         "region": "us-east-2"
       }
     },

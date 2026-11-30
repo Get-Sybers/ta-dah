@@ -28,7 +28,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "anika.ramaswamy@tadah.example",
+   "fake": "kakashi.ise@tadah.example",
    "generator": "email",
    "key": "alice.ng@initech.com"
   },
@@ -36,7 +36,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "tariq.jaramillo@tadah.example",
+   "fake": "motoi.mitarashi@tadah.example",
    "generator": "email",
    "key": "bob@initech.com"
   },
@@ -68,7 +68,7 @@
  "substitutions": [
   {
    "category": "phone",
-   "fake": "+44 7700 900558",
+   "fake": "+44-7700-900558",
    "real": "(555) 867-5309"
   },
   {
@@ -88,12 +88,12 @@
   },
   {
    "category": "email",
-   "fake": "anika.ramaswamy@tadah.example",
+   "fake": "kakashi.ise@tadah.example",
    "real": "alice.ng@initech.com"
   },
   {
    "category": "email",
-   "fake": "tariq.jaramillo@tadah.example",
+   "fake": "motoi.mitarashi@tadah.example",
    "real": "bob@initech.com"
   },
   {

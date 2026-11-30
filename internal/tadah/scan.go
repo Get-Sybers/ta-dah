@@ -6,6 +6,7 @@ package tadah
 import (
 	"bytes"
 	"errors"
+	"fmt"
 	"io/fs"
 	"os"
 	"os/exec"
@@ -129,10 +130,19 @@ type candidate struct {
 	value    []byte
 }
 
-func scanFile(core *Core, data []byte, terms []flatTerm, wkeep map[string]bool) []candidate {
+// scanFile finds the candidates of one text; extra are candidates a decoder
+// took from the text (SPEC §4.8.3), resolved together with the rest.
+func scanFile(core *Core, data []byte, terms []flatTerm, wkeep map[string]bool, extra []candidate) []candidate {
 	lower := lowerBytes(data)
 	var cands []candidate
 	for order, det := range core.detectors {
+		if !holdsAny(lower, det.needs) {
+			continue
+		}
+		if det.fields != nil {
+			cands = append(cands, core.fieldDetect(det, order, data, lower, wkeep)...)
+			continue
+		}
 		c := core.categories[det.category]
 		if c == nil || !c.enabled {
 			continue
@@ -215,6 +225,7 @@ func scanFile(core *Core, data []byte, terms []flatTerm, wkeep map[string]bool) 
 			pos = q
 		}
 	}
+	cands = append(cands, extra...)
 	sort.SliceStable(cands, func(i, j int) bool {
 		a, b := &cands[i], &cands[j]
 		if a.priority != b.priority {
@@ -229,6 +240,113 @@ func scanFile(core *Core, data []byte, terms []flatTerm, wkeep map[string]bool) 
 		return a.order < b.order
 	})
 	return resolve(cands)
+}
+
+// holdsAny reports whether the lower-cased text holds one of the literals; no
+// literals means the detector always runs.
+func holdsAny(lower []byte, needs [][]byte) bool {
+	if len(needs) == 0 {
+		return true
+	}
+	for _, n := range needs {
+		if bytes.Contains(lower, n) {
+			return true
+		}
+	}
+	return false
+}
+
+// fieldDetect is SPEC §4.3.1: a field detector's matches, each a candidate for
+// every group that took part in it. The match is skipped whole after it.
+func (core *Core) fieldDetect(det *detector, order int, data, lower []byte, wkeep map[string]bool) []candidate {
+	hay := data
+	if det.ignoreCase {
+		hay = lower
+	}
+	var out []candidate
+	for pos := 0; pos <= len(hay); {
+		loc := det.re.FindSubmatchIndex(hay[pos:])
+		if loc == nil {
+			break
+		}
+		s, e := pos+loc[0], pos+loc[1]
+		if e == s {
+			pos = s + 1
+			continue
+		}
+		for _, f := range det.fields {
+			a, b := loc[2*f.group], loc[2*f.group+1]
+			if a < 0 || b <= a {
+				continue
+			}
+			vs, ve := pos+a, pos+b
+			c := core.categories[f.category]
+			if c == nil || !c.enabled {
+				continue
+			}
+			v := data[vs:ve]
+			if len(v) < c.minLen || !isSafeValue(v) || !boundaryOK(data, vs, ve, c.boundary) || !validate(c.validator, v) ||
+				wkeep[string(lowerBytes(v))] || core.keep(c, v) {
+				continue
+			}
+			out = append(out, candidate{c.priority, vs, ve - vs, order, c.name, det.id, v})
+		}
+		pos = e
+	}
+	return out
+}
+
+type span struct{ s, e int }
+
+func overlapsAny(spans []span, s, e int) bool {
+	for _, p := range spans {
+		if s < p.e && p.s < e {
+			return true
+		}
+	}
+	return false
+}
+
+// scanner scans a text and what its encoded regions decode to (SPEC §4.8).
+type scanner struct {
+	core    *Core
+	terms   []flatTerm
+	wkeep   map[string]bool
+	regions int
+}
+
+// text returns the features of data. prefix is the forensic path of data
+// within its file ("" for the file itself, "142-BASE64-" for the text of the
+// region at 142). A region that holds a feature is active: it owns its span, so
+// a plain candidate that overlaps it is dropped. So does a region of a decoder
+// that "owns" (one that takes typed fields, such as basic authentication), even
+// when what it holds is already a fake. A generic region that holds none is
+// left alone, and the plain candidates over it stand.
+func (sc *scanner) text(data []byte, prefix string, depth int, extra []candidate) []record {
+	plain := scanFile(sc.core, data, sc.terms, sc.wkeep, extra)
+	var out []record
+	var active []span
+	if depth < sc.core.decode.maxDepth {
+		for _, r := range sc.core.findRegions(data) {
+			base := len(sc.core.detectors) + len(sc.terms)
+			inner := sc.text(r.text, forensic(prefix, r.start, r.dec.codec), depth+1, sc.core.fieldCandidates(&r, sc.wkeep, base))
+			if len(inner) > 0 {
+				sc.regions++
+				out = append(out, inner...)
+			}
+			if len(inner) > 0 || r.dec.owns {
+				active = append(active, span{r.start, r.end})
+			}
+		}
+	}
+	for _, c := range plain {
+		if overlapsAny(active, c.start, c.start+c.length) {
+			continue
+		}
+		out = append(out, record{c.cat, nil, []byte(prefix + strconv.Itoa(c.start)), []byte(c.det), c.value,
+			contextOf(sc.core, data, c.start, c.start+c.length)})
+	}
+	return out
 }
 
 // resolve is SPEC §4.5: greedy acceptance of non-overlapping spans.
@@ -348,26 +466,31 @@ func runBulkExtractor(ws *Workspace, input string) string {
 	return out
 }
 
-func cmdScan(core *Core, ws *Workspace, input string, bulk bool, fromBE string) {
+func cmdScan(core *Core, ws *Workspace, input string, bulk bool, fromBE string, slop bool, fromSlop string) {
 	ws.require()
-	if input == "" && fromBE == "" {
-		panic(usagef("scan needs INPUT and/or --from-bulk-extractor DIR"))
+	if input == "" && fromBE == "" && fromSlop == "" {
+		panic(usagef("scan needs INPUT and/or --from-bulk-extractor DIR and/or --from-slopmop DIR"))
 	}
 	wkeep := workspaceKeep(ws)
 	terms := flatTerms(core, ws)
 	var recs []record
 	nfiles := 0
+	sc := &scanner{core: core, terms: terms, wkeep: wkeep}
 	if input != "" {
 		for _, f := range walk(core, input) {
-			data := readBytes(f.full)
-			if isBinary(core, data) {
+			text, enc, ok := fileText(core, readBytes(f.full))
+			if !ok {
 				ws.warn("skipping binary file %s", f.rel)
 				continue
 			}
 			nfiles++
-			for _, c := range scanFile(core, data, terms, wkeep) {
-				recs = append(recs, record{c.cat, f.rel, []byte(strconv.Itoa(c.start)), []byte(c.det), c.value,
-					contextOf(core, data, c.start, c.start+c.length)})
+			prefix := ""
+			if enc != nil {
+				prefix = "0-" + enc.name + "-"
+			}
+			for _, r := range sc.text(text, prefix, 0, nil) {
+				r.path = f.rel
+				recs = append(recs, r)
 			}
 		}
 	}
@@ -376,6 +499,15 @@ func cmdScan(core *Core, ws *Workspace, input string, bulk bool, fromBE string) 
 	}
 	if fromBE != "" {
 		recs = append(recs, importBulkExtractor(core, ws, fromBE, wkeep)...)
+	}
+	if slop {
+		if !isDir(input) {
+			panic(usagef("--slopmop needs INPUT to be a directory"))
+		}
+		fromSlop = runSlopmop(ws, input)
+	}
+	if fromSlop != "" {
+		recs = append(recs, importSlopmop(core, ws, fromSlop, wkeep)...)
 	}
 	fdir := ws.p("features")
 	if err := os.MkdirAll(fdir, 0o777); err != nil {
@@ -435,6 +567,9 @@ func cmdScan(core *Core, ws *Workspace, input string, bulk bool, fromBE string) 
 	s := strings.Join(summary, ", ")
 	if s == "" {
 		s = "nothing found"
+	}
+	if sc.regions > 0 {
+		s += fmt.Sprintf(" (%d encoded region(s) opened)", sc.regions)
 	}
 	ws.warn("scanned %d file(s): %s", nfiles, s)
 }

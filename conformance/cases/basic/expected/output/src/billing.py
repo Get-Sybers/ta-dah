@@ -7,11 +7,11 @@ BILLING_API = "https://api.tadah.example/v2/invoices"
 FALLBACK_IP = "198.19.110.246"
 VERSION = "1.2.3.4"
 AWS_ROLE = "arn:aws:iam::111122227373:role/ta-dah-holdings-billing"
-JWT = "eyJrcQzaFoLSZoF5HtE4.pxZcnAQfMqUpd35moUaiyZ.k1fjokF2lTEwNTbsKRFvlZMqUI"
+JWT = "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJrbmlpIn0.l8lmqdS6pPEvHIcuMZOcrWAmWC"
 
 
 def charge(user, amount):
     # user.id and self.app style attributes must survive untouched
     logger.info("charging %s via %s", user.id, BILLING_API)
     headers = {"Authorization": "Bearer qhgjzkvnquhbbkneobwkyuvqzc4220514043"}
-    return {"host": "ruby-89.corp.tadah.example", "amount": amount, "headers": headers}
+    return {"host": "fire-web28.corp.tadah.example", "amount": amount, "headers": headers}

@@ -7,7 +7,7 @@
     "id": "fixturetoken0000aws1"
    },
    "category": "aws_access_key_id",
-   "fake": "AKIA-FIXTURE-CANARY-1",
+   "fake": "AKIAFIXTURECANARY001",
    "generator": "canary",
    "key": "AKIAIOSFODNN7EXAMPLE"
   },
@@ -26,7 +26,7 @@
     "id": "fixturetoken0000aws1"
    },
    "category": "aws_secret_access_key",
-   "fake": "fixture-canary-secret-not-real-1",
+   "fake": "fixtureCanarySecretNotReal00000000000001",
    "generator": "canary",
    "key": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
   },
@@ -42,7 +42,7 @@
    "attempt": 0,
    "canary": null,
    "category": "credit_card",
-   "fake": "400000906250820",
+   "fake": "370000906250826",
    "generator": "shape",
    "key": "378282246310005"
   },
@@ -82,7 +82,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "tadah-mira-13.s3.amazonaws.com",
+   "fake": "tadah-iwa-103.s3.amazonaws.com",
    "generator": "domain",
    "key": "acme-files.s3.amazonaws.com"
   },
@@ -98,7 +98,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "limelight-presto.example",
+   "fake": "kumogakure-tracker.example",
    "generator": "domain",
    "key": "acmewidgets.com.au"
   },
@@ -114,7 +114,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "orion-96.tadah.example",
+   "fake": "kusa-sql26.tadah.example",
    "generator": "domain",
    "key": "billing.acmewidgets.com"
   },
@@ -138,7 +138,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "saiph-76.corp.tadah.example",
+   "fake": "akatsuki-fs5.corp.tadah.example",
    "generator": "domain",
    "key": "prdsql01.corp.acmewidgets.com"
   },
@@ -146,7 +146,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "ruby-89.corp.tadah.example",
+   "fake": "fire-web28.corp.tadah.example",
    "generator": "domain",
    "key": "prdweb02.corp.acmewidgets.com"
   },
@@ -154,7 +154,7 @@
    "attempt": 0,
    "canary": null,
    "category": "domain",
-   "fake": "puzzle-enigma.example",
+   "fake": "loyalty-youth.example",
    "generator": "domain",
    "key": "roadrunner-supplies.co.uk"
   },
@@ -178,7 +178,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "orla.olsen@tadah.example",
+   "fake": "kakashi.nii@tadah.example",
    "generator": "email",
    "key": "john.smith@acmewidgets.com"
   },
@@ -186,7 +186,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "eamon.grimaldi@limelight-presto.example",
+   "fake": "kisame.inuzuka@kumogakure-tracker.example",
    "generator": "email",
    "key": "jose.alvarez@acmewidgets.com.au"
   },
@@ -194,7 +194,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "uma.ortega@phantom-mail.example",
+   "fake": "ino.lee@chakranature-mail.example",
    "generator": "email",
    "key": "jsmith1987@gmail.com"
   },
@@ -202,7 +202,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "oolsen@tadah.example",
+   "fake": "knii@tadah.example",
    "generator": "email",
    "key": "jsmith@acmewidgets.com"
   },
@@ -210,7 +210,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "rlarkspur@tadah.example",
+   "fake": "okaguya@tadah.example",
    "generator": "email",
    "key": "moneil@acmewidgets.com"
   },
@@ -218,7 +218,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "mei.olsen@tadah.example",
+   "fake": "omoi.sarutobi@tadah.example",
    "generator": "email",
    "key": "payroll@acmewidgets.com"
   },
@@ -234,7 +234,7 @@
    "attempt": 0,
    "canary": null,
    "category": "email",
-   "fake": "sanne.inglewood@puzzle-enigma.example",
+   "fake": "asuma.hyuga@loyalty-youth.example",
    "generator": "email",
    "key": "wile@roadrunner-supplies.co.uk"
   },
@@ -250,7 +250,7 @@
    "attempt": 0,
    "canary": null,
    "category": "hostname",
-   "fake": "orion-96",
+   "fake": "kusa-sql26",
    "generator": "template",
    "key": "billing"
   },
@@ -258,7 +258,7 @@
    "attempt": 0,
    "canary": null,
    "category": "hostname",
-   "fake": "saiph-76",
+   "fake": "akatsuki-fs5",
    "generator": "template",
    "key": "prdsql01"
   },
@@ -266,7 +266,7 @@
    "attempt": 0,
    "canary": null,
    "category": "hostname",
-   "fake": "ruby-89",
+   "fake": "fire-web28",
    "generator": "template",
    "key": "prdweb02"
   },
@@ -305,16 +305,16 @@
   {
    "attempt": 0,
    "canary": null,
-   "category": "jwt",
-   "fake": "eyJrcQzaFoLSZoF5HtE4.pxZcnAQfMqUpd35moUaiyZ.k1fjokF2lTEwNTbsKRFvlZMqUI",
+   "category": "jwt_signature",
+   "fake": "l8lmqdS6pPEvHIcuMZOcrWAmWC",
    "generator": "shape",
-   "key": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqc21pdGgifQ.c2lnbmF0dXJlLWdvZXMtaGVyZQ"
+   "key": "c2lnbmF0dXJlLWdvZXMtaGVyZQ"
   },
   {
    "attempt": 0,
    "canary": null,
    "category": "location",
-   "fake": "Rosettedale",
+   "fake": "South Iwagakure",
    "generator": "template",
    "key": "brisbane"
   },
@@ -322,7 +322,7 @@
    "attempt": 0,
    "canary": null,
    "category": "location",
-   "fake": "Rosetteport",
+   "fake": "Old Iwagakure Crossing",
    "generator": "template",
    "key": "springfield"
   },
@@ -346,7 +346,7 @@
    "attempt": 0,
    "canary": null,
    "category": "mail_domain",
-   "fake": "phantom-mail.example",
+   "fake": "chakranature-mail.example",
    "generator": "template",
    "key": "gmail.com"
   },
@@ -362,7 +362,7 @@
    "attempt": 0,
    "canary": null,
    "category": "org",
-   "fake": "Sandoval Consulting",
+   "fake": "Yamanaka Consulting",
    "generator": "template",
    "key": "globex"
   },
@@ -386,7 +386,7 @@
    "attempt": 0,
    "canary": null,
    "category": "person",
-   "fake": "Orla Olsen",
+   "fake": "Kakashi Nii",
    "generator": "person",
    "key": "john smith"
   },
@@ -394,7 +394,7 @@
    "attempt": 0,
    "canary": null,
    "category": "person",
-   "fake": "Mabel Jaramillo",
+   "fake": "Mifune Kaguya",
    "generator": "person",
    "key": "josé Álvarez"
   },
@@ -402,7 +402,7 @@
    "attempt": 0,
    "canary": null,
    "category": "person",
-   "fake": "Rohan Larkspur",
+   "fake": "Onoki Kaguya",
    "generator": "person",
    "key": "mary o'neil"
   },
@@ -442,7 +442,7 @@
    "attempt": 0,
    "canary": null,
    "category": "project",
-   "fake": "Labyrinth-Wisp",
+   "fake": "Bansho-Tensei",
    "generator": "template",
    "key": "project falcon"
   },
@@ -466,7 +466,7 @@
    "attempt": 0,
    "canary": null,
    "category": "tenant_label",
-   "fake": "tadah-mira-13",
+   "fake": "tadah-iwa-103",
    "generator": "template",
    "key": "acme-files"
   },
@@ -474,7 +474,7 @@
    "attempt": 0,
    "canary": null,
    "category": "username",
-   "fake": "Sami Balogun",
+   "fake": "Shikaku Kato",
    "generator": "person",
    "key": "svc_billing"
   }
@@ -522,7 +522,7 @@
   },
   {
    "category": "credit_card",
-   "fake": "400000906250820",
+   "fake": "370000906250826",
    "real": "378282246310005"
   },
   {
@@ -552,7 +552,7 @@
   },
   {
    "category": "aws_access_key_id",
-   "fake": "AKIA-FIXTURE-CANARY-1",
+   "fake": "AKIAFIXTURECANARY001",
    "real": "AKIAIOSFODNN7EXAMPLE"
   },
   {
@@ -562,12 +562,12 @@
   },
   {
    "category": "org",
-   "fake": "Ta-dah-Holdings",
+   "fake": "TaDahHoldings",
    "real": "AcmeWidgets"
   },
   {
    "category": "location",
-   "fake": "Rosettedale",
+   "fake": "South Iwagakure",
    "real": "Brisbane"
   },
   {
@@ -577,47 +577,47 @@
   },
   {
    "category": "project",
-   "fake": "Labyrinth-Wisp",
+   "fake": "Bansho-Tensei",
    "real": "Falcon"
   },
   {
    "category": "org",
-   "fake": "Sandoval Consulting",
+   "fake": "Yamanaka Consulting",
    "real": "Globex"
   },
   {
    "category": "email",
-   "fake": "ORLA.OLSEN@TADAH.EXAMPLE",
+   "fake": "KAKASHI.NII@TADAH.EXAMPLE",
    "real": "JOHN.SMITH@ACMEWIDGETS.COM"
   },
   {
    "category": "person",
-   "fake": "Orla",
+   "fake": "Kakashi",
    "real": "John"
   },
   {
    "category": "person",
-   "fake": "Orla Olsen",
+   "fake": "Kakashi Nii",
    "real": "John Smith"
   },
   {
    "category": "person",
-   "fake": "Mabel Jaramillo",
+   "fake": "Mifune Kaguya",
    "real": "José Álvarez"
   },
   {
    "category": "email",
-   "fake": "RLARKSPUR@TADAH.EXAMPLE",
+   "fake": "OKAGUYA@TADAH.EXAMPLE",
    "real": "MONEIL@ACMEWIDGETS.COM"
   },
   {
    "category": "person",
-   "fake": "Rohan Larkspur",
+   "fake": "Onoki Kaguya",
    "real": "Mary O'Neil"
   },
   {
    "category": "hostname",
-   "fake": "SAIPH-76",
+   "fake": "AKATSUKI-FS5",
    "real": "PRDSQL01"
   },
   {
@@ -627,17 +627,17 @@
   },
   {
    "category": "project",
-   "fake": "Labyrinth-Wisp",
+   "fake": "Bansho-Tensei",
    "real": "Project Falcon"
   },
   {
    "category": "person",
-   "fake": "Olsen, Orla",
+   "fake": "Nii, Kakashi",
    "real": "Smith, John"
   },
   {
    "category": "location",
-   "fake": "Rosetteport",
+   "fake": "Old Iwagakure Crossing",
    "real": "Springfield"
   },
   {
@@ -662,7 +662,7 @@
   },
   {
    "category": "domain",
-   "fake": "tadah-mira-13.s3.amazonaws.com",
+   "fake": "tadah-iwa-103.s3.amazonaws.com",
    "real": "acme-files.s3.amazonaws.com"
   },
   {
@@ -682,13 +682,13 @@
   },
   {
    "category": "domain",
-   "fake": "orion-96.tadah.example",
+   "fake": "kusa-sql26.tadah.example",
    "real": "billing.acmewidgets.com"
   },
   {
-   "category": "jwt",
-   "fake": "eyJrcQzaFoLSZoF5HtE4.pxZcnAQfMqUpd35moUaiyZ.k1fjokF2lTEwNTbsKRFvlZMqUI",
-   "real": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqc21pdGgifQ.c2lnbmF0dXJlLWdvZXMtaGVyZQ"
+   "category": "jwt_signature",
+   "fake": "l8lmqdS6pPEvHIcuMZOcrWAmWC",
+   "real": "c2lnbmF0dXJlLWdvZXMtaGVyZQ"
   },
   {
    "category": "github_token",
@@ -702,27 +702,27 @@
   },
   {
    "category": "email",
-   "fake": "orla.olsen@tadah.example",
+   "fake": "kakashi.nii@tadah.example",
    "real": "john.smith@acmewidgets.com"
   },
   {
    "category": "email",
-   "fake": "eamon.grimaldi@limelight-presto.example",
+   "fake": "kisame.inuzuka@kumogakure-tracker.example",
    "real": "jose.alvarez@acmewidgets.com.au"
   },
   {
    "category": "person",
-   "fake": "oolsen",
+   "fake": "knii",
    "real": "jsmith"
   },
   {
    "category": "email",
-   "fake": "uma.ortega@phantom-mail.example",
+   "fake": "ino.lee@chakranature-mail.example",
    "real": "jsmith1987@gmail.com"
   },
   {
    "category": "email",
-   "fake": "oolsen@tadah.example",
+   "fake": "knii@tadah.example",
    "real": "jsmith@acmewidgets.com"
   },
   {
@@ -732,7 +732,7 @@
   },
   {
    "category": "person",
-   "fake": "rlarkspur",
+   "fake": "okaguya",
    "real": "moneil"
   },
   {
@@ -742,7 +742,7 @@
   },
   {
    "category": "email",
-   "fake": "mei.olsen@tadah.example",
+   "fake": "omoi.sarutobi@tadah.example",
    "real": "payroll@acmewidgets.com"
   },
   {
@@ -752,12 +752,12 @@
   },
   {
    "category": "domain",
-   "fake": "saiph-76.corp.tadah.example",
+   "fake": "akatsuki-fs5.corp.tadah.example",
    "real": "prdsql01.corp.acmewidgets.com"
   },
   {
    "category": "domain",
-   "fake": "ruby-89.corp.tadah.example",
+   "fake": "fire-web28.corp.tadah.example",
    "real": "prdweb02.corp.acmewidgets.com"
   },
   {
@@ -772,7 +772,7 @@
   },
   {
    "category": "username",
-   "fake": "sbalogun",
+   "fake": "shikaku_kato",
    "real": "svc_billing"
   },
   {
@@ -782,7 +782,7 @@
   },
   {
    "category": "aws_secret_access_key",
-   "fake": "fixture-canary-secret-not-real-1",
+   "fake": "fixtureCanarySecretNotReal00000000000001",
    "real": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
   },
   {
@@ -792,7 +792,7 @@
   },
   {
    "category": "email",
-   "fake": "sanne.inglewood@puzzle-enigma.example",
+   "fake": "asuma.hyuga@loyalty-youth.example",
    "real": "wile@roadrunner-supplies.co.uk"
   },
   {

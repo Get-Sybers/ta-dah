@@ -1,0 +1,3 @@
+# ta-dah-features: 1
+# Feature-Recorder: aws_access_key_id
+app.json	284	aws_access_key_id	AKIAIOSFODNN7EXAMPLE	"accessKeyId": "AKIAIOSFODNN7EXAMPLE",

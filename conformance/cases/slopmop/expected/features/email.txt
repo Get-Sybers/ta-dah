@@ -1,0 +1,5 @@
+# ta-dah-features: 1
+# Feature-Recorder: email
+app.json	L0	slopmop:email	mailer@acmewidgets.com	slopmop email 
+app.json	L16	slopmop:email	mailer@acmewidgets.com	slopmop email 
+app.json	142	email	mailer@acmewidgets.com	    "login": "mailer@acmewidgets.com",

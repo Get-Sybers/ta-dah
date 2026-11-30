@@ -1,0 +1,13 @@
+app.ini	api_key
+app.ini	domain
+app.ini	password
+app.ini	username
+app.json	api_key
+app.json	domain
+app.json	email
+app.json	guid
+app.json	password
+app.json	username
+deploy.xml	ipv4
+deploy.xml	password
+hosts.csv	ipv4

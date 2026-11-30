@@ -1,0 +1,7 @@
+# ta-dah-features: 1
+# Feature-Recorder: hostname
+nested/layers.txt	8-BASE64-8-BASE64-37	term	DC01	idgets.com from DC01
+ps/step01.ps1	500-BASE64-69	term	prdsql01	om | Out-File \134\134prdsql01\134share\134users.txt
+sh/step02.sh	371-BASE64-38	term	DC01	dgets.com about DC01
+win/events.log	0-UTF16LE-42	term	PRDSQL01	th logged on to PRDSQL01 from 10.20.30.4
+win/events.log	0-UTF16LE-86	term	DC01	025-03-02 09:10 DC01 reported 3 fail

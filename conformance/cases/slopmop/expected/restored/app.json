@@ -1,0 +1,16 @@
+{
+  "db": {
+    "host": "prdsql01.corp.acmewidgets.com",
+    "user": "svc_app",
+    "password": "Zx9!qT7#mP2w"
+  },
+  "smtp": {
+    "login": "mailer@acmewidgets.com",
+    "secret": "Mq3$Lp8@Wv5z"
+  },
+  "tenant": "6f1d2c3b-4a5e-4f60-8b7c-9d0e1f2a3b4c",
+  "aws": {
+    "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+    "secretAccessKey": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  }
+}

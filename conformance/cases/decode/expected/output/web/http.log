@@ -1,0 +1,6 @@
+GET /api/v2/invoices HTTP/1.1
+Authorization: Basic c2hpa2FrdV91bWlubzpObmFlcm4jOTk2Nmpr
+Host: portal.tadah.example
+
+{"auths": {"iwa-srv93.tadah.example": {"auth": "a25paTpCeXlwNmRaQHNsIQ=="}}}
+//registry.npmjs.org/:_auth=a25paTpaZnItSTV0MGgtOQ==

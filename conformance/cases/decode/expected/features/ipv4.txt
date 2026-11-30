@@ -1,0 +1,5 @@
+# ta-dah-features: 1
+# Feature-Recorder: ipv4
+sh/step02.sh	15-BASE64-75	ipv4	10.20.30.40	i && scp backup@10.20.30.40:/data .
+win/events-be.txt	0-UTF16BE-42	ipv4	10.20.30.41	 signed in from 10.20.30.41\015
+win/events.log	0-UTF16LE-56	ipv4	10.20.30.40	o PRDSQL01 from 10.20.30.40\015

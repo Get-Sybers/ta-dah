@@ -1,0 +1,17 @@
+kind,value,decoded,account,form,service,seen,severity,count,files
+password,Hj6@kL9#nM3q,,sa,secret,10.20.30.40,collected,high,1,deploy.xml:1
+password,Mq3$Lp8@Wv5z,,mailer@acmewidgets.com,secret,,collected,high,1,app.json:16
+password,Rt4,,reportuser,password,,collected,high,1,app.ini:4
+password,Zx9!qT7#mP2w,,svc_app,password,,collected,high,1,app.json:16
+username,reportuser,,,,,collected,medium,1,app.ini:3
+username,sa,,,,,collected,medium,1,deploy.xml:1
+username,svc_app,,,,,collected,medium,1,app.json:16
+email,mailer@acmewidgets.com,,,,,collected,medium,1,"app.json, app.json:16"
+tenant,6f1d2c3b-4a5e-4f60-8b7c-9d0e1f2a3b4c,,,,Microsoft 365,collected,medium,1,app.json:16
+apikey,0123456789abcdef0123456789abcdef,,reportuser,key,,collected,high,1,app.ini:5
+apikey,AKIAIOSFODNN7EXAMPLE,,,key,AWS,collected,high,2,"app.json:16, app.json"
+apikey,wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY,,,key,,collected,high,1,app.json:16
+device,db01.acmewidgets.com,,,,,collected,low,1,app.ini:2
+device,prdsql01.corp.acmewidgets.com,,,,,collected,low,1,app.json:16
+ip,10.20.30.40,,,,,collected,low,2,"deploy.xml, hosts.csv:2"
+ip,10.20.30.41,,,,,collected,low,1,hosts.csv:3

@@ -20,6 +20,7 @@ type subEntry struct {
 // first byte so that the first matching entry of a bucket is the first
 // matching entry of the whole table.
 type substituter struct {
+	core    *Core
 	buckets [256][]*subEntry
 	n       int
 }
@@ -46,7 +47,7 @@ func newSubstituter(core *Core, ws *Workspace, reverse bool) *substituter {
 		}
 		return bytes.Compare(entries[i].from, entries[j].from) < 0
 	})
-	st := &substituter{n: len(entries)}
+	st := &substituter{core: core, n: len(entries)}
 	for _, e := range entries {
 		st.buckets[e.from[0]] = append(st.buckets[e.from[0]], e)
 	}
@@ -54,17 +55,40 @@ func newSubstituter(core *Core, ws *Workspace, reverse bool) *substituter {
 }
 
 // apply scans left to right, taking at each index the first table entry that
-// equals D[i:i+len] and satisfies boundary_ok.
-func (st *substituter) apply(d []byte) []byte {
+// equals D[i:i+len] and satisfies boundary_ok. It is the plain pass, used for
+// paths.
+func (st *substituter) apply(d []byte) []byte { return st.plain(d, nil) }
+
+// placed is an encoded region that has changed, and the text that replaces its
+// encoded text.
+type placed struct {
+	s, e int
+	enc  []byte
+}
+
+// plain is apply that leaves the placed regions to their replacements: a match
+// may not reach into one, though boundary_ok still looks at the bytes around it.
+func (st *substituter) plain(d []byte, regions []placed) []byte {
 	if st.n == 0 {
 		return append([]byte(nil), d...)
 	}
 	out := make([]byte, 0, len(d)+len(d)/4)
+	pi := 0
 	for i := 0; i < len(d); {
+		limit := len(d)
+		if pi < len(regions) {
+			if i == regions[pi].s {
+				out = append(out, regions[pi].enc...)
+				i = regions[pi].e
+				pi++
+				continue
+			}
+			limit = regions[pi].s
+		}
 		matched := false
 		for _, e := range st.buckets[d[i]] {
 			end := i + len(e.from)
-			if end <= len(d) && bytes.Equal(d[i:end], e.from) && boundaryOK(d, i, end, e.b) {
+			if end <= limit && bytes.Equal(d[i:end], e.from) && boundaryOK(d, i, end, e.b) {
 				out = append(out, e.to...)
 				i = end
 				matched = true
@@ -77,6 +101,29 @@ func (st *substituter) apply(d []byte) []byte {
 		}
 	}
 	return out
+}
+
+// transform is SPEC §7: the plain pass over d, and over each encoded region of d
+// the same pass on what it decodes to, put back in the form the region had. A
+// region whose text the table leaves alone is not rewritten: its bytes stand,
+// and the plain pass reaches over them like any other text.
+func (st *substituter) transform(d []byte, depth int) []byte {
+	if st.n == 0 {
+		return append([]byte(nil), d...)
+	}
+	var regions []placed
+	if depth < st.core.decode.maxDepth {
+		for _, r := range st.core.findRegions(d) {
+			inner := st.transform(r.text, depth+1)
+			if bytes.Equal(inner, r.text) {
+				continue
+			}
+			if enc, ok := r.encode(inner); ok {
+				regions = append(regions, placed{r.start, r.end, enc})
+			}
+		}
+	}
+	return st.plain(d, regions)
 }
 
 // realpath resolves symlinks of the longest existing prefix of p.
@@ -129,8 +176,8 @@ func transformTree(core *Core, ws *Workspace, input, output string, reverse bool
 	written := map[string][]byte{}
 	n, skipped := 0, 0
 	for _, f := range walk(core, input) {
-		data := readBytes(f.full)
-		if isBinary(core, data) {
+		text, enc, ok := fileText(core, readBytes(f.full))
+		if !ok {
 			ws.warn("skipping binary file %s (not copied)", f.rel)
 			skipped++
 			continue
@@ -151,7 +198,11 @@ func transformTree(core *Core, ws *Workspace, input, output string, reverse bool
 		if err := os.MkdirAll(filepath.Dir(abs), 0o777); err != nil {
 			panic(errorf("%v", err))
 		}
-		if err := os.WriteFile(dest, sub.apply(data), 0o666); err != nil {
+		out := sub.transform(text, 0)
+		if enc != nil {
+			out = enc.encode(out)
+		}
+		if err := os.WriteFile(dest, out, 0o666); err != nil {
 			panic(errorf("%v", err))
 		}
 		n++
@@ -177,13 +228,21 @@ func cmdVerify(core *Core, ws *Workspace, path string, show bool) int {
 	}
 	found := map[[3]string]bool{}
 	for _, f := range walk(core, path) {
-		data := readBytes(f.full)
-		if isBinary(core, data) {
+		text, _, ok := fileText(core, readBytes(f.full))
+		if !ok {
 			continue
 		}
-		low, lrel := lowerBytes(data), lowerBytes(f.rel)
+		var lows [][]byte
+		for _, t := range core.texts(text, 0) {
+			lows = append(lows, lowerBytes(t))
+		}
+		lrel := lowerBytes(f.rel)
 		for _, r := range reals {
-			if bytes.Contains(low, r.low) || bytes.Contains(lrel, r.low) {
+			hit := bytes.Contains(lrel, r.low)
+			for _, low := range lows {
+				hit = hit || bytes.Contains(low, r.low)
+			}
+			if hit {
 				raw := ""
 				if show {
 					raw = r.raw

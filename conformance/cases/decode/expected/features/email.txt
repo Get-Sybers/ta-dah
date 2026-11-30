@@ -1,0 +1,9 @@
+# ta-dah-features: 1
+# Feature-Recorder: email
+k8s/secret.yaml	114-BASE64-0	email	john.smith@acmewidgets.com	john.smith@acmewidgets.com
+keys/sa.json	45	email	billing@acmewidgets.iam.gserviceaccount.com	client_email": "billing@acmewidgets.iam.gserviceaccount.com", "private_key"
+nested/layers.txt	8-BASE64-8-BASE64-5	email	john.smith@acmewidgets.com	mail john.smith@acmewidgets.com from DC01
+sh/step02.sh	371-BASE64-5	email	john.smith@acmewidgets.com	mail john.smith@acmewidgets.com about DC01
+web/links.md	49-PERCENT-0	email	john.smith@acmewidgets.com	john.smith@acmewidgets.com
+web/token.txt	13-JWT-36	email	john.smith@acmewidgets.com	{"sub":"john.smith@acmewidgets.com","name":"John S
+web/token.txt	344-BASE64-8	email	john.smith@acmewidgets.com	{"sub":"john.smith@acmewidgets.com","name":"John S

@@ -1,0 +1,6 @@
+GET /api/v2/invoices HTTP/1.1
+Authorization: Basic c3ZjX2JhY2t1cDpCYWNrdXAjMjAyNHB3
+Host: portal.acmewidgets.com
+
+{"auths": {"registry.acmewidgets.com": {"auth": "anNtaXRoOkRvY2szclBAc3Mh"}}}
+//registry.npmjs.org/:_auth=anNtaXRoOk5wbS1UMGszbi05

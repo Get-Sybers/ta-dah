@@ -13,3 +13,4 @@ logs/access.log	14	term	jsmith	10.20.30.40 - jsmith [30/Nov/2026:10
 notes/jsmith_review.txt	23	term	jsmith	ance review for jsmith (John Smith)
 notes/jsmith_review.txt	31	term	John Smith	iew for jsmith (John Smith)
 notes/jsmith_review.txt	69	term	Mary O'Neil	Reviewer: Mary O'Neil
+src/billing.py	237-JWT-24	term	jsmith	{"sub":"jsmith"}

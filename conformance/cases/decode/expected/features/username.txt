@@ -1,0 +1,6 @@
+# ta-dah-features: 1
+# Feature-Recorder: username
+k8s/secret.yaml	163-BASE64-0	term	svc_backup	svc_backup
+ps/step01.ps1	66-BASE64-50	net_use_user	jsmith	m\134c$ /user:ACME\134jsmith 'Sup3rS3cret!' 
+web/http.log	52-BASE64-0	term	svc_backup	svc_backup:Backup#2024pw
+win/events.log	0-UTF16LE-115	term	svc_backup	 3 failures for svc_backup\015
