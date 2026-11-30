@@ -432,8 +432,11 @@ else:
     n = min(n, len(labels)); root = last n labels; subs = the rest; label_cat = label_category
     if subs is empty:                       # this entity *is* a registrable root
         probe root_templates exactly like `template` → return entity(generator="domain")
-    fake_root = entity(c, root).fake        # recursion: the root's own entity
+    r = entity(c, root)                     # recursion: the root's own entity
+    if r is KEEP: return KEEP               # e.g. chrome.storage.local under a kept root
+    fake_root = r.fake
 fake_subs = [l if l in generic_labels else entity(label_cat, l).fake for l in subs]
+                                            # (a KEEP label entity keeps the label as is)
 f = join(fake_subs + [fake_root], ".")
 if f == key: return KEEP                    # e.g. s3.amazonaws.com: nothing private in it
 acceptable(f) ? return entity(fake=f, generator="domain", attempt=0) : error "domain collision"

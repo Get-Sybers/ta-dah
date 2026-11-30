@@ -1,0 +1,46 @@
+name: conformance
+
+# Every executor must produce byte-identical results for the shared core.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint-core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lint ruleset (portable regex dialect)
+        run: python3 core/tools/lint_ruleset.py
+
+  executor:
+    needs: lint-core
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # go, powershell and bash join the matrix as each executor lands
+        executor: [python]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        if: matrix.executor == 'go'
+        with:
+          go-version: '1.24'
+      - name: Install gawk (the Bash executor refuses mawk)
+        if: matrix.executor == 'bash'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq gawk jq
+      - name: Build
+        if: matrix.executor == 'go'
+        run: cd executors/go && go vet ./... && go build -o tadah ./cmd/tadah
+      - name: Conformance
+        run: |
+          case "${{ matrix.executor }}" in
+            python)     conformance/run.sh python3 executors/python/tadah.py ;;
+            go)         conformance/run.sh executors/go/tadah ;;
+            powershell) conformance/run.sh pwsh -NoProfile -File executors/powershell/tadah.ps1 ;;
+            bash)       conformance/run.sh bash executors/bash/tadah.sh ;;
+          esac
