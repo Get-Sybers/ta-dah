@@ -1,0 +1,35 @@
+# ta-dah-features: 1
+# Feature-Recorder: project
+corpus.txt	882	term	Project Falcon	.q99.example -- Project Falcon (
+corpus.txt	3412	term	Falcon	53\011Falcon_gho_ylnzPUJ54Ii
+corpus.txt	4787	term	Falcon	"09, 716.34.1.5_Falcon
+corpus.txt	5928	term	Project Falcon	Project Falcon PRDSQL01:5054-1
+corpus.txt	6854	term	Project Falcon	6:67:52:7e:f4 | Project Falcon"ACMEWIDGETS.0WR
+corpus.txt	8968	term	Falcon	+3lPc3p0m7Ncqw; Falcon'PRDSQL01 (
+corpus.txt	10570	term	Project Falcon	vo0.internal -- Project Falcon..
+corpus.txt	10707	term	Project Falcon	-21\302\2400486010337 Project Falcon'\015
+corpus.txt	14156	term	Falcon	4152..Falcon\302\240(08) 5918 2010
+corpus.txt	15165	term	Project Falcon	d"\011=\011"changeme"'Project Falcon \303\251 0542@
+corpus.txt	18127	term	Project Falcon	s/w#top; fpxgea"Project Falcon/243.7.253.77'
+corpus.txt	18759	term	Project Falcon	o1.rex.76fs.au..Project Falcon)\015
+corpus.txt	19004	term	Falcon	223.158.226.60 (Falcon
+corpus.txt	19400	term	Project Falcon	D6:1A:27:32:50 (Project Falcon zkwjbviul/arn:a
+corpus.txt	20735	term	Falcon	tsd/xges?q=jii..Falcon@\015
+corpus.txt	22827	term	Falcon	, John:889-2651-Falcon_
+corpus.txt	23944	term	Falcon	0095 5777 5443..Falcon-(03) 9204 4191\302
+corpus.txt	25872	term	Project Falcon	Project Falcon"api_key: '****'
+corpus.txt	26797	term	Project Falcon	nMWnvHQgA0X8 -- Project Falcon; 4900 8910 2931
+corpus.txt	27525	term	Falcon	4..919.356.1780=Falcon
+corpus.txt	29724	term	Falcon	b5vsaki3.wr.au (Falcon --
+corpus.txt	30313	term	Project Falcon	wzeo9lb5.local\302\240Project Falcon 5295/
+corpus.txt	31700	term	Project Falcon	Project Falcon/\015
+corpus.txt	32459	term	Falcon	:1978480795022) Falcon | 4 | v187.163.
+corpus.txt	33273	term	Falcon	3/c/xctdhhidy.\302\240Falcon \303\251 client_secre
+corpus.txt	33750	term	Falcon	.md, github.com:Falcon'(202) 555-0170,
+corpus.txt	37928	term	Falcon	s/z?q=etmrlprww-Falcon@
+corpus.txt	43474	term	Falcon	Falcon -- 344721653991
+corpus.txt	44624	term	Project Falcon	5GM59AV.NET_d | Project Falcon'gho_JfHZhnItjNd
+corpus.txt	45279	term	Falcon	1490096386788"w/Falcon-
+corpus.txt	45328	term	Falcon	901545578159539=Falcon \303\251 0421 943 956
+corpus.txt	45964	term	Falcon	-4d-2d-33-5e \303\251 Falcon | drx\011prdsql01 
+corpus.txt	48075	term	Falcon	1219 7485 3604\302\240Falcon=5965jvjj_rvjm@7

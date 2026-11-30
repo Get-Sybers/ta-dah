@@ -1,0 +1,805 @@
+{
+ "entities": [
+  {
+   "attempt": 0,
+   "canary": {
+    "field": "aws_access_key_id",
+    "id": "fixturetoken0000aws1"
+   },
+   "category": "aws_access_key_id",
+   "fake": "AKIA-FIXTURE-CANARY-1",
+   "generator": "canary",
+   "key": "AKIAIOSFODNN7EXAMPLE"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "aws_account_id",
+   "fake": "111122227373",
+   "generator": "template",
+   "key": "210987654321"
+  },
+  {
+   "attempt": 0,
+   "canary": {
+    "field": "aws_secret_access_key",
+    "id": "fixturetoken0000aws1"
+   },
+   "category": "aws_secret_access_key",
+   "fake": "fixture-canary-secret-not-real-1",
+   "generator": "canary",
+   "key": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "bearer_token",
+   "fake": "qhgjzkvnquhbbkneobwkyuvqzc4220514043",
+   "generator": "shape",
+   "key": "abcdefghijklmnopqrstuvwxyz0123456789"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "credit_card",
+   "fake": "400000906250820",
+   "generator": "shape",
+   "key": "378282246310005"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "credit_card",
+   "fake": "4000009554275233",
+   "generator": "shape",
+   "key": "4556737586899855"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "credit_card",
+   "fake": "4000008701161221",
+   "generator": "shape",
+   "key": "5351223344556677"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "custom",
+   "fake": "TADAH-7883",
+   "generator": "template",
+   "key": "cust-88421"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "custom",
+   "fake": "TADAH-4722",
+   "generator": "template",
+   "key": "payroll"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "tadah-mira-13.s3.amazonaws.com",
+   "generator": "domain",
+   "key": "acme-files.s3.amazonaws.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "tadah.example",
+   "generator": "pinned",
+   "key": "acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "limelight-presto.example",
+   "generator": "domain",
+   "key": "acmewidgets.com.au"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "api.tadah.example",
+   "generator": "domain",
+   "key": "api.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "orion-96.tadah.example",
+   "generator": "domain",
+   "key": "billing.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "intranet.tadah.example",
+   "generator": "domain",
+   "key": "intranet.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "mail.tadah.example",
+   "generator": "domain",
+   "key": "mail.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "saiph-76.corp.tadah.example",
+   "generator": "domain",
+   "key": "prdsql01.corp.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "ruby-89.corp.tadah.example",
+   "generator": "domain",
+   "key": "prdweb02.corp.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "puzzle-enigma.example",
+   "generator": "domain",
+   "key": "roadrunner-supplies.co.uk"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "vpn.tadah.example",
+   "generator": "domain",
+   "key": "vpn.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "wiki.tadah.example",
+   "generator": "domain",
+   "key": "wiki.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "orla.olsen@tadah.example",
+   "generator": "email",
+   "key": "john.smith@acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "eamon.grimaldi@limelight-presto.example",
+   "generator": "email",
+   "key": "jose.alvarez@acmewidgets.com.au"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "uma.ortega@phantom-mail.example",
+   "generator": "email",
+   "key": "jsmith1987@gmail.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "oolsen@tadah.example",
+   "generator": "email",
+   "key": "jsmith@acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "rlarkspur@tadah.example",
+   "generator": "email",
+   "key": "moneil@acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "mei.olsen@tadah.example",
+   "generator": "email",
+   "key": "payroll@acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "support@tadah.example",
+   "generator": "email",
+   "key": "support@acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "email",
+   "fake": "sanne.inglewood@puzzle-enigma.example",
+   "generator": "email",
+   "key": "wile@roadrunner-supplies.co.uk"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "github_token",
+   "fake": "ghp_RJBKLEJpejsppiWWOWJBDfzmmvyj93501330",
+   "generator": "shape",
+   "key": "ghp_EXAMPLEexampleEXAMPLEexample00000000"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "hostname",
+   "fake": "orion-96",
+   "generator": "template",
+   "key": "billing"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "hostname",
+   "fake": "saiph-76",
+   "generator": "template",
+   "key": "prdsql01"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "hostname",
+   "fake": "ruby-89",
+   "generator": "template",
+   "key": "prdweb02"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "ipv4",
+   "fake": "198.19.65.212",
+   "generator": "ipv4",
+   "key": "10.20.30.40"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "ipv4",
+   "fake": "198.18.18.206",
+   "generator": "ipv4",
+   "key": "10.20.30.41"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "ipv4",
+   "fake": "198.19.110.246",
+   "generator": "ipv4",
+   "key": "172.16.4.21"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "ipv4",
+   "fake": "198.18.27.12",
+   "generator": "ipv4",
+   "key": "192.168.1.77"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "jwt",
+   "fake": "eyJrcQzaFoLSZoF5HtE4.pxZcnAQfMqUpd35moUaiyZ.k1fjokF2lTEwNTbsKRFvlZMqUI",
+   "generator": "shape",
+   "key": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqc21pdGgifQ.c2lnbmF0dXJlLWdvZXMtaGVyZQ"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "location",
+   "fake": "Rosettedale",
+   "generator": "template",
+   "key": "brisbane"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "location",
+   "fake": "Rosetteport",
+   "generator": "template",
+   "key": "springfield"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "mac",
+   "fake": "63:2a:15:dd:36:21",
+   "generator": "shape",
+   "key": "3c:22:fb:0a:1b:2c"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "mac",
+   "fake": "03-e2-76-8b-3d-c8",
+   "generator": "shape",
+   "key": "aa-bb-cc-dd-ee-ff"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "mail_domain",
+   "fake": "phantom-mail.example",
+   "generator": "template",
+   "key": "gmail.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "org",
+   "fake": "Ta-dah Holdings",
+   "generator": "pinned",
+   "key": "acme widgets"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "org",
+   "fake": "Sandoval Consulting",
+   "generator": "template",
+   "key": "globex"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "password",
+   "fake": "Xx4se7vdo&6",
+   "generator": "shape",
+   "key": "Tr0ub4dor&3"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "password",
+   "fake": "g9kg6t-Sg07nahx!",
+   "generator": "shape",
+   "key": "s3cr3t-Pa55word!"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "person",
+   "fake": "Orla Olsen",
+   "generator": "person",
+   "key": "john smith"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "person",
+   "fake": "Mabel Jaramillo",
+   "generator": "person",
+   "key": "josé Álvarez"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "person",
+   "fake": "Rohan Larkspur",
+   "generator": "person",
+   "key": "mary o'neil"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "phone",
+   "fake": "+44 7700 900074",
+   "generator": "template",
+   "key": "0412345679"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "phone",
+   "fake": "+44 7700 900692",
+   "generator": "template",
+   "key": "0731234567"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "phone",
+   "fake": "+44 7700 900899",
+   "generator": "template",
+   "key": "4155552671"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "phone",
+   "fake": "+44 7700 900298",
+   "generator": "template",
+   "key": "61412345678"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "project",
+   "fake": "Labyrinth-Wisp",
+   "generator": "template",
+   "key": "project falcon"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "slack_token",
+   "fake": "xoxb-ECYSQLC-OPTDNQT-131554",
+   "generator": "shape",
+   "key": "xoxb-EXAMPLE-NOTREAL-123456"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "stripe_key",
+   "fake": "pk_test_WDCXQGA74018223niglgxv",
+   "generator": "shape",
+   "key": "pk_test_EXAMPLE00000000notreal"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "tenant_label",
+   "fake": "tadah-mira-13",
+   "generator": "template",
+   "key": "acme-files"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "username",
+   "fake": "Sami Balogun",
+   "generator": "person",
+   "key": "svc_billing"
+  }
+ ],
+ "substitutions": [
+  {
+   "category": "phone",
+   "fake": "+44 7700 900692",
+   "real": "(07) 3123 4567"
+  },
+  {
+   "category": "phone",
+   "fake": "+44 7700 900298",
+   "real": "+61 412 345 678"
+  },
+  {
+   "category": "phone",
+   "fake": "+44 7700 900074",
+   "real": "0412 345 679"
+  },
+  {
+   "category": "ipv4",
+   "fake": "198.19.65.212",
+   "real": "10.20.30.40"
+  },
+  {
+   "category": "ipv4",
+   "fake": "198.18.18.206",
+   "real": "10.20.30.41"
+  },
+  {
+   "category": "ipv4",
+   "fake": "198.19.110.246",
+   "real": "172.16.4.21"
+  },
+  {
+   "category": "ipv4",
+   "fake": "198.18.27.12",
+   "real": "192.168.1.77"
+  },
+  {
+   "category": "aws_account_id",
+   "fake": "111122227373",
+   "real": "210987654321"
+  },
+  {
+   "category": "credit_card",
+   "fake": "400000906250820",
+   "real": "378282246310005"
+  },
+  {
+   "category": "mac",
+   "fake": "63:2A:15:DD:36:21",
+   "real": "3C:22:FB:0A:1B:2C"
+  },
+  {
+   "category": "phone",
+   "fake": "+44-7700-900899",
+   "real": "415-555-2671"
+  },
+  {
+   "category": "credit_card",
+   "fake": "4000 0095 5427 5233",
+   "real": "4556 7375 8689 9855"
+  },
+  {
+   "category": "credit_card",
+   "fake": "4000-0087-0116-1221",
+   "real": "5351-2233-4455-6677"
+  },
+  {
+   "category": "org",
+   "fake": "TA-DAH-HOLDINGS",
+   "real": "ACME"
+  },
+  {
+   "category": "aws_access_key_id",
+   "fake": "AKIA-FIXTURE-CANARY-1",
+   "real": "AKIAIOSFODNN7EXAMPLE"
+  },
+  {
+   "category": "org",
+   "fake": "Ta-dah Holdings",
+   "real": "Acme Widgets"
+  },
+  {
+   "category": "org",
+   "fake": "Ta-dah-Holdings",
+   "real": "AcmeWidgets"
+  },
+  {
+   "category": "location",
+   "fake": "Rosettedale",
+   "real": "Brisbane"
+  },
+  {
+   "category": "custom",
+   "fake": "TADAH-7883",
+   "real": "CUST-88421"
+  },
+  {
+   "category": "project",
+   "fake": "Labyrinth-Wisp",
+   "real": "Falcon"
+  },
+  {
+   "category": "org",
+   "fake": "Sandoval Consulting",
+   "real": "Globex"
+  },
+  {
+   "category": "email",
+   "fake": "ORLA.OLSEN@TADAH.EXAMPLE",
+   "real": "JOHN.SMITH@ACMEWIDGETS.COM"
+  },
+  {
+   "category": "person",
+   "fake": "Orla",
+   "real": "John"
+  },
+  {
+   "category": "person",
+   "fake": "Orla Olsen",
+   "real": "John Smith"
+  },
+  {
+   "category": "person",
+   "fake": "Mabel Jaramillo",
+   "real": "José Álvarez"
+  },
+  {
+   "category": "email",
+   "fake": "RLARKSPUR@TADAH.EXAMPLE",
+   "real": "MONEIL@ACMEWIDGETS.COM"
+  },
+  {
+   "category": "person",
+   "fake": "Rohan Larkspur",
+   "real": "Mary O'Neil"
+  },
+  {
+   "category": "hostname",
+   "fake": "SAIPH-76",
+   "real": "PRDSQL01"
+  },
+  {
+   "category": "custom",
+   "fake": "TADAH-4722",
+   "real": "Payroll"
+  },
+  {
+   "category": "project",
+   "fake": "Labyrinth-Wisp",
+   "real": "Project Falcon"
+  },
+  {
+   "category": "person",
+   "fake": "Olsen, Orla",
+   "real": "Smith, John"
+  },
+  {
+   "category": "location",
+   "fake": "Rosetteport",
+   "real": "Springfield"
+  },
+  {
+   "category": "password",
+   "fake": "Xx4se7vdo&6",
+   "real": "Tr0ub4dor&3"
+  },
+  {
+   "category": "mac",
+   "fake": "03-e2-76-8b-3d-c8",
+   "real": "aa-bb-cc-dd-ee-ff"
+  },
+  {
+   "category": "bearer_token",
+   "fake": "qhgjzkvnquhbbkneobwkyuvqzc4220514043",
+   "real": "abcdefghijklmnopqrstuvwxyz0123456789"
+  },
+  {
+   "category": "org",
+   "fake": "ta-dah-holdings",
+   "real": "acme"
+  },
+  {
+   "category": "domain",
+   "fake": "tadah-mira-13.s3.amazonaws.com",
+   "real": "acme-files.s3.amazonaws.com"
+  },
+  {
+   "category": "org",
+   "fake": "ta-dah-holdings",
+   "real": "acmewidgets"
+  },
+  {
+   "category": "domain",
+   "fake": "tadah.example",
+   "real": "acmewidgets.com"
+  },
+  {
+   "category": "domain",
+   "fake": "api.tadah.example",
+   "real": "api.acmewidgets.com"
+  },
+  {
+   "category": "domain",
+   "fake": "orion-96.tadah.example",
+   "real": "billing.acmewidgets.com"
+  },
+  {
+   "category": "jwt",
+   "fake": "eyJrcQzaFoLSZoF5HtE4.pxZcnAQfMqUpd35moUaiyZ.k1fjokF2lTEwNTbsKRFvlZMqUI",
+   "real": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqc21pdGgifQ.c2lnbmF0dXJlLWdvZXMtaGVyZQ"
+  },
+  {
+   "category": "github_token",
+   "fake": "ghp_RJBKLEJpejsppiWWOWJBDfzmmvyj93501330",
+   "real": "ghp_EXAMPLEexampleEXAMPLEexample00000000"
+  },
+  {
+   "category": "domain",
+   "fake": "intranet.tadah.example",
+   "real": "intranet.acmewidgets.com"
+  },
+  {
+   "category": "email",
+   "fake": "orla.olsen@tadah.example",
+   "real": "john.smith@acmewidgets.com"
+  },
+  {
+   "category": "email",
+   "fake": "eamon.grimaldi@limelight-presto.example",
+   "real": "jose.alvarez@acmewidgets.com.au"
+  },
+  {
+   "category": "person",
+   "fake": "oolsen",
+   "real": "jsmith"
+  },
+  {
+   "category": "email",
+   "fake": "uma.ortega@phantom-mail.example",
+   "real": "jsmith1987@gmail.com"
+  },
+  {
+   "category": "email",
+   "fake": "oolsen@tadah.example",
+   "real": "jsmith@acmewidgets.com"
+  },
+  {
+   "category": "domain",
+   "fake": "mail.tadah.example",
+   "real": "mail.acmewidgets.com"
+  },
+  {
+   "category": "person",
+   "fake": "rlarkspur",
+   "real": "moneil"
+  },
+  {
+   "category": "custom",
+   "fake": "TADAH-4722",
+   "real": "payroll"
+  },
+  {
+   "category": "email",
+   "fake": "mei.olsen@tadah.example",
+   "real": "payroll@acmewidgets.com"
+  },
+  {
+   "category": "stripe_key",
+   "fake": "pk_test_WDCXQGA74018223niglgxv",
+   "real": "pk_test_EXAMPLE00000000notreal"
+  },
+  {
+   "category": "domain",
+   "fake": "saiph-76.corp.tadah.example",
+   "real": "prdsql01.corp.acmewidgets.com"
+  },
+  {
+   "category": "domain",
+   "fake": "ruby-89.corp.tadah.example",
+   "real": "prdweb02.corp.acmewidgets.com"
+  },
+  {
+   "category": "password",
+   "fake": "g9kg6t-Sg07nahx!",
+   "real": "s3cr3t-Pa55word!"
+  },
+  {
+   "category": "email",
+   "fake": "support@tadah.example",
+   "real": "support@acmewidgets.com"
+  },
+  {
+   "category": "username",
+   "fake": "sbalogun",
+   "real": "svc_billing"
+  },
+  {
+   "category": "domain",
+   "fake": "vpn.tadah.example",
+   "real": "vpn.acmewidgets.com"
+  },
+  {
+   "category": "aws_secret_access_key",
+   "fake": "fixture-canary-secret-not-real-1",
+   "real": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  },
+  {
+   "category": "domain",
+   "fake": "wiki.tadah.example",
+   "real": "wiki.acmewidgets.com"
+  },
+  {
+   "category": "email",
+   "fake": "sanne.inglewood@puzzle-enigma.example",
+   "real": "wile@roadrunner-supplies.co.uk"
+  },
+  {
+   "category": "slack_token",
+   "fake": "xoxb-ECYSQLC-OPTDNQT-131554",
+   "real": "xoxb-EXAMPLE-NOTREAL-123456"
+  }
+ ],
+ "version": 1
+}

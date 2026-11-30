@@ -1,0 +1,23 @@
+# ta-dah-features: 1
+# Feature-Recorder: stripe_key
+corpus.txt	1683	stripe_key	pk_test_nsPwVPV9Bftmlkn88ScFWIr	pk_test_nsPwVPV9Bftmlkn88ScFWIr"969-
+corpus.txt	2068	stripe_key	pk_test_1ymSh2fO5reB377jobsZP3uGrdIQGU	widgets.vt.y.uk/pk_test_1ymSh2fO5reB377jobsZP3uGrdIQGU (
+corpus.txt	3739	stripe_key	pk_test_50KhVx6MFinNdTntbiWP1v7T	933.307.9664 (pk_test_50KhVx6MFinNdTntbiWP1v7T | 58.9.5.49-aut
+corpus.txt	8493	stripe_key	pk_test_eevso3LoaaqDPKU8Y	pwd={{ vault }}_pk_test_eevso3LoaaqDPKU8Y 9PGWJKU_LUHOR@D
+corpus.txt	11074	stripe_key	pk_test_poEScb9gsUihrguQ0YEvf22	wd='changeme':9/pk_test_poEScb9gsUihrguQ0YEvf22 -- account_id=5
+corpus.txt	11898	stripe_key	pk_test_PIKHTGDMFiOBhZZ7	t':'U5IX8eXS!L'"pk_test_PIKHTGDMFiOBhZZ7..+44 20 7946 01
+corpus.txt	15026	stripe_key	pk_test_jUgmnYmu9BoWtjq9qaTx	ey: "changeme" (pk_test_jUgmnYmu9BoWtjq9qaTx.529900160803049
+corpus.txt	16140	stripe_key	pk_test_eliakeKCYTBlGSWP44yMtnnCIZymNH	-e4-38-f6-31-72 pk_test_eliakeKCYTBlGSWP44yMtnnCIZymNH:
+corpus.txt	20117	stripe_key	pk_test_T71b6DUJtcTLCvTCwwLJHewRgtcdV	pk_test_T71b6DUJtcTLCvTCwwLJHewRgtcdV Jos\303\251 \303\201lvarez\302
+corpus.txt	26979	stripe_key	pk_test_Y7qCnbtWNB53gXMN	371313184564902/pk_test_Y7qCnbtWNB53gXMN:(241) 232-1245 
+corpus.txt	27095	stripe_key	pk_test_VrWQltwwTssIjLZPH3HDg7VxW79	\251 \303\201lvarez:279..pk_test_VrWQltwwTssIjLZPH3HDg7VxW79 5820 4892 3565 
+corpus.txt	28068	stripe_key	pk_test_dKMiO1jXCOFgZn9d	6\011pk_test_dKMiO1jXCOFgZn9d..05..31.73.49.1
+corpus.txt	30620	stripe_key	pk_test_9bdUe4y8Qf5w4jRgHlrSSDR2cKldN	pk_test_9bdUe4y8Qf5w4jRgHlrSSDR2cKldN/406-526-9959"
+corpus.txt	32529	stripe_key	pk_test_lJf5ZdkN8GrPfz2y8eE3OKR	pikey='****' \303\251 pk_test_lJf5ZdkN8GrPfz2y8eE3OKR
+corpus.txt	34736	stripe_key	pk_test_3tzitHUeac4eWGsGUZIMNKY4XGZK	7\302\24031.11.075.2\302\240pk_test_3tzitHUeac4eWGsGUZIMNKY4XGZK@72@88.238.243.5
+corpus.txt	43056	stripe_key	pk_test_GJ8MFqXgPPWqQQQHF50qNN8BeIjxh	234098 | 2200 | pk_test_GJ8MFqXgPPWqQQQHF50qNN8BeIjxh \303\251 +35036621596
+corpus.txt	43325	stripe_key	pk_test_DvwQfHNyYfUl6v7894nikvmi6	pk_test_DvwQfHNyYfUl6v7894nikvmi6 -- dojpgtc.pk_t
+corpus.txt	43370	stripe_key	pk_test_YyhlSdHp2OsrTlzJFnS5e52c6p	vmi6 -- dojpgtc.pk_test_YyhlSdHp2OsrTlzJFnS5e52c6p, 410-152-3640-b
+corpus.txt	46191	stripe_key	pk_test_k19oTrVUrBNPcIQiZxIQP8hxwG	mfn4fzivn.au \303\251 pk_test_k19oTrVUrBNPcIQiZxIQP8hxwG'
+corpus.txt	47345	stripe_key	pk_test_t0gb7W28eMKvDC1na5Tkq	fCwJL8L3VxNDzGd_pk_test_t0gb7W28eMKvDC1na5Tkq/https://ueuy.h2
+corpus.txt	47974	stripe_key	pk_test_B4srQFgNSsk8SVL4I0ooj	201.37.403"pk_test_B4srQFgNSsk8SVL4I0ooj) Bearer Rx7_b2-

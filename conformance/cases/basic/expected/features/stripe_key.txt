@@ -1,0 +1,3 @@
+# ta-dah-features: 1
+# Feature-Recorder: stripe_key
+config/app.env	468	stripe_key	pk_test_EXAMPLE00000000notreal	STRIPE_KEY=pk_test_EXAMPLE00000000notreal

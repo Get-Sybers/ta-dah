@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "tokens": [
+    {
+      "id": "fixturetoken000web01",
+      "kind": "web",
+      "memo": "conformance fixture (not a real canary)",
+      "created": "2026-01-01T00:00:00Z",
+      "server": "https://canarytokens.invalid",
+      "auth_token": "fixtureauth3",
+      "manage_url": "https://canarytokens.invalid/nest/manage/fixtureauth3/fixturetoken000web01",
+      "values": {
+        "token_url": "http://canarytokens.invalid/static/fixturetoken000web01/index.html"
+      }
+    }
+  ]
+}

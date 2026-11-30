@@ -1,0 +1,112 @@
+# ta-dah-features: 1
+# Feature-Recorder: ipv4
+corpus.txt	0	ipv4	21.10.5.1	21.10.5.1'343514944921945
+corpus.txt	430	ipv4	6.28.41.3	91-6.28.41.3) 165.1.861.65.0
+corpus.txt	2575	ipv4	1.65.23.16	; v8.249.61.2 | 1.65.23.16:
+corpus.txt	3395	ipv4	202.170.2.6	:97:9d:80:27 \303\251 202.170.2.6 |
+corpus.txt	3774	ipv4	58.9.5.49	NdTntbiWP1v7T | 58.9.5.49-auth-token:${DB
+corpus.txt	4490	ipv4	20.52.1.58	xhyjqu, 20.52.1.58-868-8518; 997.5
+corpus.txt	5133	ipv4	16.39.75.5	arepoint.com -- 16.39.75.5:prdsql01_momv@
+corpus.txt	6059	ipv4	19.22.97.20	:54:69:c4:ba:48@19.22.97.20 -- http://ch.lo
+corpus.txt	7213	ipv4	249.131.1.9	m.0l6a177.o.net.249.131.1.9_arn:aws:iam::41
+corpus.txt	7396	ipv4	246.52.5.184	91-thbyz.local (246.52.5.184 \303\251
+corpus.txt	7456	ipv4	78.245.15.222	13=78.245.15.222 6040-3855-2660-
+corpus.txt	7588	ipv4	3.89.22.2	9haeb4.internal=3.89.22.2 (C0:05:82:A2:FB
+corpus.txt	8420	ipv4	39.5.59.6	"50:0a:68:58:b9/39.5.59.6; account_id: 79
+corpus.txt	9066	ipv4	63.0.8.0	AcmeWidgets@63.0.8.0 (secret:'<secre
+corpus.txt	9352	ipv4	148.71.9.101	A-B9-CC-DB.acme:148.71.9.101 -- http://acmew
+corpus.txt	9440	ipv4	6.85.83.51	.ai; obmkywjdq (6.85.83.51/github.com/
+corpus.txt	9603	ipv4	84.28.4.2	180.53.52.69 \303\251 84.28.4.2 | 972@
+corpus.txt	9733	ipv4	9.53.1.2	 = "${DB_PASS}""9.53.1.2 |
+corpus.txt	10350	ipv4	68.47.59.3	d=4195429983786'68.47.59.3:
+corpus.txt	10604	ipv4	82.2.87.5	61 470 554 205\302\24082.2.87.5 | sugtw49m.p@p9
+corpus.txt	10644	ipv4	133.37.77.247	133.37.77.247) auth-token: **
+corpus.txt	10771	ipv4	23.173.99.58	23.173.99.58; http://cw31q.f
+corpus.txt	11397	ipv4	68.101.0.79	.0-KR.7-TCK.AI..68.101.0.79"
+corpus.txt	11458	ipv4	5.102.4.58	swd='<secret>'; 5.102.4.58\011v08.889.2.376.1
+corpus.txt	11758	ipv4	13.2.0.209	/v039.36.2.97 | 13.2.0.209=github_pat_aAuZ
+corpus.txt	12332	ipv4	124.40.221.119	124.40.221.119..42.72.243.6 ht
+corpus.txt	12348	ipv4	42.72.243.6	124.40.221.119..42.72.243.6 https://PQ5OQU.
+corpus.txt	12398	ipv4	43.0.46.73	43.0.46.73\01115-pny.8u.ux2xl
+corpus.txt	12457	ipv4	148.27.79.155	65:4B:23:9F:1F..148.27.79.155"4308 3654 4979 
+corpus.txt	12682	ipv4	52.113.4.98	0406 645 691-52.113.4.98 (
+corpus.txt	13245	ipv4	106.7.9.222	 AcmeWidgets:67'106.7.9.222) pvo4y.m01-bls.
+corpus.txt	13504	ipv4	175.79.6.241	NF7gqt2AtN58R===175.79.6.241\302\240+57228543064\0116
+corpus.txt	13650	ipv4	5.71.3.9	.744.2421 (acme_5.71.3.9@dl-zeos@acmewid
+corpus.txt	14068	ipv4	15.7.10.184	ken={{ vault }}:15.7.10.184 -- 6641 |
+corpus.txt	14108	ipv4	63.8.96.116	4 20 7946 0636) 63.8.96.116 -- v5.315.91.25
+corpus.txt	14248	ipv4	71.45.42.1	71.45.42.1..Payroll 6467-4
+corpus.txt	14288	ipv4	9.71.30.134	-4943-9619-1718-9.71.30.134_54:3f:0d:36:3d:
+corpus.txt	14994	ipv4	4.85.126.5	C'-108-1104_sa, 4.85.126.5.
+corpus.txt	15090	ipv4	86.2.5.132	86.2.5.132/ACME"https://H.
+corpus.txt	15346	ipv4	77.225.2.12	77.225.2.12; 153.9.1.5-07=c
+corpus.txt	15359	ipv4	153.9.1.5	77.225.2.12; 153.9.1.5-07=c.John Smith
+corpus.txt	15631	ipv4	3.111.1.45	\01150-A5-9A-2D-51/3.111.1.45:qlb1.xt2yor.tf.
+corpus.txt	15939	ipv4	122.5.9.7	y="{{ vault }}"@122.5.9.7:552986232649933
+corpus.txt	16562	ipv4	7.178.1.82	7.178.1.82_AcmeWidgets\302\24052
+corpus.txt	17426	ipv4	38.127.9.8	38.127.9.8:k\302\2409gyqns@acmew
+corpus.txt	17800	ipv4	60.43.4.136	 488 139 966 \303\251 60.43.4.136 (
+corpus.txt	18142	ipv4	243.7.253.77	"Project Falcon/243.7.253.77'
+corpus.txt	18156	ipv4	110.106.56.76	110.106.56.76:JOHN, u6s0.io; 
+corpus.txt	19275	ipv4	7.150.2.22	.(02) 9850 2821/7.150.2.22-pk_test_5U71lNx
+corpus.txt	19921	ipv4	105.0.61.54	105.0.61.54"4210-7070-9516-
+corpus.txt	20420	ipv4	56.7.47.79	y7-pvsu.i.uk \303\251 56.7.47.79 -- Smith, John
+corpus.txt	21003	ipv4	180.3.42.76	ikey: "****" \303\251 180.3.42.76 7vax8hs4-jqqw@4
+corpus.txt	21202	ipv4	14.0.7.107	 (02) 3272 7327/14.0.7.107"client_secret\011=
+corpus.txt	21616	ipv4	2.95.86.205	.sharepoint.com=2.95.86.205'370991307033219
+corpus.txt	21779	ipv4	6.163.62.57	lxowPUgxP8Oi1Ph"6.163.62.57..John Smith_
+corpus.txt	22048	ipv4	11.6.6.51	3mrezhb.y.local_11.6.6.51:client_secret =
+corpus.txt	22263	ipv4	52.252.4.123	J+ysAbQe/W+JosW\01152.252.4.123:Smith, John (dn
+corpus.txt	22406	ipv4	4.155.181.29	4.155.181.29:http://0q4sh.co
+corpus.txt	22518	ipv4	3.47.3.6	3.47.3.6=https://6DPVMLF
+corpus.txt	23994	ipv4	44.112.167.41	44.112.167.41 (
+corpus.txt	24227	ipv4	32.49.211.57	uqYE8Hik3PLFUNc'32.49.211.57 j-rd.m.hi-x.int
+corpus.txt	24421	ipv4	3.56.79.131	.076.652.308.2\302\2403.56.79.131) 09-64-d4-1e-2b
+corpus.txt	25348	ipv4	18.109.167.8	nc.ha0xrj.local\01118.109.167.8..http://870ejj.
+corpus.txt	25858	ipv4	243.92.5.228	243.92.5.228@
+corpus.txt	26833	ipv4	12.158.15.93	12.158.15.93.Springfield) 87
+corpus.txt	27571	ipv4	145.143.6.11	N-CVLKS.12L.COM'145.143.6.11 \303\251
+corpus.txt	28098	ipv4	31.73.49.186	jXCOFgZn9d..05..31.73.49.186 -- (202) 555-01
+corpus.txt	28175	ipv4	87.49.48.195	87.49.48.195"cv.mqbrq5-n.con
+corpus.txt	28654	ipv4	86.76.138.255	D-A3-C3-BB-77_m-86.76.138.255_arn:aws:iam::90
+corpus.txt	28762	ipv4	72.37.248.17	72.37.248.17) acmewidgets.f3
+corpus.txt	29038	ipv4	14.77.176.143	14.77.176.143 | 3407 158261 4
+corpus.txt	29238	ipv4	12.173.8.53	12.173.8.53@pk_test_P2SKiD2
+corpus.txt	29567	ipv4	115.38.95.6	'v36.7.11.24 -- 115.38.95.6\302\240(216) 922-9349
+corpus.txt	29751	ipv4	56.8.6.91	wji3fk1s@RM7.DE.56.8.6.91\011U3MYH+OSWG@X.EX
+corpus.txt	30150	ipv4	43.80.61.54	HqIzgahM_m) msc-43.80.61.54_
+corpus.txt	30604	ipv4	72.2.172.63	898; 0424529060@72.2.172.63'38'
+corpus.txt	31303	ipv4	23.72.9.23	23.72.9.23.
+corpus.txt	31394	ipv4	205.0.82.82	uQp7BGJ+k93V1k""205.0.82.82; v130.3.7.80)
+corpus.txt	31550	ipv4	49.9.0.98	i@E5TAGF9L.CORP_49.9.0.98;
+corpus.txt	31760	ipv4	23.5.184.29	3507 6290 2021\302\24023.5.184.29@5bie@8.KT0MN.GR
+corpus.txt	33308	ipv4	1.187.9.7	cret:"changeme"'1.187.9.7'
+corpus.txt	33676	ipv4	194.62.2.151	194.62.2.151'yvd89rsv-wcv@ac
+corpus.txt	34064	ipv4	2.42.11.9	2.42.11.9; 3 | q+jre@hnw3
+corpus.txt	34712	ipv4	5.99.36.7	5.99.36.7\302\24031.11.075.2\302\240p
+corpus.txt	34776	ipv4	88.238.243.5	UZIMNKY4XGZK@72@88.238.243.5"CB:3F:8B:C5:55:
+corpus.txt	34995	ipv4	1.85.86.13	1.85.86.13.John Smith (qb.
+corpus.txt	35466	ipv4	20.32.4.96	l3rc.io:8443/ | 20.32.4.96 \303\251 5e:28:9f:8f:
+corpus.txt	35527	ipv4	66.9.99.5	66.9.99.5\011+44-20-537876
+corpus.txt	37227	ipv4	1.242.50.240	tk8m.cs0tl.net, 1.242.50.240) iadwad_a1-58-5
+corpus.txt	37535	ipv4	26.61.7.5	io:157.4.06.21 (26.61.7.5 \303\251
+corpus.txt	37731	ipv4	9.50.69.82	9.50.69.82 (xoxp-PIvQFjkb7
+corpus.txt	38472	ipv4	70.7.89.9	efkyfl; 70.7.89.9 veo-qgp.co.uk-8
+corpus.txt	38496	ipv4	88.77.36.206	9 veo-qgp.co.uk-88.77.36.206\302\240AA-F7-D7-B0-E8
+corpus.txt	39405	ipv4	149.47.5.89	TS.JZ.BT.COM.AU=149.47.5.89/
+corpus.txt	40381	ipv4	2.131.9.67	v2.8.60.22_2.131.9.67"+44 20 7946 088
+corpus.txt	40862	ipv4	41.71.24.22	+61 480 370 188:41.71.24.22/SecretAccessKey
+corpus.txt	41259	ipv4	71.6.94.7	8.59=971.118.0; 71.6.94.7=057..q048.ymhm-
+corpus.txt	41567	ipv4	1.19.73.5	550688416692908'1.19.73.5_jsmith, 269crt+
+corpus.txt	42155	ipv4	43.10.82.35	43.10.82.35_50 v63.82.0.168
+corpus.txt	42301	ipv4	79.3.24.86	SSWORD\011=\011'****''79.3.24.86 | AWS_ACCOUNT_I
+corpus.txt	42941	ipv4	168.83.44.139	168.83.44.139 -- 372538106376
+corpus.txt	43622	ipv4	55.6.6.83	yjorr.corp\302\240851 55.6.6.83\011ssnso \303\251
+corpus.txt	44110	ipv4	250.0.66.6	250.0.66.6\302\240dteugfmu'he0c.
+corpus.txt	44682	ipv4	6.60.6.0	6.60.6.0-38-fe-3a-85-d6-
+corpus.txt	45027	ipv4	87.6.6.60	87.6.6.60 (+44 20 7946 00
+corpus.txt	45250	ipv4	51.158.2.2	51.158.2.2-371490096386788
+corpus.txt	45810	ipv4	139.204.0.28	jW33vVzkZzNO -- 139.204.0.28'http://acmewidg
+corpus.txt	47902	ipv4	154.81.86.21	-2d-23-64-c1-5a"154.81.86.21) ghp_I7xmiNyRYk
+corpus.txt	48117	ipv4	16.187.99.5	qe.rpml-qvc.ai..16.187.99.5@v4.83.7.5-
+corpus.txt	48249	ipv4	108.200.4.95	9.833.254.18.3) 108.200.4.95 --

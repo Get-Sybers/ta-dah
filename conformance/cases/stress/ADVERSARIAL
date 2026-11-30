@@ -1,0 +1,3 @@
+This corpus glues values together on purpose (see conformance/tools/gen_stress.py),
+so substitutions can form new value-shaped strings. run.sh skips the
+"output is clean" and "rescan is a no-op" checks for this case.

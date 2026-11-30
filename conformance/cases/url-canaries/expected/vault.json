@@ -1,0 +1,57 @@
+{
+ "entities": [
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "tadah.example",
+   "generator": "pinned",
+   "key": "acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "domain",
+   "fake": "grafana.tadah.example",
+   "generator": "domain",
+   "key": "grafana.acmewidgets.com"
+  },
+  {
+   "attempt": 0,
+   "canary": {
+    "field": "token_url",
+    "id": "fixturetoken000web01"
+   },
+   "category": "url",
+   "fake": "http://canarytokens.invalid/static/fixturetoken000web01/index.html",
+   "generator": "canary",
+   "key": "https://grafana.acmewidgets.com/d/abc?orgId=1"
+  },
+  {
+   "attempt": 0,
+   "canary": null,
+   "category": "url",
+   "fake": "https://link.tadah.example/r/628207",
+   "generator": "template",
+   "key": "https://jira.acmewidgets.com/browse/FAL-12"
+  }
+ ],
+ "substitutions": [
+  {
+   "category": "domain",
+   "fake": "grafana.tadah.example",
+   "real": "grafana.acmewidgets.com"
+  },
+  {
+   "category": "url",
+   "fake": "http://canarytokens.invalid/static/fixturetoken000web01/index.html",
+   "real": "https://grafana.acmewidgets.com/d/abc?orgId=1"
+  },
+  {
+   "category": "url",
+   "fake": "https://link.tadah.example/r/628207",
+   "real": "https://jira.acmewidgets.com/browse/FAL-12"
+  }
+ ],
+ "version": 1
+}

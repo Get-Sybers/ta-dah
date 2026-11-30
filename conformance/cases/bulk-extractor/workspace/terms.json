@@ -1,0 +1,6 @@
+{
+  "terms": [
+    {"category": "domain", "values": ["initech.com"], "fake": "tadah.example"}
+  ],
+  "keep": []
+}

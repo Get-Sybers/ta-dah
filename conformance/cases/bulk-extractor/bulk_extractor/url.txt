@@ -1,0 +1,6 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: url
+# Filename: /evidence/share
+# Feature-File-Version: 1.1
+/evidence/share/notes.txt-9	https://files.initech.com/x	see https://files.initech.com/x

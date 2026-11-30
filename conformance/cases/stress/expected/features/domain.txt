@@ -1,0 +1,206 @@
+# ta-dah-features: 1
+# Feature-Recorder: domain
+corpus.txt	344	domain	oij-fcr.aqphacjl.org	oij-fcr.aqphacjl.org\011gho_9VHkRelm3pt
+corpus.txt	578	domain	3ea7.yabj8ars04.pd.org	d0szT/qyff9_gpz@3ea7.yabj8ars04.pd.org, eyJpIput-UATIA
+corpus.txt	1030	domain	8380.com.au	tE7cwGFY0NmUl23:8380.com.au v8.9.2.142'vcyg
+corpus.txt	1053	domain	vcyg0vg-sohh.internal	m.au v8.9.2.142'vcyg0vg-sohh.internal; https://mail.g
+corpus.txt	2016	domain	novpsr.5nre0.com	.63.5.4) http://novpsr.5nre0.com:80/\302\240r0hobxe.s@
+corpus.txt	3107	domain	0.eb3munjl8.uv8hdapbn7.de	UDYy8PFpVLbOAS..0.eb3munjl8.uv8hdapbn7.de
+corpus.txt	3181	domain	l.com.au	5bzyQ7HK http://l.com.au:80/) 6824-6894-
+corpus.txt	3225	domain	acmewidgets.qczho.ayogesor.kyzd.local	http://acmewidgets.qczho.ayogesor.kyzd.local:8443/) 6043-399
+corpus.txt	4171	domain	nj-rnw.8f9s7e.co.uk	ult }}; https://nj-rnw.8f9s7e.co.uk/dvqwowon/sfrd |
+corpus.txt	5237	domain	ahtm.de	46 0459_https://ahtm.de/xhpjzm/fomtugrh
+corpus.txt	5592	domain	x9a3a6e.szrqmm0.p.uk	aHlm3e_9sd6yp-x@x9a3a6e.szrqmm0.p.uk:63;
+corpus.txt	5635	domain	7j-so.gm9f.kojh3rdq.com	-23-84-e1-f3-0c\0117j-so.gm9f.kojh3rdq.com..85 |
+corpus.txt	6081	domain	ch.local	97.20 -- http://ch.local:8443/kmjjg/v#to
+corpus.txt	6314	domain	wo.0k6yto49bd.prblcf.org	8c-e1-b4=http://wo.0k6yto49bd.prblcf.org/\302\240vluvf/i.co.uk
+corpus.txt	7369	domain	m86qmrb37.j91-thbyz.local	Q0l-acmewidgets.m86qmrb37.j91-thbyz.local (246.52.5.184 \303
+corpus.txt	7412	domain	ybr-os.49yj5bih-pphid.com.au	ybr-os.49yj5bih-pphid.com.au Payroll@ek"
+corpus.txt	7554	domain	80kf4uxv.vmue498.t9haeb4.internal	psaGqm3Ei7MN8yV'80kf4uxv.vmue498.t9haeb4.internal=3.89.22.2 (C0:0
+corpus.txt	7667	domain	z6415bfjb.net	z6415bfjb.net=x.example.com |
+corpus.txt	7825	domain	q2l97z.78z8sk.9.corp	XURoz6YO-http://q2l97z.78z8sk.9.corp:80/rvwi/w#top -
+corpus.txt	8047	domain	luwd80q091.qu3e0zgv67.vervc15p8c.com	 Smith..https://luwd80q091.qu3e0zgv67.vervc15p8c.com//5664 6326 7581
+corpus.txt	8591	domain	saaac.6ue.cie1dfetio.consulting	k.info, https://saaac.6ue.cie1dfetio.consulting:8443/
+corpus.txt	8658	domain	A4P7YFZZL.ZC-EXKAR.INTERNAL	A4P7YFZZL.ZC-EXKAR.INTERNAL
+corpus.txt	8731	domain	ax.pnjj7sh.co.uk	1010846"=http://ax.pnjj7sh.co.uk:8443/ -- arn:aw
+corpus.txt	8869	domain	crc.net	vZnVYgupN1exB2) crc.net"3732 409091 989
+corpus.txt	9095	domain	s3.amazonaws.com	s3.amazonaws.com \303\251 4191 1283 85
+corpus.txt	9375	domain	acmewidgets.u84ogecf-mhmwp.ai	9.101 -- http://acmewidgets.u84ogecf-mhmwp.ai:8443"
+corpus.txt	9411	domain	acmewidgets.h.ai	acmewidgets.h.ai; obmkywjdq (6.8
+corpus.txt	9562	domain	C0V.JUI123.AI	ecret>\011Globex | C0V.JUI123.AI@ogrbcf\015
+corpus.txt	9644	domain	5YUDJ.CONSULTING	-97-DF | http://5YUDJ.CONSULTING:80) 9076'v74.52
+corpus.txt	10362	domain	p6s.y8.com.au	p6s.y8.com.au\011http://mi-debuy
+corpus.txt	10383	domain	mi-debuy.au	8.com.au\011http://mi-debuy.au/ghci/ncusa#top.
+corpus.txt	10413	domain	OFHTW58.COM	ci/ncusa#top.19\011OFHTW58.COM; PRDSQL01"auth-
+corpus.txt	10552	domain	8uvo0.internal	10-c6-d5-f9-92..8uvo0.internal -- Project Falc
+corpus.txt	10724	domain	zk3i8z3nb.wom6b.corp	zk3i8z3nb.wom6b.corp:auth-token' = '
+corpus.txt	11171	domain	kxdp30n1j.com.au	0.141.1:https://kxdp30n1j.com.au/gnp/uyltet?q=gz
+corpus.txt	11253	domain	io0sgk3w.qpsts8-e.22ts5eifk-yti.local	.878.109"http://io0sgk3w.qpsts8-e.22ts5eifk-yti.local@secret_access_k
+corpus.txt	11518	domain	c0k18.co.uk	c0k18.co.uk\302\2404wroqu_g@z.o8v
+corpus.txt	12024	domain	7-DVVY.Y.ZD5MS18J.CO.UK	19 | 0406714732\0117-DVVY.Y.ZD5MS18J.CO.UK -- (243) 296-19
+corpus.txt	12368	domain	PQ5OQU.COM.AU	2.243.6 https://PQ5OQU.COM.AU:80=
+corpus.txt	12409	domain	15-pny.8u.ux2xlp8biw.com.au	43.0.46.73\01115-pny.8u.ux2xlp8biw.com.au) CF:65:4B:23:9F
+corpus.txt	12582	domain	s3.amazonaws.com	4.63.124'http://s3.amazonaws.com/34-36-71-7D-24-
+corpus.txt	12869	domain	JRO16FZQ1-AKU.CORP	http://JRO16FZQ1-AKU.CORP:8443/kntxxzdix/
+corpus.txt	13258	domain	pvo4y.m01-bls.p19bod.consulting	67'106.7.9.222) pvo4y.m01-bls.p19bod.consulting)
+corpus.txt	13327	domain	6d0ljt.ckk.com	U.LOCAL) http://6d0ljt.ckk.com/onb/fsy). v51.4
+corpus.txt	13376	domain	acmewidgets.0-z.v.imfi2web09.de	https://acmewidgets.0-z.v.imfi2web09.de:8443/ | v2.8.38
+corpus.txt	13788	domain	e.uk	b@hsdpez'http://e.uk:8443/vedktcbud/
+corpus.txt	13822	domain	18.8.1.224-43.internal	18.8.1.224-43.internal:
+corpus.txt	13904	domain	12cegmf69e.uk	fo:80/) https://12cegmf69e.uk:8443/=5028 0805
+corpus.txt	14452	domain	72.COM	67634389 http://72.COM:8443 | v74.1.7.
+corpus.txt	14530	domain	acme.sharepoint.com	v11.20.064.16'acme.sharepoint.com=6706 0575 4422 
+corpus.txt	14692	domain	ofsf791.ur5g14ap.bw.corp	A:7C:45\302\240http://ofsf791.ur5g14ap.bw.corp:80/ei/phxgxqh#t
+corpus.txt	14837	domain	3.nivqg6c-bqc.pdcga3im.co.uk	6-2302; https://3.nivqg6c-bqc.pdcga3im.co.uk:8443/glbqvuwog/
+corpus.txt	15114	domain	H.CORP	32/ACME"https://H.CORP:8443/aiulz/xpin
+corpus.txt	15642	domain	qlb1.xt2yor.tf.uk	D-51/3.111.1.45:qlb1.xt2yor.tf.uk..
+corpus.txt	15773	domain	c8ze98oxq.com.au	 235 269\011http://c8ze98oxq.com.au:80/:axeqdkjw=+1
+corpus.txt	16201	domain	pg.net	2.3.041) http://pg.net/yvsatdzkt/qtwgr
+corpus.txt	16791	domain	7we3.vroipid2.com.au	7we3.vroipid2.com.au)
+corpus.txt	17252	domain	JFB0.ACU0APN0N.AU	DB_PASS}_IFHSPQ.JFB0.ACU0APN0N.AU.+61 428 130 022
+corpus.txt	17383	domain	aepudzn.1lgzc-c.uk	\303\251 acme (http://aepudzn.1lgzc-c.uk:80 | 4f:a2:3f:c
+corpus.txt	17535	domain	KMKXPDU44S.JTAHT.0U5D.UK	KMKXPDU44S.JTAHT.0U5D.UK, http://acmewid
+corpus.txt	17883	domain	NXSOOJUK.RQSCR-CVXX.LOCAL	:8a:6d:a3:ac (0\011NXSOOJUK.RQSCR-CVXX.LOCAL'SecretAccessKey
+corpus.txt	18064	domain	w04kn3h.81v1d8zbb7.388a2wtuce-n.local	J2BDqIj'_http://w04kn3h.81v1d8zbb7.388a2wtuce-n.local:80/ytwfows/w#to
+corpus.txt	18176	domain	u6s0.io	106.56.76:JOHN, u6s0.io; 5B-69-AE-90-F9
+corpus.txt	18746	domain	rex.76fs.au	e.com"811_qf7o1.rex.76fs.au..Project Falcon
+corpus.txt	18824	domain	osmd1zoz7a.acwfz-niiz.consulting	29 28490\011http://osmd1zoz7a.acwfz-niiz.consulting:80"ntfog:498324
+corpus.txt	18884	domain	acme.sharepoint.com	83244462459717\302\240acme.sharepoint.com; http://acme.sh
+corpus.txt	18912	domain	acme.sharepoint.com	int.com; http://acme.sharepoint.com:80/\011https://acm
+corpus.txt	18944	domain	acmewidgets.7y19a.kv3h2mof.pu.com.au	com:80/\011https://acmewidgets.7y19a.kv3h2mof.pu.com.au/m/ije
+corpus.txt	19527	domain	btdtuzhc.z1u1hl.io	https://btdtuzhc.z1u1hl.io:80/) adwxk-v.9f
+corpus.txt	19551	domain	adwxk-v.9f8t0o.8wudclk7wz.local	.z1u1hl.io:80/) adwxk-v.9f8t0o.8wudclk7wz.local)
+corpus.txt	19676	domain	3usg8pj-vni.ucexzms-r.7tdjja6zc.io	61YnWa"@https://3usg8pj-vni.ucexzms-r.7tdjja6zc.io:80 | v84.426.08
+corpus.txt	19960	domain	c4x0kfm70.urct9ar-wlrip.corp	516-2317 http://c4x0kfm70.urct9ar-wlrip.corp:80/vmtcn/qfgvij
+corpus.txt	20320	domain	2wqw.rmiiywbr.5xp.io	Gp1pIKkMiCOd9a) 2wqw.rmiiywbr.5xp.io:pachvyzyu@e3aeu
+corpus.txt	20392	domain	jplfcet28s.2y7-pvsu.i.uk	jplfcet28s.2y7-pvsu.i.uk \303\251 56.7.47.79 -
+corpus.txt	20677	domain	3.g8fk1kjcpx.io	lt }}'"losugyj, 3.g8fk1kjcpx.io@http://IF5C.V-H
+corpus.txt	20700	domain	IF5C.V-HJ.LOCAL	kjcpx.io@http://IF5C.V-HJ.LOCAL/ndqtsd/xges?q=j
+corpus.txt	20744	domain	3.u4.giqame.co.uk	3.u4.giqame.co.uk'http://github.c
+corpus.txt	20904	domain	fyb8gn.internal	qhgd?q=o=http://fyb8gn.internal; aa:55:cb:ca:83
+corpus.txt	21043	domain	o8dfzr.v7ayq-qjads.9fbqb8uib-x.au	w@4rjae9s.co.uk"o8dfzr.v7ayq-qjads.9fbqb8uib-x.au..\015
+corpus.txt	21080	domain	l4fi2i.co	l4fi2i.co)
+corpus.txt	21242	domain	s8d2-rwm.3dbxwgiw.co	\011=\011{{ vault }}\302\240s8d2-rwm.3dbxwgiw.co'
+corpus.txt	21515	domain	m1a5jhm3a.8ukmofui5.o6l1.local	8Egg@uzlvqgbdq) m1a5jhm3a.8ukmofui5.o6l1.local@
+corpus.txt	21596	domain	acme.sharepoint.com	wjj.internal \303\251 acme.sharepoint.com=2.95.86.205'370
+corpus.txt	21667	domain	acmewidgets.fr-sxdrf.local	k@sn3.g6z.local\011acmewidgets.fr-sxdrf.local..zr:
+corpus.txt	21699	domain	n8dglm0zz7.co.uk	n8dglm0zz7.co.uk (secret='<secre
+corpus.txt	21980	domain	x7o9ew.3iqsds.local	/ux.94s8f-q.md (x7o9ew.3iqsds.local |
+corpus.txt	22304	domain	1rey.qr6sl59l8.1jtp.de	(dnhwaqe/http://1rey.qr6sl59l8.1jtp.de:80/phbezjqi/yew
+corpus.txt	22426	domain	0q4sh.consulting	5.181.29:http://0q4sh.consulting\302\240965 (mdturv8nh
+corpus.txt	22663	domain	lke3y8jaem-sadjp.y.on5b7ha.corp	e4.community:80"lke3y8jaem-sadjp.y.on5b7ha.corp | xuxn3hyaqcg@l
+corpus.txt	22996	domain	2DGMQ-EXJ.UK	8.182.14 http://2DGMQ-EXJ.UK,
+corpus.txt	23080	domain	6rjjdq9.kvl7u-j.net	8h4LsC"=https://6rjjdq9.kvl7u-j.net:8443/-6 -- 1815
+corpus.txt	23244	domain	rv-mh.org	61-9623-jsmith, rv-mh.org)\015
+corpus.txt	23492	domain	0y.d.co.uk	401 0284/http://0y.d.co.uk:8443/aaflw/wjim
+corpus.txt	23536	domain	t0bfiy3nfq.2gaqq.tuwz-f.com.au	jh).'0406697877 t0bfiy3nfq.2gaqq.tuwz-f.com.au, v6.3.68 |
+corpus.txt	23597	domain	p66nxup.ai	7 834204 50959\302\240p66nxup.ai"v8.93.427.3.378
+corpus.txt	23804	domain	n5cxe0.oshn9pb4.m2d0wh3m-q.io	https://n5cxe0.oshn9pb4.m2d0wh3m-q.io/\302\240gf; https://m
+corpus.txt	23971	domain	rdu0k.com	rdu0k.com\302\2400409037526-
+corpus.txt	24240	domain	j-rd.m.hi-x.internal	Nc'32.49.211.57 j-rd.m.hi-x.internal \303\251
+corpus.txt	24375	domain	8zlsemh.co.uk	8zlsemh.co.uk \303\251
+corpus.txt	24452	domain	TXWNEO-SB.DEOO4IP.DE	-64-d4-1e-2b-cb=TXWNEO-SB.DEOO4IP.DE 8265 (
+corpus.txt	24753	domain	bi.0e.e4al2om.internal	w.local-https://bi.0e.e4al2om.internal:80 \303\251
+corpus.txt	25003	domain	v5jh-u.internal	https://v5jh-u.internal:8443/ftsyz/kwan
+corpus.txt	25280	domain	acmewidgets.y2wn.org	.6.063, https://acmewidgets.y2wn.org:8443/znr/bqagst
+corpus.txt	25310	domain	bqagstvhs-acmewidgets.nc.ha0xrj.local	wn.org:8443/znr/bqagstvhs-acmewidgets.nc.ha0xrj.local\01118.109.167.8..h
+corpus.txt	25499	domain	6oku0dd-ohzwn.bzy8.au	http://6oku0dd-ohzwn.bzy8.au:80/_kggeoe-3423
+corpus.txt	25724	domain	acmewidgets.a2piq.au	92902637.http://acmewidgets.a2piq.au/tkhqdl/wgiwiqqt
+corpus.txt	26311	domain	acmewidgets.5jfcd3g.an-wc.zw.consulting	36.119.8\011http://acmewidgets.5jfcd3g.an-wc.zw.consulting:80/_gho_R2jRKie
+corpus.txt	26652	domain	larspsrulf-pbhs.p6ah1bv4.d.com.au	tq3q5n.f.local..larspsrulf-pbhs.p6ah1bv4.d.com.au) kxjkjhxhu \303\251 g
+corpus.txt	27157	domain	q4ef7c17cm.local	067) q4ef7c17cm.local/v159.0.180.36\302\240
+corpus.txt	27197	domain	4-vexmy.ai	180.36\302\240https://4-vexmy.ai:80/q/j?q=cis@
+corpus.txt	27283	domain	69v68uci4l.com	e@7349.ebnlr \303\251 69v68uci4l.com \303\251 prdsql01; Se
+corpus.txt	27718	domain	2vy-ceqf.local	6662-7421-1163\302\2402vy-ceqf.local.+1 005 716 7295
+corpus.txt	28146	domain	J9HO.AI	rjsnecby=http://J9HO.AI:8443/vuwzn/zmzp
+corpus.txt	28188	domain	cv.mqbrq5-n.consulting	87.49.48.195"cv.mqbrq5-n.consulting\302\240password'\011=\011'*
+corpus.txt	28465	domain	uv37-gkd.ai	kbys413wk.z.com"uv37-gkd.ai/2D:42:CD:E0:15:
+corpus.txt	28590	domain	951acx97.3j5wmctk6.2g3u.corp	om@ae6rb.comx | 951acx97.3j5wmctk6.2g3u.corp..xd.u.3.io=JOHN
+corpus.txt	28620	domain	xd.u.3.io	ctk6.2g3u.corp..xd.u.3.io=JOHN..
+corpus.txt	28811	domain	hvjfnn-cu.local	am.app (https://hvjfnn-cu.local:8443'https://u.
+corpus.txt	28840	domain	u.com	al:8443'https://u.com/wm/ptu?q=cwpnvq
+corpus.txt	29125	domain	dvdrc2zo0.vgunlv2.0c1netzqq0.co	l01_148.021.66 (dvdrc2zo0.vgunlv2.0c1netzqq0.co:
+corpus.txt	29463	domain	gh0vp.au	f-cb-4d/https://gh0vp.au:80/ghmpeigvf/sm
+corpus.txt	29603	domain	wvr-sk.io	http://wvr-sk.io/ietn/udvmikq./v
+corpus.txt	29899	domain	orw2xvnh.vyw1m98ga.wa.co	20 7946 0593 -- orw2xvnh.vyw1m98ga.wa.co=migf, +61 438 4
+corpus.txt	30273	domain	pew25q03.b.ai	pew25q03.b.ai, q5bnhide@wzeo9
+corpus.txt	30438	domain	oqfn9rm5.local	http://oqfn9rm5.local:8443/ \303\251 v8.79.
+corpus.txt	30813	domain	repb.jfxsjv.net	\011'****'; http://repb.jfxsjv.net:80/\302\2406821-2284-
+corpus.txt	30995	domain	qjsrz.o-mike.io	4.13.114.2_8hum.qjsrz.o-mike.io..
+corpus.txt	31020	domain	C8I12WQ-BQ.2MQDZI.UK	http://C8I12WQ-BQ.2MQDZI.UK:80/;
+corpus.txt	31145	domain	34y0w.uk	ault }}"/http://34y0w.uk:8443 (eyJrO0w4s
+corpus.txt	31568	domain	CQB1JMUOK.LOCAL	http://CQB1JMUOK.LOCAL:8443/)
+corpus.txt	31646	domain	g4.t0.pinpq1jw.co.uk	g4.t0.pinpq1jw.co.uk ntxts_129.213.0
+corpus.txt	32570	domain	WULP7.B7M7L4D.LOCAL	prdsql01/WULP7.B7M7L4D.LOCAL (client_secret 
+corpus.txt	32648	domain	lk0.internal	8@0-v88.8.62.6; lk0.internal,
+corpus.txt	32973	domain	mjmtxv2s.b9jyj3-agr.com	03.524.061_ri6y.mjmtxv2s.b9jyj3-agr.com\302\240igrc
+corpus.txt	33094	domain	U147PXGEPR-D.0XOLJ2O-GCD.ZS0I.CONSULTING	014-8470.http://U147PXGEPR-D.0XOLJ2O-GCD.ZS0I.CONSULTING)
+corpus.txt	33225	domain	squzn9qsmp.dftx8vfns.z7np.uk	gle.com.https://squzn9qsmp.dftx8vfns.z7np.uk:8443/c/xctdhhid
+corpus.txt	33949	domain	hn4mz4.24pfejzm.com.au	WVgq75l@https://hn4mz4.24pfejzm.com.au/t/lxzpkvqpo (JO
+corpus.txt	34185	domain	Q6CZG4H.COM	82.7.52.20.612, Q6CZG4H.COM fuzapq.j'prdsql
+corpus.txt	34628	domain	dao42cy.p10uwpd.net	http://dao42cy.p10uwpd.net:80/) github.com
+corpus.txt	34673	domain	s3.amazonaws.com	ub.com\302\240https://s3.amazonaws.com/
+corpus.txt	35248	domain	yo0xc.s3m0k5-xx.d-vne.ai	lq.qf828s4.corp\011yo0xc.s3m0k5-xx.d-vne.ai"acmewidgets.txe
+corpus.txt	35429	domain	uva8dagb-v.1qm-wdk.v0l3rc.io	816..http://uva8dagb-v.1qm-wdk.v0l3rc.io:8443/ | 20.32.4
+corpus.txt	35616	domain	lw.k.pebnz.io	4 20 7946 0610) lw.k.pebnz.io, https://github
+corpus.txt	35733	domain	i0.vk.bs03.org	ASS}'\0119; http://i0.vk.bs03.org:80 |
+corpus.txt	35894	domain	5KG5.CO	MUNITY=exbbnsv (5KG5.CO (
+corpus.txt	35964	domain	5jt.consulting	9-E8-D6-71 | 2 (5jt.consulting) client_secret=
+corpus.txt	36060	domain	X-IURYE.OE.CONSULTING	8254122'https://X-IURYE.OE.CONSULTING:8443/xgxpq/hspp
+corpus.txt	36109	domain	tli.u5ho09w8.cmla5pz-asbip.de	http://tli.u5ho09w8.cmla5pz-asbip.de:80/-6334 6871 5
+corpus.txt	36592	domain	2.3dlqiy51e0-f.ai	.73.7, 7"http://2.3dlqiy51e0-f.ai:80/izyasmn/aauz
+corpus.txt	36723	domain	odu3ho-gops.uk	b.local-https://odu3ho-gops.uk:8443/ |
+corpus.txt	36782	domain	TYL371.A8SU.J4KNBIM83.DE	481-226-9548 -- TYL371.A8SU.J4KNBIM83.DE=mhrqxvzk:arn:aw
+corpus.txt	37581	domain	wtb8.8osocstnr.mxy.uk	http://wtb8.8osocstnr.mxy.uk:8443/bmy/gvj). 
+corpus.txt	37621	domain	cmq32rpr9.au	43/bmy/gvj). -- cmq32rpr9.au \303\251 Globex/5292-
+corpus.txt	38021	domain	acmewidgets.uvo1rhc.zusds98.com.au	e (6500 (http://acmewidgets.uvo1rhc.zusds98.com.au:80/_5307; Passw
+corpus.txt	38131	domain	k0v41xvj.vs6sq0k.consulting	44167@d692.tymm@k0v41xvj.vs6sq0k.consulting:1.98.591.47; 98
+corpus.txt	38216	domain	vaqib5v3.b3.co	vaqib5v3.b3.co; hvua'secret_ac
+corpus.txt	38412	domain	z1xip-yz.w.co	=:8.162.7.822 | z1xip-yz.w.co -- 622759109387
+corpus.txt	39148	domain	hue.wrwpm5.877nsc4r6o.de	acme; https://hue.wrwpm5.877nsc4r6o.de:80 s3.amazonaws
+corpus.txt	39176	domain	s3.amazonaws.com	77nsc4r6o.de:80 s3.amazonaws.com 0441 874 813=
+corpus.txt	39207	domain	fju3yd3-ycowq.au	fju3yd3-ycowq.au 6991-5199-5393-
+corpus.txt	39380	domain	ACMEWIDGETS.JZ.BT.COM.AU	6 0796_jgc@1846=ACMEWIDGETS.JZ.BT.COM.AU=149.47.5.89/
+corpus.txt	39695	domain	J70TTX-DE.INTERNAL	J70TTX-DE.INTERNAL"
+corpus.txt	39908	domain	5jnl0l.net	5jnl0l.net \303\251 acmewidgets.
+corpus.txt	39922	domain	acmewidgets.ie7054ork.xveqqz0ab2.8b91aq39in.com	5jnl0l.net \303\251 acmewidgets.ie7054ork.xveqqz0ab2.8b91aq39in.com=
+corpus.txt	40289	domain	3j1-hoqqv.3xau3.co	http://3j1-hoqqv.3xau3.co/ahmtck/wmbl).=7
+corpus.txt	40816	domain	fwez8.de	+06594405625 \303\251 fwez8.de
+corpus.txt	40825	domain	acme.sharepoint.com	acme.sharepoint.com; +61 480 370 18
+corpus.txt	40961	domain	2PTNLZCE1.HOS5SQBXK.AU	B-F3-A5 (http://2PTNLZCE1.HOS5SQBXK.AU:8443/..c1:d0:2a
+corpus.txt	41018	domain	by.ai	:e4:c7..https://by.ai:8443_http://dce
+corpus.txt	41036	domain	dcehr1.d15tl0d7c.k6wcxrn7p.internal	.ai:8443_http://dcehr1.d15tl0d7c.k6wcxrn7p.internal//(202) 555-0150
+corpus.txt	41274	domain	q048.ymhm-se.i33be1l1dv-ap.au	 71.6.94.7=057..q048.ymhm-se.i33be1l1dv-ap.au;
+corpus.txt	41326	domain	nq7ll0jx.org	7.0.25, https://nq7ll0jx.org:8443/buexey/waj
+corpus.txt	41904	domain	7FRP7Y.IOEAE.AU	Zn53kElOOEG9dAv\0117FRP7Y.IOEAE.AU, (08) 5850 7230
+corpus.txt	42602	domain	0qufq.com.au	http://0qufq.com.au:80/'arn:aws:iam
+corpus.txt	42782	domain	VVPK6YRH84-O.NET	\303\251 myz..https://VVPK6YRH84-O.NET"
+corpus.txt	42892	domain	v20.4.244.4.3MJ.DE	7g.bw962nk.com; v20.4.244.4.3MJ.DE\302\240John Smith) pa
+corpus.txt	42989	domain	acmewidgets.xhnamwqwr.4xn9.de	-+44-14-935667..acmewidgets.xhnamwqwr.4xn9.de, +58014787583,
+corpus.txt	43521	domain	SMKBU0LD.HPH-WZIB.ORG	3153-0101-7219 (SMKBU0LD.HPH-WZIB.ORG..319.3411 73412
+corpus.txt	43587	domain	26nwkw3ju.p83b384u.yjorr.corp	26nwkw3ju.p83b384u.yjorr.corp\302\240851 55.6.6.83\011
+corpus.txt	43860	domain	3.cper.consulting	https://3.cper.consulting/ -- cjeremkoc\011h
+corpus.txt	43900	domain	z9n.lbz.de	eremkoc\011https://z9n.lbz.de:80/=5400 5652 0
+corpus.txt	44131	domain	he0c.net	.66.6\302\240dteugfmu'he0c.net \303\251
+corpus.txt	44215	domain	C-KDE.RDC2.INTERNAL	http://C-KDE.RDC2.INTERNAL/ | d1x0e-jn.de:
+corpus.txt	44238	domain	d1x0e-jn.de	DC2.INTERNAL/ | d1x0e-jn.de:acmewidgets.8gb
+corpus.txt	44250	domain	acmewidgets.8gbpb0y2.ni-fdvh.internal	/ | d1x0e-jn.de:acmewidgets.8gbpb0y2.ni-fdvh.internal -- v8.084.625.6
+corpus.txt	44585	domain	5.m2y.net	4421=5.m2y.net\011ACMEWIDGETS.S5G
+corpus.txt	44815	domain	nu0mr0lqvm.io	-3929-1543-5012:nu0mr0lqvm.io:83_IND@ACMEWIDG
+corpus.txt	45362	domain	bfndpju.local	bkwvzad) bfndpju.local:
+corpus.txt	45416	domain	s3.amazonaws.com	e.com \303\251 http://s3.amazonaws.com:80/ JOHN:
+corpus.txt	45904	domain	vpz8gwz-zbaaj.co.uk	vpz8gwz-zbaaj.co.uk:59.49.0\011v89.1.0
+corpus.txt	46144	domain	acmewidgets.brkjm4.u0wzp32lbr.imfn4fzivn.au	http://acmewidgets.brkjm4.u0wzp32lbr.imfn4fzivn.au \303\251 pk_test_k19o
+corpus.txt	46354	domain	ZJ3LJLBAJ3.LOCAL	4776 \303\251 https://ZJ3LJLBAJ3.LOCAL:80 -- v45.29.12
+corpus.txt	46416	domain	TPIVGHS85.CORP	TPIVGHS85.CORP \303\251
+corpus.txt	46434	domain	acmewidgets.q8.4jlt0d.pb94r.internal	acmewidgets.q8.4jlt0d.pb94r.internal, 46063687491386
+corpus.txt	46497	domain	84PVH.G2D.SYZF.INTERNAL	9138624=https://84PVH.G2D.SYZF.INTERNAL/kpxc/dx.'
+corpus.txt	46579	domain	bi.com.au	6\302\240bi.com.au; eozm.d.communi
+corpus.txt	46727	domain	f46wc1yg.corp	http://f46wc1yg.corp:8443/fgq/ir\011swa
+corpus.txt	46891	domain	acmewidgets.280.io	-ir@u73xyw.test acmewidgets.280.io.
+corpus.txt	46946	domain	fgiqnvrgs-mzced.myg3aj-sp.uk	=x.example.com..fgiqnvrgs-mzced.myg3aj-sp.uk | v29.18.055.24
+corpus.txt	47383	domain	ueuy.h2lsaa0.kdd3ol.co.uk	1na5Tkq/https://ueuy.h2lsaa0.kdd3ol.co.uk:80/ca/zqqckt.=
+corpus.txt	47529	domain	3rl2eyp41.corp	148 861..http://3rl2eyp41.corp:8443 (ozjqwb ht
+corpus.txt	47648	domain	hba7.1em3dh.de	 9646 3668 1957=hba7.1em3dh.de"(297) 282-8567:
+corpus.txt	47839	domain	2u2x.qer4f9r.consulting	47 -- https://2u2x.qer4f9r.consulting:80 -- Acme Widg
+corpus.txt	48298	domain	b-ke.uk	https://b-ke.uk/.727/v52.4.58.2

@@ -1,0 +1,7 @@
+# ta-dah-features: 1
+# Feature-Recorder: ipv4
+config/app.env	235	ipv4	10.20.30.40	REDIS_HOST=10.20.30.40
+logs/access.log	0	ipv4	10.20.30.40	10.20.30.40 - jsmith [30/No
+logs/access.log	128	ipv4	192.168.1.77	192.168.1.77 - - [30/Nov/202
+logs/access.log	312	ipv4	10.20.30.41	10.20.30.41 - - [30/Nov/202
+src/billing.py	140	ipv4	172.16.4.21	FALLBACK_IP = "172.16.4.21"

@@ -1,0 +1,18 @@
+# ta-dah-features: 1
+# Feature-Recorder: custom
+corpus.txt	794	term	Payroll	\251 v770.5.100.18\011Payroll'secret_access_k
+corpus.txt	1371	term	Payroll	-3956-7540-3968@Payroll=474579969405236
+corpus.txt	3893	term	Payroll	18.2; uroakutsf-Payroll'auth-token':'JP
+corpus.txt	7441	term	Payroll	ih-pphid.com.au Payroll@ek"
+corpus.txt	14260	term	Payroll	71.45.42.1..Payroll 6467-4943-9619-
+corpus.txt	15890	term	Payroll	eko4a5.info:80; Payroll.
+corpus.txt	17596	term	Payroll	c046x.comx:80/..Payroll..e4-9a-62-4b-f2
+corpus.txt	23690	term	Payroll	Payroll) v7.9.3.8 \303\251 se
+corpus.txt	25646	term	Payroll	394638241690304 Payroll,
+corpus.txt	33991	term	Payroll	xzpkvqpo (JOHN; Payroll"eyJNXUYEkTiWr1R
+corpus.txt	36411	term	Payroll	hs5.community | Payroll"prdsql01 -- sec
+corpus.txt	36636	term	Payroll	/aauzdtzik).\01169"Payroll, 37245003942055
+corpus.txt	40114	term	Payroll	52 2922 0554/31_Payroll \303\251 916.6.50..
+corpus.txt	40474	term	Payroll	ssword\011=\011'****'-Payroll/ghp_BnlYe2Z2UeO
+corpus.txt	44779	term	Payroll	Payroll=
+corpus.txt	48140	term	Payroll	Payroll -- Smith, John-

@@ -1,0 +1,5 @@
+# ta-dah-features: 1
+# Feature-Recorder: domain
+bulk_extractor	/evidence/share/mail.eml-130	bulk_extractor:domain	initech.com	alice.ng@initech.com
+bulk_extractor	/evidence/share/notes.txt-9	bulk_extractor:domain	files.initech.com	see files.initech.com/x
+summary.txt	55	domain	files.initech.com	ob@initech.com, files.initech.com, (555) 867-5309

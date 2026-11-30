@@ -1,0 +1,7 @@
+# BANNER FILE NOT PROVIDED (-b option)
+# BULK_EXTRACTOR-Version: 2.1.1
+# Feature-Recorder: ccn
+# Filename: /evidence/share
+# Feature-File-Version: 1.1
+/evidence/share/pay.csv-12	4556737586899855	,4556737586899855,
+/evidence/share/pay.csv-40	4111111111111112	,4111111111111112,

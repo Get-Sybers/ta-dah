@@ -1,0 +1,10 @@
+# ta-dah-features: 1
+# Feature-Recorder: location
+corpus.txt	1210	term	Springfield	qz.+85976917792/Springfield.v138.9.053.8, b
+corpus.txt	5987	term	Springfield	v99.1.8.102-Springfield \303\251
+corpus.txt	15585	term	Springfield	100 2475 7937 | Springfield-
+corpus.txt	20446	term	Springfield	Springfield v9.7.1.243@4460
+corpus.txt	26846	term	Springfield	12.158.15.93.Springfield) 87:EA:42:DA:81
+corpus.txt	27828	term	Springfield	 4755 5090 4647/Springfield/+92945909020 --
+corpus.txt	33385	term	Springfield	mazonaws.com -- Springfield:pwd = "****" --
+corpus.txt	36753	term	Springfield	Springfield@

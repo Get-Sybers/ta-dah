@@ -1,0 +1,25 @@
+# ta-dah-features: 1
+# Feature-Recorder: bearer_token
+corpus.txt	296	bearer_token	xCNopcN.soo2s.knQ--KE9PDXl+-PO_j+=	1cx5.org.Bearer xCNopcN.soo2s.knQ--KE9PDXl+-PO_j+= (v80.51.5.2_
+corpus.txt	539	bearer_token	.sO6MrXzOeJGErg9y3JkOBid0szT/qyff9_gpz	14 3630..Bearer .sO6MrXzOeJGErg9y3JkOBid0szT/qyff9_gpz@3ea7.yabj8ars04
+corpus.txt	3618	bearer_token	ZheUQ6bhfZpUS-VlQZu2cmaPT0tp2g	6c-3f-68=Bearer ZheUQ6bhfZpUS-VlQZu2cmaPT0tp2g
+corpus.txt	5403	bearer_token	DlVDc4/SJCUn47nbz0fMZEYBbEhN5Bdmadx-1g=	Bearer DlVDc4/SJCUn47nbz0fMZEYBbEhN5Bdmadx-1g=.Smith, John) ac
+corpus.txt	6362	bearer_token	M4m_CD.-rn/jLe~bbNwu398V3==	/i.co.uk.Bearer M4m_CD.-rn/jLe~bbNwu398V3==@yi_T8QUUYINP.CO
+corpus.txt	8318	bearer_token	97ApKDhgg37PiRDHAW98iq.zbr7m+yv8==	ple.com (Bearer 97ApKDhgg37PiRDHAW98iq.zbr7m+yv8==)
+corpus.txt	13435	bearer_token	h1gkNHcUwad5X/S~6H~T_Kc_TkG==	8.38.88) Bearer h1gkNHcUwad5X/S~6H~T_Kc_TkG==.Bearer b0bEHIdW
+corpus.txt	13472	bearer_token	b0bEHIdWB5X~n5I6NF7gqt2AtN58R===	Kc_TkG==.Bearer b0bEHIdWB5X~n5I6NF7gqt2AtN58R===175.79.6.241\302\240+5
+corpus.txt	15440	bearer_token	A9vobDVLyHk~4Fza-Po_piquc-.HMRxfB=	Bearer A9vobDVLyHk~4Fza-Po_piquc-.HMRxfB=/4025-5178-3359-
+corpus.txt	18273	bearer_token	Xh4aR2QMDbFO5dukxIXvE0YV-vD0ngg	ult }}') Bearer Xh4aR2QMDbFO5dukxIXvE0YV-vD0ngg +44 20 7946 039
+corpus.txt	19813	bearer_token	Mv2WRTOv5D_-5SqhTdhhF_G+xXP_N/4t-428-3124	vault }}_Bearer Mv2WRTOv5D_-5SqhTdhhF_G+xXP_N/4t-428-3124 \303\251 v6.92.195.4\302
+corpus.txt	22224	bearer_token	p25Z8Z_shaMBnLT//EbqHDtJ+ysAbQe/W+JosW	.57.6.4, Bearer p25Z8Z_shaMBnLT//EbqHDtJ+ysAbQe/W+JosW\01152.252.4.123:Sm
+corpus.txt	23342	bearer_token	VSzuvWIyMcNVHm5ijk/+SV.2PyNAO1RL23==	urt.comx Bearer VSzuvWIyMcNVHm5ijk/+SV.2PyNAO1RL23==@v-fvwcyl@UP6HWI
+corpus.txt	25057	bearer_token	t2v/JtHarN5JYAYCVHq019Hh~Cze~+~_T=	.800.861.Bearer t2v/JtHarN5JYAYCVHq019Hh~Cze~+~_T=0qb_ph@mail.goog
+corpus.txt	27770	bearer_token	SX/c2EFUaBXGKATymA+E5ipzsm07_ns7Jjh3/	2.029.95'Bearer SX/c2EFUaBXGKATymA+E5ipzsm07_ns7Jjh3/
+corpus.txt	31447	bearer_token	VtKPStVeW11nr0Zg_y8nimOW.4RAGW=	325 2782-Bearer VtKPStVeW11nr0Zg_y8nimOW.4RAGW= -- v254.22.9.03
+corpus.txt	32343	bearer_token	1k+D4ABl~adQ.w3GEtPgYE+TKpBH	316 6568_Bearer 1k+D4ABl~adQ.w3GEtPgYE+TKpBH \303\251 90:bf:97:b7:
+corpus.txt	35343	bearer_token	oMPrVF9E+KPQ2_bsaFwzDT+natn1B=	Bearer oMPrVF9E+KPQ2_bsaFwzDT+natn1B=-+44-74-383997\302\240
+corpus.txt	36863	bearer_token	O4_w1ljFZ_ppH-fZ4oPCAF	gbnhb -- Bearer O4_w1ljFZ_ppH-fZ4oPCAF"92, ghp_6s8pcmX
+corpus.txt	42660	bearer_token	xxiZd1skLTR4XwHlSMzqY==	:role/yc.Bearer xxiZd1skLTR4XwHlSMzqY==\0110453 761 813; 3
+corpus.txt	42827	bearer_token	DEiafQ5/cTFXZ1prY.~FNBc8UJK.PAiD=	Bearer DEiafQ5/cTFXZ1prY.~FNBc8UJK.PAiD= (ha+wzgr@34am03
+corpus.txt	44743	bearer_token	a5nb69S0WG/UnrZ-8wDWv9jxE_.z3oehN=	th, John\011Bearer a5nb69S0WG/UnrZ-8wDWv9jxE_.z3oehN=:
+corpus.txt	48012	bearer_token	Rx7_b2-1Zqxl.2kGA~k30L8UzHO5DL	L4I0ooj) Bearer Rx7_b2-1Zqxl.2kGA~k30L8UzHO5DL (2379, 3 |

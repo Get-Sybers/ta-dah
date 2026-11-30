@@ -1,0 +1,4 @@
+# ta-dah-features: 1
+# Feature-Recorder: credit_card
+bulk_extractor	/evidence/share/pay.csv-12	bulk_extractor:ccn	4556737586899855	,4556737586899855,
+summary.txt	104	credit_card	4556737586899855	card 4556737586899855 mac 00:1b:44:11

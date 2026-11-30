@@ -1,0 +1,7 @@
+# ta-dah-features: 1
+# Feature-Recorder: phone
+data/customers.csv	66	phone_intl_spaced	+61 412 345 678	acmewidgets.com,+61 412 345 678,4556 7375 8689 
+data/customers.csv	223	phone_au_mobile	0412 345 679	-supplies.co.uk,0412 345 679,378282246310005
+docs/onboarding.md	83	phone_intl_spaced	+61 412 345 678	cmewidgets.com, +61 412 345 678).
+docs/onboarding.md	261	phone_au_landline	(07) 3123 4567	.com.au>, phone (07) 3123 4567.
+docs/onboarding.md	421	phone_us	415-555-2671	. no wait, call 415-555-2671.

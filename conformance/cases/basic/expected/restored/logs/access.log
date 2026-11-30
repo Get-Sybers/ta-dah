@@ -1,0 +1,4 @@
+10.20.30.40 - jsmith [30/Nov/2026:10:00:01 +0000] "GET /Falcon/report HTTP/1.1" 200 512 "https://intranet.acmewidgets.com/home"
+192.168.1.77 - - [30/Nov/2026:10:00:02 +0000] "POST /login HTTP/1.1" 302 0 "-" client_mac=3C:22:FB:0A:1B:2C
+127.0.0.1 - - [30/Nov/2026:10:00:03 +0000] "GET /health HTTP/1.1" 200 2 "-"
+10.20.30.41 - - [30/Nov/2026:10:00:04 +0000] "GET /status HTTP/1.1" 200 2 "-" host=acme-files.s3.amazonaws.com

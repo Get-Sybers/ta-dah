@@ -1,0 +1,15 @@
+# ta-dah-features: 1
+# Feature-Recorder: domain
+config/app.env	73	domain	billing.acmewidgets.com	APP_URL=https://billing.acmewidgets.com/login
+config/app.env	111	domain	prdsql01.corp.acmewidgets.com	DB_HOST=prdsql01.corp.acmewidgets.com
+config/app.env	258	domain	mail.acmewidgets.com	SMTP_RELAY=mail.acmewidgets.com
+docs/edge-cases.txt	6	domain	acmewidgets.com	Visit acmewidgets.com. Or AcmeWidgets
+docs/edge-cases.txt	150	domain	s3.amazonaws.com	Endpoints: s3.amazonaws.com, sts.ap-southea
+docs/edge-cases.txt	168	domain	sts.ap-southeast-2.amazonaws.com	.amazonaws.com, sts.ap-southeast-2.amazonaws.com and svc.cluster
+docs/edge-cases.txt	638	domain	acmewidgets.com	\134jsmith\134Desktop\134acmewidgets.com\134notes.txt
+docs/onboarding.md	561	domain	wiki.acmewidgets.com	wiki at https://wiki.acmewidgets.com/Falcon.
+docs/onboarding.md	666	domain	vpn.acmewidgets.com	VPN: vpn.acmewidgets.com (fallback 203.0
+logs/access.log	97	domain	intranet.acmewidgets.com	00 512 "https://intranet.acmewidgets.com/home"
+logs/access.log	395	domain	acme-files.s3.amazonaws.com	 200 2 "-" host=acme-files.s3.amazonaws.com
+src/billing.py	92	domain	api.acmewidgets.com	_API = "https://api.acmewidgets.com/v2/invoices"
+src/billing.py	564	domain	prdweb02.corp.acmewidgets.com	eturn {"host": "prdweb02.corp.acmewidgets.com", "amount": amo

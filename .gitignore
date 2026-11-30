@@ -1,0 +1,10 @@
+# ta-dah workspaces hold REAL sensitive values and the reversible mapping.
+# Never commit them.
+.tadah/
+*.tadah/
+
+# build outputs
+executors/go/tadah
+executors/go/tadah.exe
+__pycache__/
+*.pyc

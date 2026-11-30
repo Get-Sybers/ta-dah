@@ -1,0 +1,62 @@
+{
+ "tokens": [
+  {
+   "auth_token": "mockauth0001",
+   "id": "mocktoken0001",
+   "kind": "aws_keys",
+   "manage_url": "SERVER/nest/manage/mockauth0001/mocktoken0001",
+   "memo": "ta-dah canary (aws_keys)",
+   "server": "SERVER",
+   "values": {
+    "aws_access_key_id": "AKIA-MOCK-000001",
+    "aws_secret_access_key": "mock-canary-secret-000001",
+    "region": "us-east-2"
+   }
+  },
+  {
+   "auth_token": "mockauth0002",
+   "id": "mocktoken0002",
+   "kind": "dns",
+   "manage_url": "SERVER/nest/manage/mockauth0002/mocktoken0002",
+   "memo": "ta-dah canary (dns)",
+   "server": "SERVER",
+   "values": {
+    "hostname": "mocktoken0002.canarytokens.invalid"
+   }
+  },
+  {
+   "auth_token": "mockauth0003",
+   "id": "mocktoken0003",
+   "kind": "web",
+   "manage_url": "SERVER/nest/manage/mockauth0003/mocktoken0003",
+   "memo": "release 42",
+   "server": "SERVER",
+   "values": {
+    "token_url": "http://canarytokens.invalid/static/mocktoken0003/index.html"
+   }
+  },
+  {
+   "auth_token": "mockauth0004",
+   "id": "mocktoken0004",
+   "kind": "smtp",
+   "manage_url": "SERVER/nest/manage/mockauth0004/mocktoken0004",
+   "memo": "ta-dah canary (smtp)",
+   "server": "SERVER",
+   "values": {
+    "unique_email": "mocktoken0004@canarytokens.invalid"
+   }
+  },
+  {
+   "auth_token": "mockauth0005",
+   "id": "mocktoken0005",
+   "kind": "smtp",
+   "manage_url": "SERVER/nest/manage/mockauth0005/mocktoken0005",
+   "memo": "ta-dah canary (smtp)",
+   "server": "SERVER",
+   "values": {
+    "unique_email": "mocktoken0005@canarytokens.invalid"
+   }
+  }
+ ],
+ "version": 1
+}

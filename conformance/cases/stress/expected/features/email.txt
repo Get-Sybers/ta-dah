@@ -1,0 +1,165 @@
+# ta-dah-features: 1
+# Feature-Recorder: email
+corpus.txt	72	email	1hc5yv-kisa@acmewidgets.z5fpjwayr.ntk.io	73.2.184.102 -- 1hc5yv-kisa@acmewidgets.z5fpjwayr.ntk.io.2 (
+corpus.txt	660	email	MONEIL@ACME.SHAREPOINT.COM	mjm4pzwVJ2rD8c\302\240MONEIL@ACME.SHAREPOINT.COM/
+corpus.txt	688	email	pjkpjd_nrdb@jj.997w8cc0s-kmi.info	pjkpjd_nrdb@jj.997w8cc0s-kmi.info\011ACME:4) 2.0.1.2
+corpus.txt	1399	email	b.pfz@acmewidgets.l1h0uvv93.w07n6w-rk.dhr0ei.local	799694052363 -- b.pfz@acmewidgets.l1h0uvv93.w07n6w-rk.dhr0ei.local:
+corpus.txt	1466	email	4A-PZ7FVR_GA@KZQ07.ZIP	4A:93:64:86:C7:4A-PZ7FVR_GA@KZQ07.ZIP\011yxxjkiaa, JSMIT
+corpus.txt	1499	email	JSMITH@WBTIU6G.K622.Y0IPU3-RCGL.CO.UK	7.ZIP\011yxxjkiaa, JSMITH@WBTIU6G.K622.Y0IPU3-RCGL.CO.UK\302\240github_pat_5nD
+corpus.txt	1720	email	jbixcoonb@lh-ul.4myr.au	jbixcoonb@lh-ul.4myr.au\302\240+44 20 7946 03
+corpus.txt	1901	email	admin@hr9grvbz3q.au	admin@hr9grvbz3q.au +44-17-276894 |
+corpus.txt	1965	email	2pa_l@acmewidgets.tkpn1.com.au	2pa_l@acmewidgets.tkpn1.com.au, v12.63.5.4) ht
+corpus.txt	2038	email	r0hobxe.s@acmewidgets.vt.y.uk	.5nre0.com:80/\302\240r0hobxe.s@acmewidgets.vt.y.uk/pk_test_1ymSh2f
+corpus.txt	2200	email	7BA5V_TVWT@D6MHBHM3TP-XH.APP	c7-68-ef-c4-e1\302\2407BA5V_TVWT@D6MHBHM3TP-XH.APP@paccs
+corpus.txt	2411	email	mli3phut-ma@BZQ-JVBHS.31DSDORLR0.LOCAL	D0-7F-76-B8-15) mli3phut-ma@BZQ-JVBHS.31DSDORLR0.LOCAL'62-c8-87-0e-d1-
+corpus.txt	2815	email	wdln.rfw@hcr1bm.xhzo.ym-yjsnd.consulting	7306 (PRDSQL01 (wdln.rfw@hcr1bm.xhzo.ym-yjsnd.consulting-
+corpus.txt	2971	email	7372IIU_GENF@ACMEWIDGETS.T8-K.DH9B.ORG	7372IIU_GENF@ACMEWIDGETS.T8-K.DH9B.ORG | github_pat_dO
+corpus.txt	4051	email	2w5yi.rbxw@fk.0kq8q17s.com-n4gf2mhi4.kan2tydp.corp	d\011=\011"<secret>"; 2w5yi.rbxw@fk.0kq8q17s.com-n4gf2mhi4.kan2tydp.corp;\015
+corpus.txt	4936	email	support@h16qhe.5ke0q1nz.3j.io	92=support@h16qhe.5ke0q1nz.3j.io
+corpus.txt	5100	email	zc_dftjgu@acme.sharepoint.com	.584, prdsql01\302\240zc_dftjgu@acme.sharepoint.com -- 16.39.75.5:p
+corpus.txt	5186	email	ZCFUU4.UMAWJ@2OA4Z.H.APP	+61 412 278 210"ZCFUU4.UMAWJ@2OA4Z.H.APP, +44 20 7946 04
+corpus.txt	5486	email	lra78-ybm@9s-db.der3.r8edhc9mj6-sm.app	ACME/lra78-ybm@9s-db.der3.r8edhc9mj6-sm.app..moneil@V6M39.A
+corpus.txt	5524	email	..moneil@V6M39.AU	8edhc9mj6-sm.app..moneil@V6M39.AU/ghp_ytB4RFl5NYI
+corpus.txt	6181	email	42rgojlgxbc@8nzlboagq6-mst.au	os\303\251 \303\201lvarez | 42rgojlgxbc@8nzlboagq6-mst.au (8B-1E-D3-D4-F8
+corpus.txt	6701	email	51_swp-kbbm@qv0rsyt.fg4vg.kxipkw0n33-of.uk	F5-E5-42-77-3B; 51_swp-kbbm@qv0rsyt.fg4vg.kxipkw0n33-of.uk\302\240vongbc@jgkwfol
+corpus.txt	6745	email	vongbc@jgkwfolxv.ozf-ge.ool3t2f1u.com	ipkw0n33-of.uk\302\240vongbc@jgkwfolxv.ozf-ge.ool3t2f1u.com:ACME,\015
+corpus.txt	6897	email	bxl8_jukbi@ufoi.consulting	bxl8_jukbi@ufoi.consulting \303\251 7, Acme Widg
+corpus.txt	7182	email	f7z6225my.py@6km.0l6a177.o.net	f7z6225my.py@6km.0l6a177.o.net.249.131.1.9_arn
+corpus.txt	8354	email	31i4-zzis@w.iyxjc.tncg8.community	31i4-zzis@w.iyxjc.tncg8.community\302\24037678953446719
+corpus.txt	8519	email	9PGWJKU_LUHOR@DJOIWIDV.EK.LMRKB3.COM	vso3LoaaqDPKU8Y 9PGWJKU_LUHOR@DJOIWIDV.EK.LMRKB3.COM (54y-q.ih6x-ko.
+corpus.txt	8629	email	62kfeypy@75.wfwbczjr.lc.co	62kfeypy@75.wfwbczjr.lc.co |
+corpus.txt	9463	email	ivwov-nnqrt@f39.lcgxalr.2bgh.md	ivwov-nnqrt@f39.lcgxalr.2bgh.md --
+corpus.txt	9896	email	zy9010+feq@ZO8H2.ES2QE3H.APP	 (03) 3140 4766:zy9010+feq@ZO8H2.ES2QE3H.APP@
+corpus.txt	9946	email	noreply@htp87dkfcy.fdi.95.consulting	noreply@htp87dkfcy.fdi.95.consulting"Acme Widgets.
+corpus.txt	10111	email	8@hqrjzovee.pwd	88 612425 42669"8@hqrjzovee.pwd' = 'Hk' (
+corpus.txt	10282	email	bd4420-dlpp@x.example.com	 4396 2610 4599 bd4420-dlpp@x.example.com --
+corpus.txt	10499	email	OR+JWH@QXWR03F6K3-P.ZVSFSEHZ8.COM	-21-b0-20-83-0d=OR+JWH@QXWR03F6K3-P.ZVSFSEHZ8.COM/c7-10-c6-d5-f9-
+corpus.txt	10616	email	sugtw49m.p@p9.md	05\302\24082.2.87.5 | sugtw49m.p@p9.md;
+corpus.txt	10792	email	cw31q.fo-op.ai-zhoe@b6ni.0-fn.h9-bfl.consulting	3.99.58; http://cw31q.fo-op.ai-zhoe@b6ni.0-fn.h9-bfl.consulting.m \303\251 4666 5410 
+corpus.txt	10878	email	2jqvwp-bo@mn6.8ggj6ehf8z-srfbx.corp	80\302\240fbcxmxis -- 2jqvwp-bo@mn6.8ggj6ehf8z-srfbx.corp;
+corpus.txt	11201	email	gzkwlac..piw+qrvmsx@sbc48l.info	au/gnp/uyltet?q=gzkwlac..piw+qrvmsx@sbc48l.info-v039.878.109"ht
+corpus.txt	11369	email	0yua5ww-yy@M.0-KR.7-TCK.AI	3:v5.42.63.146) 0yua5ww-yy@M.0-KR.7-TCK.AI..68.101.0.79"
+corpus.txt	11531	email	4wroqu_g@z.o8vt.r-pbkze.comx	c0k18.co.uk\302\2404wroqu_g@z.o8vt.r-pbkze.comx
+corpus.txt	11941	email	msx+bvoxo@acmewidgets.5ai8izp5wt.ca.co	44 20 7946 0133@msx+bvoxo@acmewidgets.5ai8izp5wt.ca.co'
+corpus.txt	12696	email	jsmith@github.com	jsmith@github.com@
+corpus.txt	12910	email	g+i@j6vd1ejryv.vkl0t8.com.au	ntxxzdix/als. | g+i@j6vd1ejryv.vkl0t8.com.au 408796619902588
+corpus.txt	13291	email	150.4.212.7@HAGEGLE8U.LOCAL	150.4.212.7@HAGEGLE8U.LOCAL) http://6d0ljt.
+corpus.txt	13563	email	349876810379191_EMBJ.VB@YUUA-OJAQ.G.12F5M8XJOQ.DEV	349876810379191_EMBJ.VB@YUUA-OJAQ.G.12F5M8XJOQ.DEV\011+1 293 614 4802
+corpus.txt	13659	email	dl-zeos@acmewidgets.60.uk	 (acme_5.71.3.9@dl-zeos@acmewidgets.60.uk/
+corpus.txt	14220	email	u-sgyrzsmo@QSUTWA.B6ZVZE.DE	:df:8a:b9\011lgzjh u-sgyrzsmo@QSUTWA.B6ZVZE.DE
+corpus.txt	14570	email	YXPM4Z.QODWQBO@TQ092.BL.7CD2205L.COM.AU	YXPM4Z.QODWQBO@TQ092.BL.7CD2205L.COM.AU EA:A0:51:34:83;
+corpus.txt	16083	email	5n9eg-hcfh@ibwsycf-ycu.szjlubvh.comx	wqtxt\011dbksxzdp (5n9eg-hcfh@ibwsycf-ycu.szjlubvh.comx | f3-e4-38-f6-3
+corpus.txt	16274	email	3it3558s-smn@acmewidgets.3irve.83vapvraqg-qx.community	:1A -- w (95 -- 3it3558s-smn@acmewidgets.3irve.83vapvraqg-qx.community@
+corpus.txt	16342	email	a.trcvvqqv@acmewidgets.os.md	v13.56.6.84\011a.trcvvqqv@acmewidgets.os.md
+corpus.txt	16525	email	YR1+JYBDC@9JX7LQ-XEN.6T3C7B9J2.CORP	***_v152.12.2.8\011YR1+JYBDC@9JX7LQ-XEN.6T3C7B9J2.CORP=
+corpus.txt	16734	email	r.hfa@e3o3wa.8o01qx0o.uk	62.186.2.053 -- r.hfa@e3o3wa.8o01qx0o.uk_69.25.57.072-+1
+corpus.txt	17054	email	bcj1dsc@ACMEWIDGETS.ROP3O.3PVA3D8.AU.9umfa.ge0dujqf8z.l9qr-kywe.co.uk	WeHz7jHTm1gF \303\251 bcj1dsc@ACMEWIDGETS.ROP3O.3PVA3D8.AU.9umfa.ge0dujqf8z.l9qr-kywe.co.uk/client_secret: 
+corpus.txt	17287	email	41y4lum.ly@4basel5jsf.fmfo7-tpioc.co.uk	61 428 130 022; 41y4lum.ly@4basel5jsf.fmfo7-tpioc.co.uk (jsmith --\015
+corpus.txt	17339	email	JOHN.SMITH@S3.AMAZONAWS.COM	JOHN.SMITH@S3.AMAZONAWS.COM \303\251 acme (http:/
+corpus.txt	18711	email	t+gegrzi@mail.google.com	rQlqUCf8qUOOxg\302\240t+gegrzi@mail.google.com"811_qf7o1.rex.7
+corpus.txt	19080	email	cyn_v41.126.0.68@0y4zxj.md	cyn_v41.126.0.68@0y4zxj.md'341631650260862
+corpus.txt	19126	email	b0gxf3c+yssz@acmewidgets.tqs.c57qmog.kvttz.py	631650260862 \303\251 b0gxf3c+yssz@acmewidgets.tqs.c57qmog.kvttz.py
+corpus.txt	19172	email	D65YLUFJLQ@PNB.ZPPP.XUG-HLR.NET	D65YLUFJLQ@PNB.ZPPP.XUG-HLR.NET_
+corpus.txt	19882	email	vc.g@8p5g6nqt4.mp0pmj.wtmzxcku.com.au	5.4\302\240ykeshswh | vc.g@8p5g6nqt4.mp0pmj.wtmzxcku.com.au.
+corpus.txt	20341	email	pachvyzyu@e3aeu-l.z92jyo469.6kdoprytnx.internal	rmiiywbr.5xp.io:pachvyzyu@e3aeu-l.z92jyo469.6kdoprytnx.internal \303\251
+corpus.txt	20474	email	ek-unfrms@13l.9.com.au	v9.7.1.243@4460@ek-unfrms@13l.9.com.au; auth-token': '
+corpus.txt	21015	email	7vax8hs4-jqqw@4rjae9s.co.uk	 \303\251 180.3.42.76 7vax8hs4-jqqw@4rjae9s.co.uk"o8dfzr.v7ayq-qj
+corpus.txt	21368	email	ud7+gvsys@mail.google.com	ud7+gvsys@mail.google.com:0413229696 \303\251 s
+corpus.txt	21547	email	5jiu1iv-zbhyxg@ivs7.0m2dbmol.73wjwjj.internal	5jiu1iv-zbhyxg@ivs7.0m2dbmol.73wjwjj.internal \303\251 acme.sharepo
+corpus.txt	21645	email	o56cfak@sn3.g6z.local	70991307033219\302\240o56cfak@sn3.g6z.local\011acmewidgets.fr-
+corpus.txt	22018	email	bgtbq6o_qqzjp@3mrezhb.y.local	v11.27.201.240) bgtbq6o_qqzjp@3mrezhb.y.local_11.6.6.51:clien
+corpus.txt	22080	email	qy_pzpoq@1rdhcxemp.uk	qy_pzpoq@1rdhcxemp.uk,
+corpus.txt	22384	email	jsmith@Z9J04KCZ.K.PY	v76.150.21.162\011jsmith@Z9J04KCZ.K.PY"
+corpus.txt	22587	email	6muusvwnj@0rcaa.ai	TY:8443/ (JOHN (6muusvwnj@0rcaa.ai (08) 5135 1834.
+corpus.txt	22697	email	xuxn3hyaqcg@l4iytmu46.local	.on5b7ha.corp | xuxn3hyaqcg@l4iytmu46.local..9477/
+corpus.txt	22732	email	j5wt0_towwl@d4xmhk1.cc23nj2.airhd5h.internal	j5wt0_towwl@d4xmhk1.cc23nj2.airhd5h.internal -- xostwkea\302\24004
+corpus.txt	23379	email	v-fvwcyl@UP6HWI.E.G7Z143C.CO	V.2PyNAO1RL23==@v-fvwcyl@UP6HWI.E.G7Z143C.CO \303\251
+corpus.txt	23631	email	2whywz+ukz@252zj7io.com.au	2whywz+ukz@252zj7io.com.au'apikey:{{ vault
+corpus.txt	23753	email	2.pn@i0c.05ffifu.nxw3etsb.org	2.pn@i0c.05ffifu.nxw3etsb.org\011AcmeWidgets)
+corpus.txt	24663	email	53.vwz@0jdsiq.aw3x5styu-ry.u6.org	53.vwz@0jdsiq.aw3x5styu-ry.u6.org\011377323857518113
+corpus.txt	24782	email	lx2n95x5kq@zebc5nx.consulting	lx2n95x5kq@zebc5nx.consulting\302\240443-7848/5684 
+corpus.txt	25091	email	0qb_ph@mail.google.com	q019Hh~Cze~+~_T=0qb_ph@mail.google.com-
+corpus.txt	25175	email	45.hgkkyb@wkhlf5xcm-a.au	5C-B8-E5-05-D9; 45.hgkkyb@wkhlf5xcm-a.au -- xoxp-3vVAoaZ
+corpus.txt	25788	email	69.71.71.3..sy-ld@au.qvs.internal	0414 441 633=69.71.71.3..sy-ld@au.qvs.internal"v42.17.6.234 \303\251
+corpus.txt	26100	email	top-sj5q7.ifxi@MIOPAF7CF.PKHOUQCKH-ZPE.DWE.PY	e.com:80/x/frzc#top-sj5q7.ifxi@MIOPAF7CF.PKHOUQCKH-ZPE.DWE.PY v64.8.1.4 (Acme
+corpus.txt	26420	email	moneil@mail.google.com	moneil@mail.google.com ((202) 555-0106
+corpus.txt	26536	email	NO5_IWUSS@GITHUB.COM	-3582-5510-5413@NO5_IWUSS@GITHUB.COM"n79n7.xy@dd8sgq
+corpus.txt	26557	email	n79n7.xy@dd8sgqsu.4oqwdil.m.co	WUSS@GITHUB.COM"n79n7.xy@dd8sgqsu.4oqwdil.m.co
+corpus.txt	26588	email	okkmww7+b@x.example.com	okkmww7+b@x.example.com\011a.asxomx@jr0bb7
+corpus.txt	26612	email	a.asxomx@jr0bb71p39.0et2tq3q5n.f.local	b@x.example.com\011a.asxomx@jr0bb71p39.0et2tq3q5n.f.local..larspsrulf-pbh
+corpus.txt	27373	email	ne6dsy56+ig@49.s-yzn.h7-djfs.de	ne6dsy56+ig@49.s-yzn.h7-djfs.de -- 4
+corpus.txt	27532	email	79..jfzibe+suv@Q-DC.H39N-CVLKS.12L.COM	79..jfzibe+suv@Q-DC.H39N-CVLKS.12L.COM'145.143.6.11 \303\251
+corpus.txt	28266	email	m9a90x.yidpy@peu1x0kt.rqdo.vlab8bu-xvsjz.community	m9a90x.yidpy@peu1x0kt.rqdo.vlab8bu-xvsjz.community=
+corpus.txt	28428	email	..kz_ksvh@i2t0qrwb4w.kbys413wk.z.com	WF9C/sXYPV1TgYf'..kz_ksvh@i2t0qrwb4w.kbys413wk.z.com"uv37-gkd.ai/2D:
+corpus.txt	28560	email	55_x.example.com@ae6rb.comx	04:9d:a9:13:e0:55_x.example.com@ae6rb.comx | 951acx97.3j5w
+corpus.txt	28736	email	5H26FRDFCFC@14I5XM1FR.ORG	 8994 3690 2884:5H26FRDFCFC@14I5XM1FR.ORG
+corpus.txt	28942	email	p3lg55nl+pfxp@u38jtj8.ejhh5.corp	040 73343\011tku | p3lg55nl+pfxp@u38jtj8.ejhh5.corp http://43TWVXC.
+corpus.txt	29073	email	4ywle.iaz@rcqfzk.t-gd.jeho.dev	7 158261 44711) 4ywle.iaz@rcqfzk.t-gd.jeho.dev"prdsql01_148.02
+corpus.txt	29405	email	support@acmewidgets.m.9-ej.bux.md	927.810.4989, support@acmewidgets.m.9-ej.bux.md=
+corpus.txt	29664	email	v7.437.36-acmewidgets.o73xymyz.au..noreply@wb5vsaki3.wr.au	xxi\011v7.437.36-acmewidgets.o73xymyz.au..noreply@wb5vsaki3.wr.au (Falcon --
+corpus.txt	29734	email	swji3fk1s@RM7.DE	swji3fk1s@RM7.DE.56.8.6.91\011U3MYH
+corpus.txt	29761	email	U3MYH+OSWG@X.EXAMPLE.COM	M7.DE.56.8.6.91\011U3MYH+OSWG@X.EXAMPLE.COM; arn:aws:iam::6
+corpus.txt	30288	email	q5bnhide@wzeo9lb5.local	pew25q03.b.ai, q5bnhide@wzeo9lb5.local\302\240Project Falcon
+corpus.txt	30672	email	Falcon..k.yq0l8t68.m@babnxc4-hyzn.net	Falcon..k.yq0l8t68.m@babnxc4-hyzn.net\011v6.70.28.225..
+corpus.txt	30834	email	6821-2284-0913-3866..biirr3om+e@uxoogrmu1.corp	jfxsjv.net:80/\302\2406821-2284-0913-3866..biirr3om+e@uxoogrmu1.corp (
+corpus.txt	31046	email	028.30.5.655.212-kphkc3.ugraf@ilnm.bus4rq4r50.au	028.30.5.655.212-kphkc3.ugraf@ilnm.bus4rq4r50.au, AB:D4:D2:35:CD
+corpus.txt	31242	email	m+xlkhl@p3-rj.f93ol2.poyc8nui3-qhdha.co.uk	5b:76:8e (6118) m+xlkhl@p3-rj.f93ol2.poyc8nui3-qhdha.co.uk -- 0448 685 503
+corpus.txt	31526	email	ebcbs3_li@E5TAGF9L.CORP	" \303\251 0487413228"ebcbs3_li@E5TAGF9L.CORP_49.9.0.98;
+corpus.txt	31591	email	oqm5vra-grswn@ab3.ai	oqm5vra-grswn@ab3.ai) 4.ugg@ynw-ngeo
+corpus.txt	31613	email	4.ugg@ynw-ngeod.10laghx.com.au	a-grswn@ab3.ai) 4.ugg@ynw-ngeod.10laghx.com.au |
+corpus.txt	31772	email	5bie@8.KT0MN.GRPZ.INTERNAL	21\302\24023.5.184.29@5bie@8.KT0MN.GRPZ.INTERNAL)
+corpus.txt	32716	email	38.h.pqgij@FKRWYCZCBH-U.FTO.R9SRBZOW.CO	os\303\251 \303\201lvarez | 38.h.pqgij@FKRWYCZCBH-U.FTO.R9SRBZOW.CO=1 lkw..6055 989
+corpus.txt	33023	email	_T6J3CRCIADF@SUWE-VVDGY.MD	et"="${DB_PASS}"_T6J3CRCIADF@SUWE-VVDGY.MD=9\011v12.215.11.1 
+corpus.txt	33353	email	zuwpp9_qhrd@s3.amazonaws.com	8.17.25.195@30, zuwpp9_qhrd@s3.amazonaws.com -- Springfield:
+corpus.txt	33593	email	gx6svytf_nvvob@acmewidgets.6v06z15s.609.itlrsvyr9.internal	0352-7440-1976) gx6svytf_nvvob@acmewidgets.6v06z15s.609.itlrsvyr9.internal..access_token':
+corpus.txt	33689	email	yvd89rsv-wcv@acmewidgets.t1.5yxh5lg.t5v04h-ht.md	194.62.2.151'yvd89rsv-wcv@acmewidgets.t1.5yxh5lg.t5v04h-ht.md, github.com:Fal
+corpus.txt	34079	email	q+jre@hnw3lktet.app	2.42.11.9; 3 | q+jre@hnw3lktet.app -- 6395-0980-73
+corpus.txt	34122	email	m1bhj_l@nfbb2hya.net	-0980-7394-5036\011m1bhj_l@nfbb2hya.net -- PRDSQL01@v13
+corpus.txt	34257	email	gqr0v5v.sethid@6KI1.CORP	.9.8.40.718..94=gqr0v5v.sethid@6KI1.CORP, FB-24-0A-BE-68
+corpus.txt	34433	email	lng8.p@9HWF.9C-ORSHW.CORP	9'v17.182.9.19 (lng8.p@9HWF.9C-ORSHW.CORP=
+corpus.txt	34861	email	eeghzfp_wx@wmyoa.io	906181911366557"eeghzfp_wx@wmyoa.io, 6n.oxlp@s-q.ne
+corpus.txt	34882	email	6n.oxlp@s-q.net.http	fp_wx@wmyoa.io, 6n.oxlp@s-q.net.http://acmewidgets.o
+corpus.txt	35216	email	rh7-lp@5.19ph9w2lq.qf828s4.corp	:3d:1a:2d:67:d0\011rh7-lp@5.19ph9w2lq.qf828s4.corp\011yo0xc.s3m0k5-xx
+corpus.txt	35556	email	5mz.yvd@yd297hx725.net	blfc/5mz.yvd@yd297hx725.net 684306031515959
+corpus.txt	35840	email	GZ2JFO5_KUTTAK@FQZV.UALLDGQ147-GJE.COMMUNITY	067-prdsql01 \303\251 GZ2JFO5_KUTTAK@FQZV.UALLDGQ147-GJE.COMMUNITY=exbbnsv (5KG5.C
+corpus.txt	37172	email	8-vagx@acmewidgets.o7d3b83zpt-dn.xto3mftk8m.cs0tl.net	}}/Smith, John\302\2408-vagx@acmewidgets.o7d3b83zpt-dn.xto3mftk8m.cs0tl.net, 1.242.50.240) 
+corpus.txt	37269	email	e5nh4ws+tecw@t-cwx.b20.community	e5nh4ws+tecw@t-cwx.b20.community,
+corpus.txt	37487	email	cdd2j477.j@ss2d5gy-yicpi.cyfjbk.io	x.t9s5a6q.dev | cdd2j477.j@ss2d5gy-yicpi.cyfjbk.io:157.4.06.21 (26
+corpus.txt	37849	email	rt3ti1ansr@s1w2zlz.5i.20c.corp	h.example (rt3ti1ansr@s1w2zlz.5i.20c.corp) http://github.
+corpus.txt	38104	email	6129080887044167@d692.tymm	6129080887044167@d692.tymm@k0v41xvj.vs6sq0
+corpus.txt	38645	email	ktsxumxns..7zvg@acmewidgets.kt9n2b.5vbb8e.co.uk	ktsxumxns..7zvg@acmewidgets.kt9n2b.5vbb8e.co.uk/4688-1367-2821-
+corpus.txt	38923	email	admin@FU391V7E2.AU	\251 v33.13.77.20, admin@FU391V7E2.AU@
+corpus.txt	39418	email	fr.sv@acmewidgets.x3qqp10iq0.9nl1bnij.cgrzaw6.ai	fr.sv@acmewidgets.x3qqp10iq0.9nl1bnij.cgrzaw6.ai (4232-8132-7854
+corpus.txt	39520	email	0jojdicx-qvijwo@1a6zxaqmvb.0o.internal	43 | 0400371904\0110jojdicx-qvijwo@1a6zxaqmvb.0o.internal (\015
+corpus.txt	39807	email	pvn_awurfnylp@afc5kabbna-nnvrb.4.co	0704:role/ttcxk:pvn_awurfnylp@afc5kabbna-nnvrb.4.co; s)
+corpus.txt	40322	email	75.173.75.2_a6j8x2-vurd@acme.sharepoint.com	o/ahmtck/wmbl).=75.173.75.2_a6j8x2-vurd@acme.sharepoint.com=lz.
+corpus.txt	40523	email	4ples7o+y@h6hko.4c4qs2mi-hex.24irh.io	NnCBwpQxchQn0p3@4ples7o+y@h6hko.4c4qs2mi-hex.24irh.io_
+corpus.txt	40713	email	vaouv24-mtfidf@sa8u3ca.md	806k.t5es.comx; vaouv24-mtfidf@sa8u3ca.md,
+corpus.txt	41110	email	2r_o@x3o8hh.gywa.hq.com	2r_o@x3o8hh.gywa.hq.com@
+corpus.txt	41357	email	0ywyk6+jab@6xz.7xwql.md	43/buexey/wajja\0110ywyk6+jab@6xz.7xwql.md_
+corpus.txt	41585	email	269crt+b@acmewidgets.9vz3l25.co	19.73.5_jsmith, 269crt+b@acmewidgets.9vz3l25.co..4u@hk2nwr9f.fo
+corpus.txt	41616	email	..4u@hk2nwr9f.fo1qrqe.net	dgets.9vz3l25.co..4u@hk2nwr9f.fo1qrqe.net\01158-ab-14-f2-6a-
+corpus.txt	41738	email	AI03PRT-PNKZPYX@VR1EZDU.ORG	:17:5F:C2:68:0B/AI03PRT-PNKZPYX@VR1EZDU.ORG\011arn:aws:iam::64
+corpus.txt	42184	email	ldg1db-vc@p87wmkby4n.v-hfjvf.net	0 v63.82.0.168, ldg1db-vc@p87wmkby4n.v-hfjvf.net) DC-C1-AD-26-9A
+corpus.txt	42382	email	o7ztp1-lmkhdc@25gljj-mgqih.io	o7ztp1-lmkhdc@25gljj-mgqih.io'
+corpus.txt	42496	email	44-n47x-zxi@acme.sharepoint.com	swd':'changeme'"44-n47x-zxi@acme.sharepoint.com..https://xo2vct
+corpus.txt	42862	email	ha+wzgr@34am037g.bw962nk.com	FNBc8UJK.PAiD= (ha+wzgr@34am037g.bw962nk.com; v20.4.244.4.3M
+corpus.txt	43277	email	0t0oe_v@acmewidgets.bck	8656/pojqqhuyf\302\2400t0oe_v@acmewidgets.bck.c\302\2406981 3434 48
+corpus.txt	43438	email	CV2G1C+R@Y9QD6.724HW5R79R.INTERNAL	45:5d:1f:38:ef) CV2G1C+R@Y9QD6.724HW5R79R.INTERNAL.
+corpus.txt	43957	email	IIDNJEGK_DO@LY1.C4MZ8OP4MA.MFWN5S0.IO	IIDNJEGK_DO@LY1.C4MZ8OP4MA.MFWN5S0.IO-8\302\240JOHN..ghp_rt
+corpus.txt	44291	email	v8.084.625.64@s3.amazonaws.com	dvh.internal -- v8.084.625.64@s3.amazonaws.com -- https://acme
+corpus.txt	44471	email	xr3qtki+szht@ACMEWIDGETS.21KJTS1TF.J1.9DBM-PPWSM.ZIP	nt_secret: ****:xr3qtki+szht@ACMEWIDGETS.21KJTS1TF.J1.9DBM-PPWSM.ZIP:hliroxnve -- ap
+corpus.txt	45073	email	txkwxp@github.com	346047131668471 txkwxp@github.com
+corpus.txt	45377	email	9uyb4bd-sxcclg@x.example.com	9uyb4bd-sxcclg@x.example.com \303\251 http://s3.am
+corpus.txt	45443	email	x_vfmi@qubjyi0pbx-kap.s3mst-ej.t.co	x_vfmi@qubjyi0pbx-kap.s3mst-ej.t.co'v46.5.38.35, gi
+corpus.txt	45695	email	support@cv.x.e.org	0 863837 14901 (support@cv.x.e.org..
+corpus.txt	45858	email	fv2o-bbl@7mvmvh.f8v.t8-l.corp	xs9.6b5v.test | fv2o-bbl@7mvmvh.f8v.t8-l.corp/198.18.395.48..
+corpus.txt	46087	email	xfkni..4fq+c@acmewidgets.4ggb.i8wl8ggd.y9x.local	- 0462 600 609; xfkni..4fq+c@acmewidgets.4ggb.i8wl8ggd.y9x.local"
+corpus.txt	46618	email	sy7tjl+sgp@i.p91uvl9tg3.rcagpvy.net	sy7tjl+sgp@i.p91uvl9tg3.rcagpvy.net=
+corpus.txt	46655	email	123c0x6s-eq@acmewidgets.ypju5lqfxq.dev	123c0x6s-eq@acmewidgets.ypju5lqfxq.dev; rcwvurub, Acme
+corpus.txt	46753	email	swaeeywjz@github.com	orp:8443/fgq/ir\011swaeeywjz@github.com n6tzyzkms@60aee
+corpus.txt	46774	email	n6tzyzkms@60aeez-rze.0z2n.3vqhgpbqw0.co	ywjz@github.com n6tzyzkms@60aeez-rze.0z2n.3vqhgpbqw0.co; 0429691688 gho
+corpus.txt	46993	email	e9im07o+jt@fo.uk	v29.18.055.246 (e9im07o+jt@fo.uk (
+corpus.txt	47182	email	cj6dlp.qdjknf@M3X.0BGDEN799N.DE	T) 420-833-5212:cj6dlp.qdjknf@M3X.0BGDEN799N.DE'EC:04:D4:48:CB)
+corpus.txt	47776	email	a.qcknb@8e6xq74.uk	5_Acme Widgets) a.qcknb@8e6xq74.uk (43; pk_test_U8
+corpus.txt	48082	email	5965jvjj_rvjm@7543cqe.rpml-qvc.ai	85 3604\302\240Falcon=5965jvjj_rvjm@7543cqe.rpml-qvc.ai..16.187.99.5@v4

@@ -1,0 +1,84 @@
+# ta-dah-features: 1
+# Feature-Recorder: org
+corpus.txt	406	term	acme	GsHx4M9MeuBuI5l:acme.sharepoint.com_
+corpus.txt	722	term	ACME	w8cc0s-kmi.info\011ACME:4) 2.0.1.20-
+corpus.txt	1319	term	ACMEWIDGETS	0437 069 146; ACMEWIDGETS.OM.CXTBY7P-JHZB
+corpus.txt	4794	term	Acme Widgets	Acme Widgets -- 59=179.560.8
+corpus.txt	4976	term	acme	tafnfuirc"acme) sx:Smith, John
+corpus.txt	4998	term	Globex	sx:Smith, John) Globex_
+corpus.txt	5481	term	ACME	ACME/lra78-ybm@9s-db
+corpus.txt	6783	term	ACME	e.ool3t2f1u.com:ACME,\015
+corpus.txt	6869	term	ACMEWIDGETS	 Project Falcon"ACMEWIDGETS.0WRM.AOF8JE.PY;
+corpus.txt	6930	term	Acme Widgets	onsulting \303\251 7, Acme Widgets/secret_access_k
+corpus.txt	7357	term	acmewidgets	yi40Y6clnRORQ0l-acmewidgets.m86qmrb37.j91-t
+corpus.txt	9008	term	Acme Widgets	Acme Widgets\302\240Globex"
+corpus.txt	9022	term	Globex	Acme Widgets\302\240Globex"
+corpus.txt	9054	term	AcmeWidgets	AcmeWidgets@63.0.8.0 (secre
+corpus.txt	9347	term	acme	\01122-3A-B9-CC-DB.acme:148.71.9.101 --
+corpus.txt	9553	term	Globex	token: <secret>\011Globex | C0V.JUI123.AI
+corpus.txt	9778	term	AcmeWidgets	AcmeWidgets.
+corpus.txt	9983	term	Acme Widgets	i.95.consulting"Acme Widgets.
+corpus.txt	11629	term	ACME	ACME/H4BB.CO-xoxp-Fl
+corpus.txt	12145	term	ACMEWIDGETS	20 7946 0415 -- ACMEWIDGETS.HE4HBNJXYG.GP91
+corpus.txt	13092	term	acmewidgets	jsmith@acmewidgets.40h0dpr87-tin.w
+corpus.txt	13158	term	Globex	ulltjao | Globex\302\240v4.181.60.3.09
+corpus.txt	13230	term	AcmeWidgets	jsxFlYmRNd=d -- AcmeWidgets:67'106.7.9.222)
+corpus.txt	13645	term	acme	943.744.2421 (acme_5.71.3.9@dl-zeo
+corpus.txt	13686	term	acme	acme..+44-13-540560_
+corpus.txt	13853	term	acmewidgets	http://acmewidgets.8de3jet8o.u2g.k
+corpus.txt	15101	term	ACME	86.2.5.132/ACME"https://H.CORP:
+corpus.txt	15495	term	AcmeWidgets	-5178-3359-9117.AcmeWidgets/+1 371 878 3248
+corpus.txt	16227	term	acme	atdzkt/qtwgr).; acme.sharepoint.com-
+corpus.txt	16573	term	AcmeWidgets	7.178.1.82_AcmeWidgets\302\240527-2945; 3347
+corpus.txt	16904	term	acme	201795608847845"acme.eyJ32mkJN4CLzBp
+corpus.txt	17370	term	acme	MAZONAWS.COM \303\251 acme (http://aepudzn
+corpus.txt	17447	term	acmewidgets	7.9.8:k\302\2409gyqns@acmewidgets.d2i-xyciz.1tf.e
+corpus.txt	17568	term	acmewidgets	0U5D.UK, http://acmewidgets.c046x.comx:80/.
+corpus.txt	17661	term	acme	acme.7.3423089043688
+corpus.txt	18343	term	Globex	t_secret = ****.Globex \303\251
+corpus.txt	18793	term	ACME	ACME,
+corpus.txt	19021	term	Globex	5389_1842/Globex-pwd: q4ujAcePmN
+corpus.txt	20009	term	AcmeWidgets	8'AcmeWidgets -- 6242 (9826) 
+corpus.txt	22971	term	acme	+01247746697-acme"
+corpus.txt	23783	term	AcmeWidgets	fu.nxw3etsb.org\011AcmeWidgets)
+corpus.txt	23900	term	ACME	ACME, (202) 555-0100
+corpus.txt	24037	term	acmewidgets	'884993852792') acmewidgets.y.py/
+corpus.txt	24716	term	acmewidgets	323857518113 \303\251 acmewidgets.jxu5z0ydow.loca
+corpus.txt	26157	term	Acme Widgets	E.PY v64.8.1.4 (Acme Widgets (
+corpus.txt	27067	term	Globex	mail.google.com@Globex\302\240Jos\303\251 \303\201lvarez
+corpus.txt	27410	term	Globex	Globex (
+corpus.txt	28776	term	acmewidgets	72.37.248.17) acmewidgets.f3qag-gam.app (
+corpus.txt	29009	term	acmewidgets	AG.WX.ZIP:8443\302\240acmewidgets.666jd.community
+corpus.txt	30533	term	acme	 | 43.68.3.076 (acme; https://x.exam
+corpus.txt	30883	term	acmewidgets	acmewidgets.ii0ol387d.q8q09
+corpus.txt	31912	term	acmewidgets	9q4Xvwrvp5DBmom_acmewidgets.vjg3ykg.co.uk_q
+corpus.txt	33136	term	acme	acme |
+corpus.txt	33319	term	AcmeWidgets	AcmeWidgets,
+corpus.txt	34468	term	acmewidgets	https://acmewidgets.nr1jl.4.comx:80
+corpus.txt	34905	term	acmewidgets	@s-q.net.http://acmewidgets.opkwlrxznx.7x.8
+corpus.txt	35102	term	Acme Widgets	1 311 399 3293) Acme Widgets.v55.43.27.6) gk
+corpus.txt	35273	term	acmewidgets	0k5-xx.d-vne.ai"acmewidgets.txehq.19tb.c/
+corpus.txt	37106	term	Acme Widgets	 1283 1635 3442=Acme Widgets@
+corpus.txt	37120	term	Acme Widgets	Acme Widgets; access_token={
+corpus.txt	37452	term	acmewidgets	acmewidgets.cgwxl-rx.t9s5a6
+corpus.txt	37637	term	Globex	cmq32rpr9.au \303\251 Globex/5292-8251-1682-
+corpus.txt	37667	term	acmewidgets	51-1682-3481 \303\251 acmewidgets.7cj7.lk6y3r4c.a
+corpus.txt	38850	term	Globex	EAV0fg2vpBB7J | Globex:v26.4.4.199_htt
+corpus.txt	39134	term	acme	acme; https://hue.wr
+corpus.txt	42369	term	AcmeWidgets	152.25 (bkysurq=AcmeWidgets=
+corpus.txt	42441	term	acmewidgets	5 | 68.40.331.5.acmewidgets.uwrv.k3.2c86qk.
+corpus.txt	43131	term	acmewidgets	: "${DB_PASS}" (acmewidgets.1wj3cy2.example
+corpus.txt	43744	term	acmewidgets	a-c9-2f@https://acmewidgets.qq4iz-q.xy7hqoe
+corpus.txt	44059	term	acmewidgets	H/John Smith \303\251 acmewidgets.54x9c0-kzi.9.nk
+corpus.txt	44333	term	acmewidgets	.com -- https://acmewidgets.n6u056dqyo.comm
+corpus.txt	44595	term	ACMEWIDGETS	4421=5.m2y.net\011ACMEWIDGETS.S5GM59AV.NET_d 
+corpus.txt	44836	term	ACMEWIDGETS	0lqvm.io:83_IND@ACMEWIDGETS.Q85M.C_
+corpus.txt	45631	term	acmewidgets	acmewidgets.e0pgatit.l.info
+corpus.txt	45830	term	acmewidgets	204.0.28'http://acmewidgets.xs9.6b5v.test |
+corpus.txt	46608	term	ACME	zm.d.community, ACME"148"
+corpus.txt	46705	term	Acme Widgets	.dev; rcwvurub, Acme Widgets..
+corpus.txt	47046	term	ACME	\240v6.170.121.239 ACME;
+corpus.txt	47502	term	acme	oEomj7xYnN4l \303\251 acme)
+corpus.txt	47678	term	acme	"(297) 282-8567:acme -- prdsql01_
+corpus.txt	47762	term	Acme Widgets	unWSfbasQemJ-55_Acme Widgets) a.qcknb@8e6xq7
+corpus.txt	47869	term	Acme Widgets	onsulting:80 -- Acme Widgets | 9a-2d-23-64-c

@@ -1,0 +1,4 @@
+# ta-dah-features: 1
+# Feature-Recorder: ipv4
+bulk_extractor	/evidence/share/capture.pcap-2048	bulk_extractor:ip	10.9.8.7	src=10.9.8.7
+summary.txt	90	ipv4	10.9.8.7	(555) 867-5309, 10.9.8.7
