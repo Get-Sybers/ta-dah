@@ -1,0 +1,3 @@
+# Never convert line endings: conformance fixtures are compared byte for byte
+# (some deliberately contain CRLF), so checkouts must be identical on every OS.
+* -text
