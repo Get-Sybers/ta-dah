@@ -426,8 +426,12 @@ func loadCore(dir string, ws *Workspace) *Core {
 
 	raw := map[string]obj{}
 	for name, v := range getObj(core.ruleset, "categories") {
+		src, ok := v.(map[string]any)
+		if !ok {
+			panic(errorf("ruleset category '%s' must be an object", name))
+		}
 		c := obj{}
-		for k, x := range v.(map[string]any) {
+		for k, x := range src {
 			c[k] = x
 		}
 		raw[name] = c
